@@ -3514,5 +3514,113 @@
    "label_en": "GitHub — davebollinger/SLF63",
    "url": "https://github.com/davebollinger/SLF63"
   }
+ },
+ {
+  "date": "2026-11-30",
+  "name": "Luciole Mono — la fonte conçue pour les malvoyants, en chasse fixe pour le code",
+  "name_en": "Luciole Mono — the typeface designed for low-vision readers, now monospaced for code",
+  "summary": "Luciole (CTRDV) recalée sur une grille de 620 unités : i, j, l, r à empattements, zéro barré, % redessiné, semi-gras pensé pour le terminal, italiques obliques. Quatre styles TTF, latin accentué. Licence CC BY 4.0 (citer Luciole) ; base 1.001, dérivé non officiel, sans release.",
+  "summary_en": "Luciole (CTRDV) refitted to a 620-unit grid: serifed i, j, l, r, slashed zero, redrawn %, a semi-bold made for terminals, oblique italics. Four TTF styles, accented Latin. CC BY 4.0 licence (credit Luciole); based on 1.001, unofficial derivative, no release yet.",
+  "url": "https://scriptor-pro.github.io/luciole-mono/",
+  "tags": [
+   "code",
+   "lisibilite",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — scriptor-pro/luciole-mono",
+   "label_en": "GitHub — scriptor-pro/luciole-mono",
+   "url": "https://github.com/scriptor-pro/luciole-mono"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "name": "Automata Mono 1.000 — Roboto Mono redessinée façon JetBrains Mono, avec les ligatures de Fira Code",
+  "name_en": "Automata Mono 1.000 — Roboto Mono reshaped JetBrains Mono-style, with Fira Code ligatures",
+  "summary": "a à pied droit, r à empattements, t plus haut, crochets à coupe nette : chaque retouche est documentée et appliquée aux 5 graisses (Thin à Bold) et à leurs italiques. Ligatures via calt, désactivables. TTF hintés, cask Homebrew. OFL ; version 1.000, sans release GitHub.",
+  "summary_en": "Straight-footed a, slab r, taller t, flat-cut hooks: every tweak is documented and applied to all 5 weights (Thin to Bold) and their italics. Ligatures via calt, easy to turn off. Hinted TTFs, Homebrew cask. OFL; version 1.000, no GitHub release.",
+  "url": "https://nanx.me/automata-mono/",
+  "tags": [
+   "ofl",
+   "code"
+  ],
+  "source": {
+   "label": "GitHub — nanxstats/automata-mono",
+   "label_en": "GitHub — nanxstats/automata-mono",
+   "url": "https://github.com/nanxstats/automata-mono"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "name": "Geist Rounded 1.000 — la Geist de Vercel aux angles adoucis, pour l’interface",
+  "name_en": "Geist Rounded 1.000 — Vercel’s Geist with softened corners, for interfaces",
+  "summary": "Version arrondie non officielle de Geist : mêmes proportions, terminaisons douces. Neuf graisses (100–900) en variable et statiques, TTF et WOFF2, latin et cyrillique, 11 jeux stylistiques ; romains seulement. Page d’essai en ligne. OFL ; v1.000.",
+  "summary_en": "An unofficial rounded take on Geist: same proportions, soft stroke endings. Nine weights (100–900), variable and static, TTF and WOFF2, Latin and Cyrillic, 11 stylistic sets; uprights only. Online test page. OFL; v1.000.",
+  "url": "https://mishanaer.com/ui/geist-rounded",
+  "tags": [
+   "ofl",
+   "variable",
+   "ui"
+  ],
+  "source": {
+   "label": "GitHub — mishanaer/geist-rounded",
+   "label_en": "GitHub — mishanaer/geist-rounded",
+   "url": "https://github.com/mishanaer/geist-rounded"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "name": "Çözünürlük 1.000 — une pixel font dont la grille change avec le corps",
+  "name_en": "Çözünürlük 1.000 — a pixel font whose grid changes with the size",
+  "summary": "Une seule fonte variable : l’axe opsz bascule entre trois jeux de lettres, 5 pixels en tout petit, 10 en texte, 20 en grand, et le navigateur choisit seul selon la taille. Latin étendu, chiffres tabulaires, zéro barré. Utile pour HUD et titrages pixel. OFL ; v1.000, tout neuf.",
+  "summary_en": "A single variable font: the opsz axis swaps between three letter sets, 5 pixels when tiny, 10 for text, 20 when large, and the browser picks by itself from the size. Extended Latin, tabular figures, slashed zero. Handy for HUDs and pixel titles. OFL; v1.000, brand new.",
+  "url": "https://github.com/serkankosemek-maker/cozunurluk",
+  "tags": [
+   "ofl",
+   "variable",
+   "display"
+  ],
+  "source": {
+   "label": "GitHub — serkankosemek-maker/cozunurluk",
+   "label_en": "GitHub — serkankosemek-maker/cozunurluk",
+   "url": "https://github.com/serkankosemek-maker/cozunurluk"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "name": "Kernship 0.3.2 — un gestionnaire de fontes pour macOS, avec export web intégré",
+  "name_en": "Kernship 0.3.2 — a macOS font manager with built-in web export",
+  "summary": "Bibliothèques, tags, filtres intelligents, activation pour toutes les apps (et fontes manquantes des documents Adobe), catalogue Google Fonts complet, conversion WOFF2 avec sous-ensemble et @font-face prêt. macOS 11+, Apple Silicon et Intel. MIT ; v0.3.2, jeune.",
+  "summary_en": "Libraries, tags, smart filters, activation for every app (plus missing fonts in Adobe documents), the full Google Fonts catalog, WOFF2 conversion with subsetting and a ready @font-face. macOS 11+, Apple Silicon and Intel. MIT; v0.3.2, young.",
+  "url": "https://github.com/brainupstudio/kernship",
+  "tags": [
+   "outil",
+   "libre",
+   "google-fonts",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — brainupstudio/kernship",
+   "label_en": "GitHub — brainupstudio/kernship",
+   "url": "https://github.com/brainupstudio/kernship/releases/tag/v0.3.2"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "name": "sfdfont 0.0.2 — lire et écrire les fichiers FontForge en Python pur",
+  "name_en": "sfdfont 0.0.2 — read and write FontForge files in pure Python",
+  "summary": "Charge, modifie et réenregistre des .sfd sans installer FontForge : contours, glyphes, classes de crénage, lookups, classes de marques. Pratique pour scripter des retouches en série ou générer une fonte depuis un pipeline. pip install sfdfont. MIT ; v0.0.2, tout jeune.",
+  "summary_en": "Loads, edits and saves .sfd files without installing FontForge: outlines, glyphs, kerning classes, lookups, mark classes. Handy for scripting batch fixes or generating a font from a pipeline. pip install sfdfont. MIT; v0.0.2, very young.",
+  "url": "https://github.com/TakWolf/sfdfont-python",
+  "tags": [
+   "outil",
+   "edition-fonte",
+   "libre"
+  ],
+  "source": {
+   "label": "PyPI — sfdfont",
+   "label_en": "PyPI — sfdfont",
+   "url": "https://pypi.org/project/sfdfont/"
+  }
  }
 ]
