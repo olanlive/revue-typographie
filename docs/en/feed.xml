@@ -5,8 +5,69 @@
     <link>https://olanlive.github.io/revue-typographie/en/</link>
     <description>Free typography watch: typefaces, foundries and tools.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Siglo 1.008 — a variable neo-grotesque from 100 to 900, softened by calligraphy</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-02-siglo-1-008-une-neo-grotesque-variable-de-100-a-900-adoucie-par-la-calligraphie</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-02-siglo-1-008-une-neo-grotesque-variable-de-100-a-900-adoucie-par-la-calligraphie</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Contemporary sans by Albert Zedrick Dela Cruz (Manila): 9 weights from Thin to Black, as static OTF/TTF, WOFF2 and a wght variable font. Drawn for headlines but spaced for text; European Latin and Vietnamese. Fontspector report published. OFL; v1.008 from Dec 1.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>Kopolart 1.0 — a humanist serif in 9 weights, with true variable italics</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-02-kopolart-1-0-un-serif-humaniste-en-9-graisses-avec-de-vraies-italiques-variables</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-02-kopolart-1-0-un-serif-humaniste-en-9-graisses-avec-de-vraies-italiques-variables</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Derived from Averia Serif Libre by Ali Yousefi: 18 styles (Thin to Black, romans and true italics), two wght 100–900 variable fonts, 598 glyphs, small caps, five figure sets. TTF, OTF, WOFF2, specimen page. OFL; v1.0, brand new.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>lisibilite</category>
+    </item>
+    <item>
+      <title>First Sans 1.009 — history’s very first sans serif (1816), back in circulation</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-02-first-sans-1-009-la-toute-premiere-sans-serif-de-lhistoire-1816-remise-en-circulation</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-02-first-sans-1-009-la-toute-premiere-sans-serif-de-lhistoire-1816-remise-en-circulation</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Revival of William Caslon IV’s Caslon Egyptian, faithful to the original with reworked G, K, V, Z and punctuation. A single Regular weight, 117 glyphs, Western European Latin, alternate G and T. A fine period display face. OFL; v1.009, first open-source release.</description>
+      <category>ofl</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>Fiş 1.000 — the monospace of thermal till receipts, one dot row at a time</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-02-fis-1-000-la-chasse-fixe-des-tickets-de-caisse-thermiques-ligne-de-points-par-ligne</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-02-fis-1-000-la-chasse-fixe-des-tickets-de-caisse-thermiques-ligne-de-points-par-ligne</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Every letter is built from thin dot strips, like a thermal print head. Two families: Fiş, clean print, and Fiş Soluk, fading ink, with four versions per letter cycled by calt. GF Latin Core. Great for receipts, menus, set-dressing props. OFL; v1.000.</description>
+      <category>ofl</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>ZFontStudio 0.1.1 — a free font editor for Windows, macOS and Linux</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-02-zfontstudio-0-1-1-un-editeur-de-fontes-libre-pour-windows-macos-et-linux</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-02-zfontstudio-0-1-1-un-editeur-de-fontes-libre-pour-windows-macos-et-linux</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Drawing, spacing, kerning, features and variable families on UFO 3 and designspace; TTF, CFF OTF, variable and WOFF2 export; live interpolation checks, beginner mode (handwriting, SVGs to icon font). Offline, no telemetry. GPL-3.0; v0.1.1, very young.</description>
+      <category>outil</category>
+      <category>edition-fonte</category>
+      <category>variable</category>
+      <category>libre</category>
+    </item>
+    <item>
+      <title>hashfont 0.3.0 — pixel fonts written as # and dots, editable as text and in the browser</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-02-hashfont-0-3-0-des-pixel-fonts-ecrites-en-et-en-points-editables-au-texte-et-dans-le-navigateur</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-02-hashfont-0-3-0-des-pixel-fonts-ecrites-en-et-en-points-editables-au-texte-et-dans-le-navigateur</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Each glyph is a block of # and . that reads well in git; web editor (phone too), check/render/build CLI, export to TTF, WOFF2, BDF, CSS and PNG + JSON sprite sheets for games. Library of 426 permissively licensed fonts. MIT; v0.3.0.</description>
+      <category>outil</category>
+      <category>edition-fonte</category>
+      <category>display</category>
+      <category>libre</category>
+    </item>
     <item>
       <title>Luciole Mono — the typeface designed for low-vision readers, now monospaced for code</title>
       <link>https://olanlive.github.io/revue-typographie/en/#2026-11-30-luciole-mono-la-fonte-concue-pour-les-malvoyants-en-chasse-fixe-pour-le-code</link>
@@ -951,66 +1012,6 @@
       <description>Heavy display serif with padded terminals, for menus, food packaging and vintage signage. One Regular weight, Latin (~416 glyphs), TTF. OFL 1.1 (commercial use OK); v0.100 from Just For Free Font.</description>
       <category>ofl</category>
       <category>display</category>
-    </item>
-    <item>
-      <title>Denpa Font 3.7 — maru-gothic for Japanese TV</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-06-denpa-font-3-7-maru-gothic-pour-la-tv-japonaise</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-06-denpa-font-3-7-maru-gothic-pour-la-tv-japonaise</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Rounded monospace for Japanese TV subtitles, data broadcast and programme guides (JIS X 0213 + ARIB symbols). ~11,710 glyphs, derived from BIZ UD Gothic. TTF + WOFF2 (base / extended JIS). OFL license; v3.7 from Nov 2.</description>
-      <category>ofl</category>
-      <category>code</category>
-      <category>ui</category>
-    </item>
-    <item>
-      <title>Wing Sans 1.003 — Chinese with readings above each character</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-06-wing-sans-1-003-le-chinois-avec-sa-lecture-au-dessus</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-06-wing-sans-1-003-le-chinois-avec-sa-lecture-au-dessus</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Five OFL fonts (Noto-based) that show the reading above every hanzi: Jyutping, Yale, Pinyin (Guoyu/Putonghua) or Tâi-lô. Contextual polyphones; manual override available. Handy for learners. OFL license; v1.003 from Nov 4.</description>
-      <category>ofl</category>
-      <category>lisibilite</category>
-      <category>ui</category>
-    </item>
-    <item>
-      <title>Intel One Mono 1.5 — Braille and Powerline for code</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-05-intel-one-mono-1-5-braille-et-powerline-pour-le-code</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-05-intel-one-mono-1-5-braille-et-powerline-pour-le-code</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>First update since the project’s return: Braille, Powerline glyphs, arrows and a round-top 3 (ss04). Four weights with italics, 1,385 glyphs, manual hinting. Designed with Frere-Jones for coding legibility. OFL license; V1.5.0 from Nov 4.</description>
-      <category>ofl</category>
-      <category>code</category>
-      <category>lisibilite</category>
-    </item>
-    <item>
-      <title>Paper Mono 1.000 — a mono for design and code</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-05-paper-mono-1-000-une-mono-pour-le-design-et-le-code</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-05-paper-mono-1-000-une-mono-pour-le-design-et-le-code</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Paper’s monospace for design and code: 8 weights plus a 100–800 variable, 800 glyphs, box drawing and coding ligatures (ss01). Duospace option (ss02) for a more natural rhythm. A polished Geist Mono fork. OFL license; v1.000 from Oct 7, ~1,500 ★.</description>
-      <category>ofl</category>
-      <category>code</category>
-      <category>variable</category>
-    </item>
-    <item>
-      <title>Shelf Serif 5.000 — serifs like shelves</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-05-shelf-serif-5-000-empattements-en-etageres</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-05-shelf-serif-5-000-empattements-en-etageres</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>“Shelf” slab serifs and rounded-rectangle bowls: a near-monoline serif generated in Python. Five weights (300–700) in one variable, hinted OTF/TTF, 26 KB WOFF2. Basic Latin. OFL license; v5.000 from Nov 4.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>ui</category>
-    </item>
-    <item>
-      <title>Toffee 1.000 — COLRv1 display with a long shadow</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-05-toffee-1-000-display-colrv1-a-ombre-portee</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-05-toffee-1-000-display-colrv1-a-ombre-portee</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>COLRv1 display font generated from code: variable weight, slant and long-shadow (SHDW) axes, four palettes. Handy for a title or a colourful UI mockup. WOFF2 + TTF. OFL license; v1.000 from Nov 4, brand-new project.</description>
-      <category>ofl</category>
-      <category>display</category>
-      <category>variable</category>
     </item>
   </channel>
 </rss>

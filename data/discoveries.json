@@ -3622,5 +3622,114 @@
    "label_en": "PyPI — sfdfont",
    "url": "https://pypi.org/project/sfdfont/"
   }
+ },
+ {
+  "date": "2026-12-02",
+  "name": "Siglo 1.008 — une néo-grotesque variable de 100 à 900, adoucie par la calligraphie",
+  "name_en": "Siglo 1.008 — a variable neo-grotesque from 100 to 900, softened by calligraphy",
+  "summary": "Sans contemporaine d’Albert Zedrick Dela Cruz (Manille) : 9 graisses de Thin à Black, en statiques OTF/TTF, WOFF2 et une variable wght. Dessinée pour le titrage mais espacée pour le texte ; latin européen et vietnamien. Rapport Fontspector publié. OFL ; v1.008 du 1er déc.",
+  "summary_en": "Contemporary sans by Albert Zedrick Dela Cruz (Manila): 9 weights from Thin to Black, as static OTF/TTF, WOFF2 and a wght variable font. Drawn for headlines but spaced for text; European Latin and Vietnamese. Fontspector report published. OFL; v1.008 from Dec 1.",
+  "url": "https://github.com/albertzedrick/siglo",
+  "tags": [
+   "ofl",
+   "variable",
+   "ui",
+   "display"
+  ],
+  "source": {
+   "label": "GitHub — albertzedrick/siglo",
+   "label_en": "GitHub — albertzedrick/siglo",
+   "url": "https://github.com/albertzedrick/siglo"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "name": "Kopolart 1.0 — un serif humaniste en 9 graisses, avec de vraies italiques variables",
+  "name_en": "Kopolart 1.0 — a humanist serif in 9 weights, with true variable italics",
+  "summary": "Dérivé d’Averia Serif Libre par Ali Yousefi : 18 styles (Thin à Black, romains et vraies italiques), deux variables wght 100–900, 598 glyphes, petites capitales, cinq jeux de chiffres. TTF, OTF, WOFF2, page spécimen. OFL ; v1.0, toute neuve.",
+  "summary_en": "Derived from Averia Serif Libre by Ali Yousefi: 18 styles (Thin to Black, romans and true italics), two wght 100–900 variable fonts, 598 glyphs, small caps, five figure sets. TTF, OTF, WOFF2, specimen page. OFL; v1.0, brand new.",
+  "url": "https://kopolart.github.io/kopolart-font/",
+  "tags": [
+   "ofl",
+   "variable",
+   "lisibilite"
+  ],
+  "source": {
+   "label": "GitHub — kopolart/kopolart-font",
+   "label_en": "GitHub — kopolart/kopolart-font",
+   "url": "https://github.com/kopolart/kopolart-font"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "name": "First Sans 1.009 — la toute première sans serif de l’histoire (1816), remise en circulation",
+  "name_en": "First Sans 1.009 — history’s very first sans serif (1816), back in circulation",
+  "summary": "Revival de la Caslon Egyptian de William Caslon IV, fidèle à l’original avec G, K, V, Z et ponctuation retouchés. Une seule graisse Regular, 117 glyphes, latin d’Europe de l’Ouest, G et T alternatifs. Belle capitale de titrage d’époque. OFL ; v1.009, première version libre.",
+  "summary_en": "Revival of William Caslon IV’s Caslon Egyptian, faithful to the original with reworked G, K, V, Z and punctuation. A single Regular weight, 117 glyphs, Western European Latin, alternate G and T. A fine period display face. OFL; v1.009, first open-source release.",
+  "url": "https://firstsans.bensterne.com/",
+  "tags": [
+   "ofl",
+   "display"
+  ],
+  "source": {
+   "label": "GitHub — bensterne/first-sans",
+   "label_en": "GitHub — bensterne/first-sans",
+   "url": "https://github.com/bensterne/first-sans"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "name": "Fiş 1.000 — la chasse fixe des tickets de caisse thermiques, ligne de points par ligne",
+  "name_en": "Fiş 1.000 — the monospace of thermal till receipts, one dot row at a time",
+  "summary": "Chaque lettre est faite de fines bandes de points, comme une tête thermique. Deux familles : Fiş, impression nette, et Fiş Soluk, encre qui pâlit, avec quatre variantes par lettre alternées via calt. GF Latin Core. Idéal pour tickets, menus, accessoires de décor. OFL ; v1.000.",
+  "summary_en": "Every letter is built from thin dot strips, like a thermal print head. Two families: Fiş, clean print, and Fiş Soluk, fading ink, with four versions per letter cycled by calt. GF Latin Core. Great for receipts, menus, set-dressing props. OFL; v1.000.",
+  "url": "https://github.com/serkankosemek-maker/fis",
+  "tags": [
+   "ofl",
+   "display"
+  ],
+  "source": {
+   "label": "GitHub — serkankosemek-maker/fis",
+   "label_en": "GitHub — serkankosemek-maker/fis",
+   "url": "https://github.com/serkankosemek-maker/fis"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "name": "ZFontStudio 0.1.1 — un éditeur de fontes libre pour Windows, macOS et Linux",
+  "name_en": "ZFontStudio 0.1.1 — a free font editor for Windows, macOS and Linux",
+  "summary": "Dessin, approche, crénage, features, familles variables sur UFO 3 et designspace ; export TTF, OTF CFF, variable et WOFF2 ; contrôle d’interpolation en direct, mode débutant (manuscrit, SVG en icon font). Hors ligne, sans télémétrie. GPL-3.0 ; v0.1.1, tout jeune.",
+  "summary_en": "Drawing, spacing, kerning, features and variable families on UFO 3 and designspace; TTF, CFF OTF, variable and WOFF2 export; live interpolation checks, beginner mode (handwriting, SVGs to icon font). Offline, no telemetry. GPL-3.0; v0.1.1, very young.",
+  "url": "https://zsync.eu/zfontstudio/",
+  "tags": [
+   "outil",
+   "edition-fonte",
+   "variable",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — TheHolyOneZ/ZFontStudio",
+   "label_en": "GitHub — TheHolyOneZ/ZFontStudio",
+   "url": "https://github.com/TheHolyOneZ/ZFontStudio"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "name": "hashfont 0.3.0 — des pixel fonts écrites en # et en points, éditables au texte et dans le navigateur",
+  "name_en": "hashfont 0.3.0 — pixel fonts written as # and dots, editable as text and in the browser",
+  "summary": "Chaque glyphe est un bloc de # et de . lisible dans git ; éditeur web (aussi sur mobile), CLI check/render/build, export TTF, WOFF2, BDF, CSS et sprite sheet PNG + JSON pour les jeux. Bibliothèque de 426 fontes sous licences libres. MIT ; v0.3.0.",
+  "summary_en": "Each glyph is a block of # and . that reads well in git; web editor (phone too), check/render/build CLI, export to TTF, WOFF2, BDF, CSS and PNG + JSON sprite sheets for games. Library of 426 permissively licensed fonts. MIT; v0.3.0.",
+  "url": "https://github.com/TristanUlrich/hashfont",
+  "tags": [
+   "outil",
+   "edition-fonte",
+   "display",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — TristanUlrich/hashfont",
+   "label_en": "GitHub — TristanUlrich/hashfont",
+   "url": "https://github.com/TristanUlrich/hashfont"
+  }
  }
 ]
