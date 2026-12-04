@@ -5,8 +5,69 @@
     <link>https://olanlive.github.io/revue-typographie/en/</link>
     <description>Free typography watch: typefaces, foundries and tools.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nini Sans 1.101 — a neo-grotesque drawn with the pen of an open icon set</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-04-nini-sans-1-101-une-neo-grotesque-dessinee-avec-la-plume-d-un-jeu-d-icones-libre</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-04-nini-sans-1-101-une-neo-grotesque-dessinee-avec-la-plume-d-un-jeu-d-icones-libre</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Five weights plus 11° italics, each matched to a Ninicons icon stroke, so a UI's text and icons read as one system. At 16 px cap and x-heights land on whole pixels. Latin, Greek, Cyrillic; hinted TTF + WOFF2. OFL; v1.101.</description>
+      <category>ofl</category>
+      <category>ui</category>
+      <category>lisibilite</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Dastkhat 1.220 — a Persian + Latin UI typeface, variable, with a Mono version</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-04-dastkhat-1-220-une-police-d-interface-persan-latin-variable-avec-une-version-mono</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-04-dastkhat-1-220-une-police-d-interface-persan-latin-variable-avec-une-version-mono</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Derived from Vazirmatn: 9 weights (100 to 900) plus a variable font, five dot styles, a softer Round version and Dastkhat Mono for code and tables (dotted zero). Ready-to-copy webfonts and CSS. OFL 1.1; v1.220, steady releases.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>code</category>
+    </item>
+    <item>
+      <title>Comic Caret 2.8 — a casual coding mono, built on Comic Shanns Mono</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-04-comic-caret-2-8-une-mono-decontractee-pour-le-code-issue-de-comic-shanns-mono</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-04-comic-caret-2-8-une-mono-decontractee-pour-le-code-issue-de-comic-shanns-mono</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Comic Sans spirit on a strict grid: distinct l, 0, i/j and brackets (choices taken from Intel One Mono), ligatures that keep one cell per character, a real bold and italic, box drawing, Braille and Powerline, a Nerd Font edition. MIT; v2.8.</description>
+      <category>code</category>
+      <category>libre</category>
+      <category>lisibilite</category>
+    </item>
+    <item>
+      <title>CheerLights Pixel 1.0.0 — a 5×7 font for LED matrices, small screens and terminals</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-04-cheerlights-pixel-1-0-0-une-fonte-57-pour-matrices-led-petits-ecrans-et-terminal</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-04-cheerlights-pixel-1-0-0-une-fonte-57-pour-matrices-led-petits-ecrans-et-terminal</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>One set of hand-drawn glyphs shipped as a C header (Arduino, ESP32), a MicroPython module, BDF, a Python package (pip) and TTF/web fonts. Accents and symbols (heart, pumpkin…): handy for LED tinkering. OFL; v1.0.0.</description>
+      <category>ofl</category>
+      <category>display</category>
+      <category>outil</category>
+    </item>
+    <item>
+      <title>fontgate 1.0.0 — prove a font subset still renders your text</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-04-fontgate-1-0-0-prouver-qu-un-sous-ensemble-de-fonte-affiche-encore-votre-texte</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-04-fontgate-1-0-0-prouver-qu-un-sous-ensemble-de-fonte-affiche-encore-votre-texte</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Python CLI (only dependency: fontTools) that checks the file after pyftsubset: text coverage, empty glyphs, metrics, layout tables, real WOFF2 container. Non-zero exit code in CI. README in Chinese. MIT; v1.0.0, 93 tests, young project.</description>
+      <category>outil</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>mathfonts — a catalog of 30 OpenType math fonts compared on real equations</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-04-mathfonts-un-catalogue-de-30-polices-opentype-math-comparees-sur-de-vraies-equations</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-04-mathfonts-un-catalogue-de-30-polices-opentype-math-comparees-sur-de-vraies-equations</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>STIX Two, Latin Modern, New Computer Modern, TeX Gyre, Libertinus, Fira… every font draws the same equation; compare up to three side by side, type LaTeX, see missing glyphs. Free, each font keeps its own license; site launched November 2026.</description>
+      <category>appairage</category>
+      <category>outil</category>
+      <category>libre</category>
+    </item>
     <item>
       <title>Siglo 1.008 — a variable neo-grotesque from 100 to 900, softened by calligraphy</title>
       <link>https://olanlive.github.io/revue-typographie/en/#2026-12-02-siglo-1-008-une-neo-grotesque-variable-de-100-a-900-adoucie-par-la-calligraphie</link>
@@ -951,65 +1012,6 @@
       <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-07-lxgw-marker-gothic-kr-1-001-le-feutre-passe-au-coreen</guid>
       <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
       <description>Korean edition of LXGW Marker Gothic, a POP-style marker font derived from Tanugo: all 2,350 Hangul syllables and 4,620 Hanja of KS X 1001, plus the original's Latin. Handy for hand-lettered Korean headlines. OFL; v1.001 from Nov 5.</description>
-      <category>ofl</category>
-      <category>display</category>
-    </item>
-    <item>
-      <title>Typeshelf 1.0.0 — fonts that update themselves</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-07-typeshelf-1-0-0-des-fontes-qui-se-mettent-a-jour-seules</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-07-typeshelf-1-0-0-des-fontes-qui-se-mettent-a-jour-seules</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Font manager for Windows 10/11: activation without admin rights (permanent or per session), Google Fonts and Fontshare catalogs with validated updates and rollback, variable-axis tester, duplicates, @font-face generator. GPL-3.0; v1.0.0 from Nov 6, unsigned installer.</description>
-      <category>outil</category>
-      <category>libre</category>
-      <category>variable</category>
-    </item>
-    <item>
-      <title>Kern 1.1 — manage and pair your fonts on a Mac</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-07-kern-1-1-gerer-et-appairer-ses-fontes-sur-mac</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-07-kern-1-1-gerer-et-appairer-ses-fontes-sur-mac</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Font manager for macOS: grid previews, per-font variable axes and OpenType features, side-by-side comparison, heading + body pairing with suggestions and PNG export, activation without touching system fonts. MIT; v1.1 from Oct 27, needs macOS 26, not notarized.</description>
-      <category>outil</category>
-      <category>libre</category>
-      <category>appairage</category>
-    </item>
-    <item>
-      <title>Obel Mono 1.002 — a mono that masks API keys</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-06-obel-mono-1-002-une-mono-qui-masque-les-cles-api</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-06-obel-mono-1-002-une-mono-qui-masque-les-cles-api</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Monospace drawn at 12 px for reading agent code: nine weights with true italics (variable 100–900), 1,618 glyphs, box drawing and Powerline on-grid. Masked (ss01) shows secrets as dots. Coded at Typographic Systems. OFL license; v1.002, out Nov 4.</description>
-      <category>ofl</category>
-      <category>code</category>
-      <category>variable</category>
-    </item>
-    <item>
-      <title>Nini Mono 1.100 — italics, Greek and Cyrillic</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-06-nini-mono-1-100-italiques-grec-et-cyrillique</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-06-nini-mono-1-100-italiques-grec-et-cyrillique</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Nini Mono hits 1.100: five 11° italics (Thin→Bold), Vietnamese, Cyrillic and polytonic Greek, a taller x-height, box drawing and Powerline retuned to the cell. Ten TTF/WOFF2 styles. OFL license; v1.100 from Nov 5.</description>
-      <category>ofl</category>
-      <category>code</category>
-      <category>lisibilite</category>
-    </item>
-    <item>
-      <title>Satoma Sans 0.303 — a leaner geometric for the web</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-06-satoma-sans-0-303-geometrique-allegee-pour-le-web</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-06-satoma-sans-0-303-geometrique-allegee-pour-le-web</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Geometric sans derived from Albert Sans: 9 weights with italics (18 styles). ~13% smaller WOFF2s, optional ~13 KB Latin-core CSS split, metric-matched fallback against CLS, raised t. Interactive specimen. OFL license; v0.303.0 from Nov 6.</description>
-      <category>ofl</category>
-      <category>ui</category>
-      <category>web</category>
-    </item>
-    <item>
-      <title>Sausage Regular 0.100 — a fully rounded display serif</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-06-sausage-regular-0-100-serif-display-toute-ronde</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-06-sausage-regular-0-100-serif-display-toute-ronde</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Heavy display serif with padded terminals, for menus, food packaging and vintage signage. One Regular weight, Latin (~416 glyphs), TTF. OFL 1.1 (commercial use OK); v0.100 from Just For Free Font.</description>
       <category>ofl</category>
       <category>display</category>
     </item>

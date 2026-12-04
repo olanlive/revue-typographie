@@ -3731,5 +3731,114 @@
    "label_en": "GitHub — TristanUlrich/hashfont",
    "url": "https://github.com/TristanUlrich/hashfont"
   }
+ },
+ {
+  "date": "2026-12-04",
+  "name": "Nini Sans 1.101 — une néo-grotesque dessinée avec la plume d'un jeu d'icônes libre",
+  "name_en": "Nini Sans 1.101 — a neo-grotesque drawn with the pen of an open icon set",
+  "summary": "Cinq graisses + italiques à 11°, chacune calée sur un trait des icônes Ninicons : texte et pictos d'une UI forment un seul système. À 16 px, hauteurs de capitales et d'x tombent sur des pixels entiers. Latin, grec, cyrillique ; TTF hintés + WOFF2. OFL ; v1.101.",
+  "summary_en": "Five weights plus 11° italics, each matched to a Ninicons icon stroke, so a UI's text and icons read as one system. At 16 px cap and x-heights land on whole pixels. Latin, Greek, Cyrillic; hinted TTF + WOFF2. OFL; v1.101.",
+  "url": "https://github.com/niniglyphs/nini-sans",
+  "tags": [
+   "ofl",
+   "ui",
+   "lisibilite",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — niniglyphs/nini-sans",
+   "label_en": "GitHub — niniglyphs/nini-sans",
+   "url": "https://github.com/niniglyphs/nini-sans"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "name": "Dastkhat 1.220 — une police d'interface persan + latin, variable, avec une version Mono",
+  "name_en": "Dastkhat 1.220 — a Persian + Latin UI typeface, variable, with a Mono version",
+  "summary": "Dérivée de Vazirmatn : 9 graisses (100 à 900) + police variable, cinq styles de points, une version Round aux angles adoucis et Dastkhat Mono pour code et tableaux (zéro pointé). Webfonts et CSS prêts à copier. OFL 1.1 ; v1.220, releases suivies.",
+  "summary_en": "Derived from Vazirmatn: 9 weights (100 to 900) plus a variable font, five dot styles, a softer Round version and Dastkhat Mono for code and tables (dotted zero). Ready-to-copy webfonts and CSS. OFL 1.1; v1.220, steady releases.",
+  "url": "https://github.com/dastyar-io/dastkhat-font",
+  "tags": [
+   "ofl",
+   "variable",
+   "ui",
+   "code"
+  ],
+  "source": {
+   "label": "GitHub — dastyar-io/dastkhat-font",
+   "label_en": "GitHub — dastyar-io/dastkhat-font",
+   "url": "https://github.com/dastyar-io/dastkhat-font"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "name": "Comic Caret 2.8 — une mono décontractée pour le code, issue de Comic Shanns Mono",
+  "name_en": "Comic Caret 2.8 — a casual coding mono, built on Comic Shanns Mono",
+  "summary": "Esprit Comic Sans mais grille stricte : l, 0, i/j et parenthèses bien distincts (choix repris d'Intel One Mono), ligatures qui gardent une cellule par caractère, vrais gras et italique, box-drawing, Braille et Powerline, édition Nerd Font. MIT ; v2.8.",
+  "summary_en": "Comic Sans spirit on a strict grid: distinct l, 0, i/j and brackets (choices taken from Intel One Mono), ligatures that keep one cell per character, a real bold and italic, box drawing, Braille and Powerline, a Nerd Font edition. MIT; v2.8.",
+  "url": "https://github.com/sunshine-syz/comic-caret",
+  "tags": [
+   "code",
+   "libre",
+   "lisibilite"
+  ],
+  "source": {
+   "label": "GitHub — sunshine-syz/comic-caret",
+   "label_en": "GitHub — sunshine-syz/comic-caret",
+   "url": "https://github.com/sunshine-syz/comic-caret"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "name": "CheerLights Pixel 1.0.0 — une fonte 5×7 pour matrices LED, petits écrans et terminal",
+  "name_en": "CheerLights Pixel 1.0.0 — a 5×7 font for LED matrices, small screens and terminals",
+  "summary": "Un seul jeu de glyphes dessinés à la main, livré en en-tête C (Arduino, ESP32), module MicroPython, BDF, paquet Python (pip) et TTF/web. Accents et symboles (cœur, citrouille…) : pratique pour un bricolage LED. OFL ; v1.0.0.",
+  "summary_en": "One set of hand-drawn glyphs shipped as a C header (Arduino, ESP32), a MicroPython module, BDF, a Python package (pip) and TTF/web fonts. Accents and symbols (heart, pumpkin…): handy for LED tinkering. OFL; v1.0.0.",
+  "url": "https://github.com/cheerlights/cheerlights-pixel-font",
+  "tags": [
+   "ofl",
+   "display",
+   "outil"
+  ],
+  "source": {
+   "label": "GitHub — cheerlights/cheerlights-pixel-font",
+   "label_en": "GitHub — cheerlights/cheerlights-pixel-font",
+   "url": "https://github.com/cheerlights/cheerlights-pixel-font"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "name": "fontgate 1.0.0 — prouver qu'un sous-ensemble de fonte affiche encore votre texte",
+  "name_en": "fontgate 1.0.0 — prove a font subset still renders your text",
+  "summary": "CLI Python (seule dépendance : fontTools) qui contrôle le fichier après pyftsubset : couverture du texte, glyphes vides, métriques, tables de layout, vrai format WOFF2. Code de sortie non nul en CI. README en chinois. MIT ; v1.0.0, 93 tests, projet jeune.",
+  "summary_en": "Python CLI (only dependency: fontTools) that checks the file after pyftsubset: text coverage, empty glyphs, metrics, layout tables, real WOFF2 container. Non-zero exit code in CI. README in Chinese. MIT; v1.0.0, 93 tests, young project.",
+  "url": "https://github.com/llinok111/fontgate",
+  "tags": [
+   "outil",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — llinok111/fontgate",
+   "label_en": "GitHub — llinok111/fontgate",
+   "url": "https://github.com/llinok111/fontgate"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "name": "mathfonts — un catalogue de 30 polices OpenType Math comparées sur de vraies équations",
+  "name_en": "mathfonts — a catalog of 30 OpenType math fonts compared on real equations",
+  "summary": "STIX Two, Latin Modern, New Computer Modern, TeX Gyre, Libertinus, Fira… chaque police rend la même équation ; comparaison jusqu'à trois côte à côte, saisie LaTeX, glyphes manquants signalés. Gratuit, chaque fonte garde sa licence ; site lancé en novembre 2026.",
+  "summary_en": "STIX Two, Latin Modern, New Computer Modern, TeX Gyre, Libertinus, Fira… every font draws the same equation; compare up to three side by side, type LaTeX, see missing glyphs. Free, each font keeps its own license; site launched November 2026.",
+  "url": "https://matheusmota-dev-br.github.io/mathfonts/",
+  "tags": [
+   "appairage",
+   "outil",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — matheusmota-dev-br/mathfonts",
+   "label_en": "GitHub — matheusmota-dev-br/mathfonts",
+   "url": "https://github.com/matheusmota-dev-br/mathfonts"
+  }
  }
 ]
