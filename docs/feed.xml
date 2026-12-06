@@ -5,8 +5,68 @@
     <link>https://olanlive.github.io/revue-typographie/</link>
     <description>Veille typographique libre : polices, fonderies et outils.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Interlude 1.3.1 — une police d'interface où latin et CJK partagent la même densité</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-06-interlude-1-3-1-une-police-d-interface-ou-latin-et-cjk-partagent-la-meme-densite</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-06-interlude-1-3-1-une-police-d-interface-ou-latin-et-cjk-partagent-la-meme-densite</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Latin d'Inter et CJK de Pretendard, rééquilibrés pour une UI sur grille de 4 px. Variable : opsz 14–32, wght 100–900, wdth 75–125 ; webfont à sous-ensemble dynamique et paquet npm. La 1.3.1 centre les deux-points entre chiffres (12:34). OFL 1.1 ; releases régulières depuis mai.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Paperf 0.410 — une sans où chaque caractère se lit pour ce qu'il est</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-06-paperf-0-410-une-sans-ou-chaque-caractere-se-lit-pour-ce-qu-il-est</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-06-paperf-0-410-une-sans-ou-chaque-caractere-se-lit-pour-ce-qu-il-est</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Partie de Funnel Sans, redessinée là où l'OCR se trompait, lettres agrandies : utile pour codes, montants, dates, empreintes. Six graisses + variable 300–800, chiffres tabulaires par défaut, 322 caractères latins, TTF et WOFF2. OFL 1.1 ; v0.410 du 5 déc., très jeune.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>lisibilite</category>
+    </item>
+    <item>
+      <title>necromono — une mono black metal pour le terminal</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-06-necromono-une-mono-black-metal-pour-le-terminal</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-06-necromono-une-mono-black-metal-pour-le-terminal</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Quatre styles : le Regular reste lisible, le Bold et l'italique (droite) font pousser des excroissances aux lettres. Ligatures à chasse constante, 594 caractères (latin accentué, box-drawing) ; calt et ss01 calment tout. Pour 13 pt sur Retina. OFL 1.1 ; sans release (20 nov.).</description>
+      <category>ofl</category>
+      <category>code</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>Margazhi 2.000 — un titrage dessiné comme un kolam</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-06-margazhi-2-000-un-titrage-dessine-comme-un-kolam</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-06-margazhi-2-000-un-titrage-dessine-comme-un-kolam</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Chaque lettre est un pulli kolam (dessin au sol d'Inde du Sud) généré par une règle : capitales pleines, minuscules au trait, 12 motifs, 2 graisses, versions couleur. A–Z seulement, sans chiffres ni ponctuation. Démo web avec export PNG/SVG. OFL 1.1 ; v2.000 du 30 nov.</description>
+      <category>ofl</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>PDF Analyzer 0.1.3 — voir les fontes embarquées d'un PDF, glyphe par glyphe</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-06-pdf-analyzer-0-1-3-voir-les-fontes-embarquees-d-un-pdf-glyphe-par-glyphe</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-06-pdf-analyzer-0-1-3-voir-les-fontes-embarquees-d-un-pdf-glyphe-par-glyphe</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Web app (en ligne, hors ligne ou en Docker) : fontes embarquées, contours et points de contrôle des glyphes, correspondance CID ↔ Unicode, glyphes manquants, plus arbre des objets et commandes de dessin. Le PDF reste dans le navigateur. MIT ; v0.1.3 du 4 déc., par doraTeX.</description>
+      <category>outil</category>
+      <category>libre</category>
+    </item>
+    <item>
+      <title>LionFoundry 0.17 — un éditeur de fontes libre qui exporte toute la famille d'un clic</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-06-lionfoundry-0-17-un-editeur-de-fontes-libre-qui-exporte-toute-la-famille-d-un-clic</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-06-lionfoundry-0-17-un-editeur-de-fontes-libre-qui-exporte-toute-la-famille-d-un-clic</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Dessin, approche, crénage et export de toute une famille en un clic. Installeurs Windows (ou version portable), macOS et Linux ; interface en 7 langues dont le français. Installeurs pas encore signés. GPL-3.0 ; v0.17.0 du 23 nov., statut expérimental, projet tout neuf.</description>
+      <category>outil</category>
+      <category>edition-fonte</category>
+      <category>libre</category>
+    </item>
     <item>
       <title>Nini Sans 1.101 — une néo-grotesque dessinée avec la plume d'un jeu d'icônes libre</title>
       <link>https://olanlive.github.io/revue-typographie/#2026-12-04-nini-sans-1-101-une-neo-grotesque-dessinee-avec-la-plume-d-un-jeu-d-icones-libre</link>
@@ -955,64 +1015,6 @@
       <description>Serif à fort contraste pour le texte, les titres et l’identité de marque : romain et italique du Regular au Bold, en statiques et en variable (wght), jeu Google Fonts Latin Core avec latin étendu, ponctuation et devises. Compilé avec gftools. OFL ; v1.001 publiée le 5 nov.</description>
       <category>ofl</category>
       <category>variable</category>
-      <category>display</category>
-    </item>
-    <item>
-      <title>Awami Nastaliq 3.500 — le nastaliq pour les langues du Pakistan</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-08-awami-nastaliq-3-500-le-nastaliq-pour-les-langues-du-pakistan</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-08-awami-nastaliq-3-500-le-nastaliq-pour-les-langues-du-pakistan</guid>
-      <pubDate>Sun, 08 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Police arabe de style nastaliq de SIL pour l’ourdou et les langues minoritaires d’Asie du Sud, avec tous leurs diacritiques et nuqtas. La 3.500 ajoute U+088F et ₹. Limite : moteur Graphite requis (LibreOffice, Firefox…). OFL ; sortie le 5 nov., version OpenType en préparation.</description>
-      <category>ofl</category>
-      <category>libre</category>
-      <category>lisibilite</category>
-    </item>
-    <item>
-      <title>AZ Letter Digger 0.1 — les bons mots pour éprouver une lettre</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-08-az-letter-digger-0-1-les-bons-mots-pour-eprouver-une-lettre</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-08-az-letter-digger-0-1-les-bons-mots-pour-eprouver-une-lettre</guid>
-      <pubDate>Sun, 08 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Plugin Glyphs 3 et 4 qui cherche les mots pour tester une lettre ou un glyphe (é, g k…) et les classe au lieu de les tirer au hasard comme word-o-mat, puis les ouvre dans un onglet d’édition. Gratuit, licence MIT ; v0.1 du 24 oct., renommé le 28 oct. Nécessite Glyphs (payant).</description>
-      <category>outil</category>
-      <category>edition-fonte</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>Glyph Atlas 1.6 — voir toutes les alternates d’une fonte sur Mac</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-08-glyph-atlas-1-6-voir-toutes-les-alternates-dune-fonte-sur-mac</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-08-glyph-atlas-1-6-voir-toutes-les-alternates-dune-fonte-sur-mac</guid>
-      <pubDate>Sun, 08 Nov 2026 09:00:00 +0100</pubDate>
-      <description>App macOS native : on tape du texte, elle montre chaque alternate, substitution contextuelle et ligature de la fonte, avec panneau d’axes variables et bascule des fonctions OpenType. La 1.6 filtre les glyphes par fonction. Gratuite, sans licence déclarée ; macOS 12+, non signée.</description>
-      <category>outil</category>
-      <category>appairage</category>
-    </item>
-    <item>
-      <title>Pentas Meong Seru 1.000 — une sans excentrique à petites capitales</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-07-pentas-meong-seru-1-000-une-sans-excentrique-a-petites-capitales</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-07-pentas-meong-seru-1-000-une-sans-excentrique-a-petites-capitales</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Sans pour affiches, titres musicaux et sites, qui tient aussi en texte courant : capitales presque rondes à côté de lettres étroites, vraies petites capitales, K et 4 singuliers. 8 graisses en variable et statiques. Dérivée de Reddit Sans Condensed. OFL ; v1.000 sortie le 7 nov.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>display</category>
-    </item>
-    <item>
-      <title>Collab Sans 1.000 — Inter aux terminaisons arrondies</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-07-collab-sans-1-000-inter-aux-terminaisons-arrondies</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-07-collab-sans-1-000-inter-aux-terminaisons-arrondies</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Néo-grotesque arrondie dérivée d’Inter : la lisibilité écran d’Inter avec des fins de traits en demi-cercle, plus douce pour une UI ou une identité. 9 graisses + italiques, 2 548 glyphes (latin étendu, cyrillique, grec, vietnamien). OFL ; v1.000 sortie le 3 nov.</description>
-      <category>ofl</category>
-      <category>ui</category>
-      <category>lisibilite</category>
-    </item>
-    <item>
-      <title>LXGW Marker Gothic KR 1.001 — le feutre passe au coréen</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-07-lxgw-marker-gothic-kr-1-001-le-feutre-passe-au-coreen</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-07-lxgw-marker-gothic-kr-1-001-le-feutre-passe-au-coreen</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Édition coréenne de LXGW Marker Gothic, police au feutre façon affichette (POP) issue de Tanugo : les 2 350 syllabes hangûl et 4 620 hanja de KS X 1001, plus le latin de la version d’origine. Utile pour du titrage manuscrit coréen. OFL ; v1.001 du 5 nov.</description>
-      <category>ofl</category>
       <category>display</category>
     </item>
   </channel>

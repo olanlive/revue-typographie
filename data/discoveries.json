@@ -3840,5 +3840,113 @@
    "label_en": "GitHub — matheusmota-dev-br/mathfonts",
    "url": "https://github.com/matheusmota-dev-br/mathfonts"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Interlude 1.3.1 — une police d'interface où latin et CJK partagent la même densité",
+  "name_en": "Interlude 1.3.1 — a UI typeface where Latin and CJK share the same density",
+  "summary": "Latin d'Inter et CJK de Pretendard, rééquilibrés pour une UI sur grille de 4 px. Variable : opsz 14–32, wght 100–900, wdth 75–125 ; webfont à sous-ensemble dynamique et paquet npm. La 1.3.1 centre les deux-points entre chiffres (12:34). OFL 1.1 ; releases régulières depuis mai.",
+  "summary_en": "Latin from Inter and CJK from Pretendard, rebalanced for UIs on a 4 px grid. Variable: opsz 14–32, wght 100–900, wdth 75–125; dynamic-subset webfont and an npm package. Version 1.3.1 centers colons between digits (12:34). OFL 1.1; regular releases since May.",
+  "url": "https://avanturation.com/interlude",
+  "tags": [
+   "ofl",
+   "variable",
+   "ui",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — avanturation/interlude",
+   "label_en": "GitHub — avanturation/interlude",
+   "url": "https://github.com/avanturation/interlude"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Paperf 0.410 — une sans où chaque caractère se lit pour ce qu'il est",
+  "name_en": "Paperf 0.410 — a sans where every character reads as itself",
+  "summary": "Partie de Funnel Sans, redessinée là où l'OCR se trompait, lettres agrandies : utile pour codes, montants, dates, empreintes. Six graisses + variable 300–800, chiffres tabulaires par défaut, 322 caractères latins, TTF et WOFF2. OFL 1.1 ; v0.410 du 5 déc., très jeune.",
+  "summary_en": "Started from Funnel Sans; every character OCR misread was redrawn and letters enlarged: handy for codes, amounts, dates, fingerprints. Six weights + variable 300–800, tabular figures by default, 322 Latin characters, TTF and WOFF2. OFL 1.1; v0.410 out Dec 5, very young.",
+  "url": "https://github.com/Uppercentile/paperf",
+  "tags": [
+   "ofl",
+   "variable",
+   "ui",
+   "lisibilite"
+  ],
+  "source": {
+   "label": "GitHub — Uppercentile/paperf",
+   "label_en": "GitHub — Uppercentile/paperf",
+   "url": "https://github.com/Uppercentile/paperf"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "name": "necromono — une mono black metal pour le terminal",
+  "name_en": "necromono — a black metal monospace for the terminal",
+  "summary": "Quatre styles : le Regular reste lisible, le Bold et l'italique (droite) font pousser des excroissances aux lettres. Ligatures à chasse constante, 594 caractères (latin accentué, box-drawing) ; calt et ss01 calment tout. Pour 13 pt sur Retina. OFL 1.1 ; sans release (20 nov.).",
+  "summary_en": "Four styles: the Regular stays readable, the Bold and the upright italic grow spikes from the letters. Width-neutral ligatures, 594 characters (accented Latin, box drawing); calt and ss01 tame it all. Drawn for 13 pt on Retina. OFL 1.1; no release yet, created Nov 20.",
+  "url": "https://github.com/sebinsua/necromono",
+  "tags": [
+   "ofl",
+   "code",
+   "display"
+  ],
+  "source": {
+   "label": "GitHub — sebinsua/necromono",
+   "label_en": "GitHub — sebinsua/necromono",
+   "url": "https://github.com/sebinsua/necromono"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Margazhi 2.000 — un titrage dessiné comme un kolam",
+  "name_en": "Margazhi 2.000 — a display face drawn as kolam",
+  "summary": "Chaque lettre est un pulli kolam (dessin au sol d'Inde du Sud) généré par une règle : capitales pleines, minuscules au trait, 12 motifs, 2 graisses, versions couleur. A–Z seulement, sans chiffres ni ponctuation. Démo web avec export PNG/SVG. OFL 1.1 ; v2.000 du 30 nov.",
+  "summary_en": "Each letter is a pulli kolam (South Indian floor drawing) generated from a rule: filled capitals, outline lowercase, 12 designs on the number row, 2 weights, colour versions. A–Z only, no digits or punctuation. Web demo with PNG/SVG export. OFL 1.1 (code MIT); v2.000 on Nov 30.",
+  "url": "https://github.com/aalok-thakkar/margazhi",
+  "tags": [
+   "ofl",
+   "display"
+  ],
+  "source": {
+   "label": "GitHub — aalok-thakkar/margazhi",
+   "label_en": "GitHub — aalok-thakkar/margazhi",
+   "url": "https://github.com/aalok-thakkar/margazhi"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "name": "PDF Analyzer 0.1.3 — voir les fontes embarquées d'un PDF, glyphe par glyphe",
+  "name_en": "PDF Analyzer 0.1.3 — see the fonts embedded in a PDF, glyph by glyph",
+  "summary": "Web app (en ligne, hors ligne ou en Docker) : fontes embarquées, contours et points de contrôle des glyphes, correspondance CID ↔ Unicode, glyphes manquants, plus arbre des objets et commandes de dessin. Le PDF reste dans le navigateur. MIT ; v0.1.3 du 4 déc., par doraTeX.",
+  "summary_en": "Web app (online, offline or in Docker): embedded fonts, glyph outlines and control points, CID ↔ Unicode mapping, missing glyphs, plus the object tree and drawing commands. The PDF stays in your browser. MIT; v0.1.3 on Dec 4, by doraTeX.",
+  "url": "https://github.com/doraTeX/PDFAnalyzer",
+  "tags": [
+   "outil",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — doraTeX/PDFAnalyzer",
+   "label_en": "GitHub — doraTeX/PDFAnalyzer",
+   "url": "https://github.com/doraTeX/PDFAnalyzer"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "name": "LionFoundry 0.17 — un éditeur de fontes libre qui exporte toute la famille d'un clic",
+  "name_en": "LionFoundry 0.17 — an open font editor that exports a whole family in one click",
+  "summary": "Dessin, approche, crénage et export de toute une famille en un clic. Installeurs Windows (ou version portable), macOS et Linux ; interface en 7 langues dont le français. Installeurs pas encore signés. GPL-3.0 ; v0.17.0 du 23 nov., statut expérimental, projet tout neuf.",
+  "summary_en": "Draw, space, kern and export a whole family in one click. Installers for Windows (or a portable version), macOS and Linux; UI in 7 languages including French. Installers are not signed yet. GPL-3.0; v0.17.0 on Nov 23, experimental status, brand-new project.",
+  "url": "https://github.com/danielcarli/lionfoundry",
+  "tags": [
+   "outil",
+   "edition-fonte",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — danielcarli/lionfoundry",
+   "label_en": "GitHub — danielcarli/lionfoundry",
+   "url": "https://github.com/danielcarli/lionfoundry"
+  }
  }
 ]
