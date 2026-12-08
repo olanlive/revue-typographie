@@ -3972,7 +3972,7 @@
   "date": "2026-12-08",
   "name": "Senklot — une sans variable dont on déplace le centre de gravité",
   "name_en": "Senklot — a variable sans whose centre of mass you can move",
-  "summary": "Née d'un fil à plomb : outre wght 300–800, deux axes (BLSY, BLSX) font monter, descendre ou glisser la masse des lettres sans changer les chasses, donc animables sans reflux du texte. Romain et vraie italique, 217 glyphes, site en français. OFL 1.1 ; sans release, créée le 20 nov.",
+  "summary": "Née d'un fil à plomb : outre wght 300–800, deux axes (BLSY, BLSX) font monter, descendre ou glisser la masse des lettres sans changer les chasses, donc animables sans reflux du texte. Romain, vraie italique, 217 glyphes, site en français. OFL 1.1 ; sans release, créée le 20 nov.",
   "summary_en": "Born from a plumb bob: besides wght 300–800, two axes (BLSY, BLSX) raise, sink or shift the letters' mass without changing advance widths, so they animate without reflowing text. Roman and true italic, 217 glyphs, site in EN/DE/FR. OFL 1.1; no release yet, created Nov 20.",
   "url": "https://paulwilke.github.io/senklot/",
   "tags": [
