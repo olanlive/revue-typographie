@@ -3948,5 +3948,97 @@
    "label_en": "GitHub — danielcarli/lionfoundry",
    "url": "https://github.com/danielcarli/lionfoundry"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "name": "Bad 14.000 — une géométrique variable sur trois axes, du texte au titrage",
+  "name_en": "Bad 14.000 — a geometric variable sans on three axes, from text to display",
+  "summary": "Relecture de Metropolis par Michael Wallner : wght 100–900, wdth 50–150, opsz 14–32 (le Text a des minuscules plus hautes et un approche plus large), italique à part. Petites capitales, chiffres tabulaires, zéro barré, flèches en calt, WOFF2. OFL 1.1 ; dépôt ouvert le 30 nov.",
+  "summary_en": "Michael Wallner's take on Metropolis: wght 100–900, wdth 50–150, opsz 14–32 (Text has a taller lowercase and looser spacing), separate italic. Small caps, tabular figures, slashed zero, arrows via calt, WOFF2. OFL 1.1; repository opened Nov 30.",
+  "url": "https://github.com/coderscantina/bad-font",
+  "tags": [
+   "ofl",
+   "variable",
+   "ui",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — coderscantina/bad-font",
+   "label_en": "GitHub — coderscantina/bad-font",
+   "url": "https://github.com/coderscantina/bad-font"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "name": "Senklot — une sans variable dont on déplace le centre de gravité",
+  "name_en": "Senklot — a variable sans whose centre of mass you can move",
+  "summary": "Née d'un fil à plomb : outre wght 300–800, deux axes (BLSY, BLSX) font monter, descendre ou glisser la masse des lettres sans changer les chasses, donc animables sans reflux du texte. Romain et vraie italique, 217 glyphes, site en français. OFL 1.1 ; sans release, créée le 20 nov.",
+  "summary_en": "Born from a plumb bob: besides wght 300–800, two axes (BLSY, BLSX) raise, sink or shift the letters' mass without changing advance widths, so they animate without reflowing text. Roman and true italic, 217 glyphs, site in EN/DE/FR. OFL 1.1; no release yet, created Nov 20.",
+  "url": "https://paulwilke.github.io/senklot/",
+  "tags": [
+   "ofl",
+   "variable",
+   "display",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — paulwilke/senklot",
+   "label_en": "GitHub — paulwilke/senklot",
+   "url": "https://github.com/paulwilke/senklot"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "name": "Korab Blur 1.0 — l'effet FF Blur, enfin en variable",
+  "name_en": "Korab Blur 1.0 — the FF Blur look, finally variable",
+  "summary": "Aileron (domaine public) flouté puis revectorisé lettre par lettre, à la manière du FF Blur de Neville Brody (1992). wght 200–900, opsz 18–96, 8 statiques, et Korab Morph, une fonte de survol qui passe du net au flou sans bouger le texte. OFL 1.1 ; v1.0 du 5 déc.",
+  "summary_en": "Aileron (public domain) blurred and retraced letter by letter, the way Neville Brody made FF Blur (1992). wght 200–900, opsz 18–96, 8 statics, plus Korab Morph, a hover font that goes from sharp to blurred without shifting the text. OFL 1.1; v1.0 out Dec 5.",
+  "url": "https://github.com/xvxsamuel/korab-blur",
+  "tags": [
+   "ofl",
+   "variable",
+   "display",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — xvxsamuel/korab-blur",
+   "label_en": "GitHub — xvxsamuel/korab-blur",
+   "url": "https://github.com/xvxsamuel/korab-blur"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "name": "Limen Mono 0.2.0 — les lettres d'Iosevka, les flèches de JetBrains Mono",
+  "name_en": "Limen Mono 0.2.0 — Iosevka's letters, JetBrains Mono's arrows",
+  "summary": "Pour l'éditeur et le terminal : 8 graisses avec italiques, largeur normale ou Cond (≈11 % de colonnes en plus), 75 ligatures JetBrains Mono, variantes Term, NL (sans ligatures) et NF (icônes Nerd Fonts). Latin et cyrillique. OFL 1.1 ; v0.2.0 du 7 déc., projet tout neuf.",
+  "summary_en": "For editors and terminals: 8 weights with italics, Normal or Cond width (≈11% more columns), 75 JetBrains Mono ligatures, Term, NL (no ligatures) and NF (Nerd Fonts icons) variants. Latin and Cyrillic. OFL 1.1; v0.2.0 out Dec 7, brand-new project.",
+  "url": "https://dyriavin.github.io/limen-mono/",
+  "tags": [
+   "ofl",
+   "code"
+  ],
+  "source": {
+   "label": "GitHub — dyriavin/limen-mono",
+   "label_en": "GitHub — dyriavin/limen-mono",
+   "url": "https://github.com/dyriavin/limen-mono"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "name": "Runes 1.2.1 — un éditeur de fontes libre en Rust pour Windows",
+  "name_en": "Runes 1.2.1 — an open font editor in Rust for Windows",
+  "summary": "Dessin (plume, pixel, coins arrondis, booléens, filtres de contour), composants pour les accents, approche et crénage par groupes, masters et fontes variables ; export TTF, OTF CFF, WOFF2, WOFF, UFO, SVG. Linux non officiel. MIT ; v1.2.1 du 7 déc., releases très rapides.",
+  "summary_en": "Drawing (pen, pixel, round corners, boolean path ops, outline filters), components for accented letters, spacing and group kerning, masters and variable fonts; exports TTF, OTF CFF, WOFF2, WOFF, UFO, SVG. Linux unofficial. MIT; v1.2.1 out Dec 7, very fast releases.",
+  "url": "https://github.com/Baanaanek/runes",
+  "tags": [
+   "outil",
+   "edition-fonte",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — Baanaanek/runes",
+   "label_en": "GitHub — Baanaanek/runes",
+   "url": "https://github.com/Baanaanek/runes"
+  }
  }
 ]

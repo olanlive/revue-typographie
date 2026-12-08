@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : 3D/VFX (voir `olanlive/revue-oss-3d
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-08 | Bad 14.000 — une géométrique variable sur trois axes, du texte au titrage | ofl, variable, ui, web | https://github.com/coderscantina/bad-font | https://olanlive.github.io/revue-typographie/#2026-12-08-bad-14-000-une-geometrique-variable-sur-trois-axes-du-texte-au-titrage |
+| 2026-12-08 | Senklot — une sans variable dont on déplace le centre de gravité | ofl, variable, display, web | https://paulwilke.github.io/senklot/ | https://olanlive.github.io/revue-typographie/#2026-12-08-senklot-une-sans-variable-dont-on-deplace-le-centre-de-gravite |
+| 2026-12-08 | Korab Blur 1.0 — l'effet FF Blur, enfin en variable | ofl, variable, display, web | https://github.com/xvxsamuel/korab-blur | https://olanlive.github.io/revue-typographie/#2026-12-08-korab-blur-1-0-l-effet-ff-blur-enfin-en-variable |
+| 2026-12-08 | Limen Mono 0.2.0 — les lettres d'Iosevka, les flèches de JetBrains Mono | ofl, code | https://dyriavin.github.io/limen-mono/ | https://olanlive.github.io/revue-typographie/#2026-12-08-limen-mono-0-2-0-les-lettres-d-iosevka-les-fleches-de-jetbrains-mono |
+| 2026-12-08 | Runes 1.2.1 — un éditeur de fontes libre en Rust pour Windows | outil, edition-fonte, libre | https://github.com/Baanaanek/runes | https://olanlive.github.io/revue-typographie/#2026-12-08-runes-1-2-1-un-editeur-de-fontes-libre-en-rust-pour-windows |
 | 2026-12-06 | Interlude 1.3.1 — une police d'interface où latin et CJK partagent la même densité | ofl, variable, ui, web | https://avanturation.com/interlude | https://olanlive.github.io/revue-typographie/#2026-12-06-interlude-1-3-1-une-police-d-interface-ou-latin-et-cjk-partagent-la-meme-densite |
 | 2026-12-06 | Paperf 0.410 — une sans où chaque caractère se lit pour ce qu'il est | ofl, variable, ui, lisibilite | https://github.com/Uppercentile/paperf | https://olanlive.github.io/revue-typographie/#2026-12-06-paperf-0-410-une-sans-ou-chaque-caractere-se-lit-pour-ce-qu-il-est |
 | 2026-12-06 | necromono — une mono black metal pour le terminal | ofl, code, display | https://github.com/sebinsua/necromono | https://olanlive.github.io/revue-typographie/#2026-12-06-necromono-une-mono-black-metal-pour-le-terminal |

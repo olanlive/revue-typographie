@@ -5,8 +5,60 @@
     <link>https://olanlive.github.io/revue-typographie/en/</link>
     <description>Free typography watch: typefaces, foundries and tools.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bad 14.000 — a geometric variable sans on three axes, from text to display</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-08-bad-14-000-une-geometrique-variable-sur-trois-axes-du-texte-au-titrage</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-08-bad-14-000-une-geometrique-variable-sur-trois-axes-du-texte-au-titrage</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Michael Wallner's take on Metropolis: wght 100–900, wdth 50–150, opsz 14–32 (Text has a taller lowercase and looser spacing), separate italic. Small caps, tabular figures, slashed zero, arrows via calt, WOFF2. OFL 1.1; repository opened Nov 30.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Senklot — a variable sans whose centre of mass you can move</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-08-senklot-une-sans-variable-dont-on-deplace-le-centre-de-gravite</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-08-senklot-une-sans-variable-dont-on-deplace-le-centre-de-gravite</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Born from a plumb bob: besides wght 300–800, two axes (BLSY, BLSX) raise, sink or shift the letters' mass without changing advance widths, so they animate without reflowing text. Roman and true italic, 217 glyphs, site in EN/DE/FR. OFL 1.1; no release yet, created Nov 20.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>display</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Korab Blur 1.0 — the FF Blur look, finally variable</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-08-korab-blur-1-0-l-effet-ff-blur-enfin-en-variable</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-08-korab-blur-1-0-l-effet-ff-blur-enfin-en-variable</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Aileron (public domain) blurred and retraced letter by letter, the way Neville Brody made FF Blur (1992). wght 200–900, opsz 18–96, 8 statics, plus Korab Morph, a hover font that goes from sharp to blurred without shifting the text. OFL 1.1; v1.0 out Dec 5.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>display</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Limen Mono 0.2.0 — Iosevka's letters, JetBrains Mono's arrows</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-08-limen-mono-0-2-0-les-lettres-d-iosevka-les-fleches-de-jetbrains-mono</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-08-limen-mono-0-2-0-les-lettres-d-iosevka-les-fleches-de-jetbrains-mono</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>For editors and terminals: 8 weights with italics, Normal or Cond width (≈11% more columns), 75 JetBrains Mono ligatures, Term, NL (no ligatures) and NF (Nerd Fonts icons) variants. Latin and Cyrillic. OFL 1.1; v0.2.0 out Dec 7, brand-new project.</description>
+      <category>ofl</category>
+      <category>code</category>
+    </item>
+    <item>
+      <title>Runes 1.2.1 — an open font editor in Rust for Windows</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-08-runes-1-2-1-un-editeur-de-fontes-libre-en-rust-pour-windows</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-08-runes-1-2-1-un-editeur-de-fontes-libre-en-rust-pour-windows</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Drawing (pen, pixel, round corners, boolean path ops, outline filters), components for accented letters, spacing and group kerning, masters and variable fonts; exports TTF, OTF CFF, WOFF2, WOFF, UFO, SVG. Linux unofficial. MIT; v1.2.1 out Dec 7, very fast releases.</description>
+      <category>outil</category>
+      <category>edition-fonte</category>
+      <category>libre</category>
+    </item>
     <item>
       <title>Interlude 1.3.1 — a UI typeface where Latin and CJK share the same density</title>
       <link>https://olanlive.github.io/revue-typographie/en/#2026-12-06-interlude-1-3-1-une-police-d-interface-ou-latin-et-cjk-partagent-la-meme-densite</link>
@@ -966,56 +1018,6 @@
       <category>libre</category>
       <category>code</category>
       <category>web</category>
-    </item>
-    <item>
-      <title>Shalymenov Block 1.102 — compact Latin and Cyrillic headlines</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-09-shalymenov-block-1-102-un-titrage-compact-latin-et-cyrillique</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-09-shalymenov-block-1-102-un-titrage-compact-latin-et-cyrillique</guid>
-      <pubDate>Mon, 09 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A compact, angular geometric display face in Light, Regular, Bold and ExtraBold, for Latin and Cyrillic. Editable UFO masters, a reproducible fontmake build, ready WOFF2. Submitted to Google Fonts, not yet accepted. OFL with no reserved name; v1.102.</description>
-      <category>ofl</category>
-      <category>display</category>
-    </item>
-    <item>
-      <title>Tokenizer Mono 0.2.0 — see an LLM's tokens as you type</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-09-tokenizer-mono-0-2-0-voir-les-tokens-dun-llm-en-tapant</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-09-tokenizer-mono-0-2-0-voir-les-tokens-dun-llm-en-tapant</guid>
-      <pubDate>Mon, 09 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A COLR color font on IBM Plex Mono: its GSUB rules mimic 28 tokenizers (GPT-4o, Llama, Qwen…) and highlight each token, no JavaScript, at about 98% measured agreement. Without COLR it stays Plex Mono. Experimental; no license file in the repo.</description>
-      <category>code</category>
-      <category>outil</category>
-    </item>
-    <item>
-      <title>Arris 1.015 — a chamfered sans with its own mono</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-08-arris-1-015-une-sans-chanfreinee-avec-sa-mono</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-08-arris-1-015-une-sans-chanfreinee-avec-sa-mono</guid>
-      <pubDate>Sun, 08 Nov 2026 09:00:00 +0100</pubDate>
-      <description>An octagonal geometric sans, every corner cut at 45°, grown from a watch face's digits. Nine weights, a cursive italic, variable (wght, GRAD, WTCH) and Arris Mono for code: 105 ligatures, Powerline, Latin, Cyrillic, Greek. OFL; v1.015 out Nov 8.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>display</category>
-      <category>code</category>
-    </item>
-    <item>
-      <title>fontzz — 36 variable families generated in code</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-08-fontzz-36-familles-variables-generees-par-code</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-08-fontzz-36-familles-variables-generees-par-code</guid>
-      <pubDate>Sun, 08 Nov 2026 09:00:00 +0100</pubDate>
-      <description>36 families drawn by a Python generator: 12 sans, 12 serifs, 9 display (Didone, Art Deco, dot matrix…) and 3 monos, each variable from 100 to 900 with 9 statics and WOFF2. Latin only, no italics or hinting yet. OFL; announced Nov 2, no version number.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>display</category>
-      <category>web</category>
-    </item>
-    <item>
-      <title>Curto Serif 1.001 — a high-contrast editorial serif</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-08-curto-serif-1-001-un-serif-editorial-contraste</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-08-curto-serif-1-001-un-serif-editorial-contraste</guid>
-      <pubDate>Sun, 08 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A high-contrast serif for text, headlines and brand identities: roman and italic from Regular to Bold, static and variable (wght), Google Fonts Latin Core glyph set with extended Latin, punctuation and currencies. Built with gftools. OFL; v1.001 published Nov 5.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>display</category>
     </item>
   </channel>
 </rss>
