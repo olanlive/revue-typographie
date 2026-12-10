@@ -4040,5 +4040,95 @@
    "label_en": "GitHub — Baanaanek/runes",
    "url": "https://github.com/Baanaanek/runes"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Compatifont 0.3.0 — des remplaçants libres d'Arial, Calibri ou Segoe UI aux mêmes chasses",
+  "name_en": "Compatifont 0.3.0 — open stand-ins for Arial, Calibri or Segoe UI with matching widths",
+  "summary": "Fontes OFL (Arimo CF pour Arial, Celeborn CF pour Calibri, Intos CF pour Aptos, Sindar CF pour Segoe UI…) aux chasses des fontes Windows et Office : mêmes coupures de ligne sans les fichiers propriétaires. Plus un vérificateur en ligne de commande. Outils MIT ; v0.3.0 du 7 déc.",
+  "summary_en": "OFL fonts (Arimo CF for Arial, Celeborn CF for Calibri, Intos CF for Aptos, Sindar CF for Segoe UI…) with the advance widths of Windows and Office fonts: same line breaks without the proprietary files. Plus a command-line checker. Tools MIT; v0.3.0 out Dec 7.",
+  "url": "https://compatifont.com",
+  "tags": [
+   "ofl",
+   "outil",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — osolmaz/compatifont",
+   "label_en": "GitHub — osolmaz/compatifont",
+   "url": "https://github.com/osolmaz/compatifont"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Inter Math Complete et Inter Monoslab 1.0.0 — les maths et le code assortis à Inter",
+  "name_en": "Inter Math Complete and Inter Monoslab 1.0.0 — math and code to match Inter",
+  "summary": "Inter Math complétée (table MATH pour Typst, LuaLaTeX, XeLaTeX, Word, MathML) et Inter Monoslab, une Iosevka Slab recalée sur la hauteur d'x d'Inter : texte, formules et code au même corps. Neuf graisses, sans lien officiel avec Inter. OFL 1.1 ; v1.0.0 du 29 nov.",
+  "summary_en": "Inter Math with every math alphabet filled in (MATH table for Typst, LuaLaTeX, XeLaTeX, Word, MathML) and Inter Monoslab, Iosevka Slab resized to Inter's x-height: text, formulas and code at one size. Nine weights, not made by the Inter project. OFL 1.1; v1.0.0 out Nov 29.",
+  "url": "https://github.com/navh/inter-math-complete",
+  "tags": [
+   "ofl",
+   "code",
+   "appairage"
+  ],
+  "source": {
+   "label": "GitHub — navh/inter-math-complete",
+   "label_en": "GitHub — navh/inter-math-complete",
+   "url": "https://github.com/navh/inter-math-complete"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Titillium Web Variable 1.0 — la Titillium de Google Fonts, en variable et réparée",
+  "name_en": "Titillium Web Variable 1.0 — Google Fonts' Titillium, made variable and repaired",
+  "summary": "La sans de l'Accademia di Belle Arti di Urbino reconstruite en variable : wght 200–900, ou une version Lite 400–600 pour l'interface. Glyphes cassés des statiques corrigés (÷, ◊, Ţ…), chasses du Black revues, WOFF2 et sous-ensembles Latin. OFL 1.1 ; v1.0 du 26 nov.",
+  "summary_en": "The Accademia di Belle Arti di Urbino sans rebuilt as a variable font: wght 200–900, or a Lite 400–600 build for UI. Broken glyphs from the statics fixed (÷, ◊, Ţ…), Black weight widths corrected, WOFF2 and Latin subsets. OFL 1.1; v1.0 out Nov 26.",
+  "url": "https://osbre.github.io/titillium-web-variable/",
+  "tags": [
+   "ofl",
+   "variable",
+   "ui",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — osbre/titillium-web-variable",
+   "label_en": "GitHub — osbre/titillium-web-variable",
+   "url": "https://github.com/osbre/titillium-web-variable"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Legible Sans — une sans aux chasses égalisées pour les textes courts",
+  "name_en": "Legible Sans — a sans with evened-out widths for short text",
+  "summary": "Trois fontes Roboto mêlées : i, j, l, t élargis comme en mono, capitales, m et w un peu resserrés, chiffres alignés, I, l et 1 tous distincts. Pour listes, étiquettes, horaires ou références sur écran étroit. Regular, Medium, Bold. OFL 1.1 ; créée le 7 déc., pas de release.",
+  "summary_en": "Three Roboto fonts mixed: i, j, l, t widened as in a monospace, capitals, m and w slightly narrowed, tabular-aligned digits, I, l and 1 all distinct. For lists, labels, timetables or part numbers on narrow screens. Regular, Medium, Bold. OFL 1.1; created Dec 7, no release yet.",
+  "url": "https://github.com/its-coughfee/legible-sans",
+  "tags": [
+   "ofl",
+   "ui",
+   "lisibilite"
+  ],
+  "source": {
+   "label": "GitHub — its-coughfee/legible-sans",
+   "label_en": "GitHub — its-coughfee/legible-sans",
+   "url": "https://github.com/its-coughfee/legible-sans"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "name": "字集 FontManager 2.0 — un gestionnaire de fontes natif en Rust pour Windows",
+  "name_en": "字集 FontManager 2.0 — a native Rust font manager for Windows",
+  "summary": "Windows 10/11 x64, sans WebView ni compte : aperçu DirectWrite (fontes couleur, axes variables), repérage des glyphes manquants, « jeux d'activation » par projet qui activent des fontes sans les installer. Portable. MIT ; v2.0.0 du 10 déc., doc en chinois, tout jeune.",
+  "summary_en": "For Windows 10/11 x64, no WebView or account: DirectWrite previews (colour fonts, variable axis sliders), missing-glyph detection, per-project activation sets that turn fonts on without installing them. Portable. MIT; v2.0.0 out Dec 10, docs in Chinese, very young.",
+  "url": "https://github.com/JourneyHua/font-manager",
+  "tags": [
+   "outil",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — JourneyHua/font-manager",
+   "label_en": "GitHub — JourneyHua/font-manager",
+   "url": "https://github.com/JourneyHua/font-manager"
+  }
  }
 ]

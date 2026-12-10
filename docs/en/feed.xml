@@ -5,8 +5,58 @@
     <link>https://olanlive.github.io/revue-typographie/en/</link>
     <description>Free typography watch: typefaces, foundries and tools.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Compatifont 0.3.0 — open stand-ins for Arial, Calibri or Segoe UI with matching widths</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-10-compatifont-0-3-0-des-remplacants-libres-d-arial-calibri-ou-segoe-ui-aux-memes-chasses</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-10-compatifont-0-3-0-des-remplacants-libres-d-arial-calibri-ou-segoe-ui-aux-memes-chasses</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>OFL fonts (Arimo CF for Arial, Celeborn CF for Calibri, Intos CF for Aptos, Sindar CF for Segoe UI…) with the advance widths of Windows and Office fonts: same line breaks without the proprietary files. Plus a command-line checker. Tools MIT; v0.3.0 out Dec 7.</description>
+      <category>ofl</category>
+      <category>outil</category>
+      <category>libre</category>
+    </item>
+    <item>
+      <title>Inter Math Complete and Inter Monoslab 1.0.0 — math and code to match Inter</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-10-inter-math-complete-et-inter-monoslab-1-0-0-les-maths-et-le-code-assortis-a-inter</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-10-inter-math-complete-et-inter-monoslab-1-0-0-les-maths-et-le-code-assortis-a-inter</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Inter Math with every math alphabet filled in (MATH table for Typst, LuaLaTeX, XeLaTeX, Word, MathML) and Inter Monoslab, Iosevka Slab resized to Inter's x-height: text, formulas and code at one size. Nine weights, not made by the Inter project. OFL 1.1; v1.0.0 out Nov 29.</description>
+      <category>ofl</category>
+      <category>code</category>
+      <category>appairage</category>
+    </item>
+    <item>
+      <title>Titillium Web Variable 1.0 — Google Fonts' Titillium, made variable and repaired</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-10-titillium-web-variable-1-0-la-titillium-de-google-fonts-en-variable-et-reparee</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-10-titillium-web-variable-1-0-la-titillium-de-google-fonts-en-variable-et-reparee</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The Accademia di Belle Arti di Urbino sans rebuilt as a variable font: wght 200–900, or a Lite 400–600 build for UI. Broken glyphs from the statics fixed (÷, ◊, Ţ…), Black weight widths corrected, WOFF2 and Latin subsets. OFL 1.1; v1.0 out Nov 26.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Legible Sans — a sans with evened-out widths for short text</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-10-legible-sans-une-sans-aux-chasses-egalisees-pour-les-textes-courts</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-10-legible-sans-une-sans-aux-chasses-egalisees-pour-les-textes-courts</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Three Roboto fonts mixed: i, j, l, t widened as in a monospace, capitals, m and w slightly narrowed, tabular-aligned digits, I, l and 1 all distinct. For lists, labels, timetables or part numbers on narrow screens. Regular, Medium, Bold. OFL 1.1; created Dec 7, no release yet.</description>
+      <category>ofl</category>
+      <category>ui</category>
+      <category>lisibilite</category>
+    </item>
+    <item>
+      <title>字集 FontManager 2.0 — a native Rust font manager for Windows</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-10-fontmanager-2-0-un-gestionnaire-de-fontes-natif-en-rust-pour-windows</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-10-fontmanager-2-0-un-gestionnaire-de-fontes-natif-en-rust-pour-windows</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>For Windows 10/11 x64, no WebView or account: DirectWrite previews (colour fonts, variable axis sliders), missing-glyph detection, per-project activation sets that turn fonts on without installing them. Portable. MIT; v2.0.0 out Dec 10, docs in Chinese, very young.</description>
+      <category>outil</category>
+      <category>libre</category>
+    </item>
     <item>
       <title>Bad 14.000 — a geometric variable sans on three axes, from text to display</title>
       <link>https://olanlive.github.io/revue-typographie/en/#2026-12-08-bad-14-000-une-geometrique-variable-sur-trois-axes-du-texte-au-titrage</link>
@@ -971,53 +1021,6 @@
       <category>ofl</category>
       <category>variable</category>
       <category>display</category>
-    </item>
-    <item>
-      <title>Skrifttype 1.0.0 — activate fonts on demand on Windows</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-10-skrifttype-1-0-0-activer-ses-fontes-a-la-demande-sous-windows</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-10-skrifttype-1-0-0-activer-ses-fontes-a-la-demande-sous-windows</guid>
-      <pubDate>Tue, 10 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A local font manager: it catalogues your folders without moving anything, sorts serif, sans, mono, script, and activates a font for every app without installing it. Collections, comparison, glyph map. MIT, free; 1.0.0 out Nov 9, some rough edges left.</description>
-      <category>outil</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>Fontarium 1.2.0 — inspect a font with F3 in Total Commander</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-10-fontarium-1-2-0-inspecter-une-fonte-dun-f3-dans-total-commander</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-10-fontarium-1-2-0-inspecter-une-fonte-dun-f3-dans-total-commander</guid>
-      <pubDate>Tue, 10 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A Lister plugin for Total Commander: press F3 on a TTF, OTF or WOFF2 to see the font, with sliders for variable axes, OpenType feature toggles, a glyph inspector and license details. It also activates fonts. Freeware, not open source; v1.2.0 out Nov 9.</description>
-      <category>outil</category>
-      <category>variable</category>
-    </item>
-    <item>
-      <title>Wiggle Wiggle 1.000 — a graffiti marker that wobbles</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-09-wiggle-wiggle-1-000-un-marqueur-graffiti-qui-tremble</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-09-wiggle-wiggle-1-000-un-marqueur-graffiti-qui-tremble</guid>
-      <pubDate>Mon, 09 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A graffiti felt-tip in Light, Regular and Bold: three alternates per glyph, rotated by calt so no two identical letters match; ss01 and ss02 hold the frames of a boil effect you can animate in CSS. Full ASCII. OFL; v1.000 out Nov 7.</description>
-      <category>ofl</category>
-      <category>display</category>
-      <category>web</category>
-    </item>
-    <item>
-      <title>Garamonto Code 1.1 — a fixed-width Garamond for code</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-09-garamonto-code-1-1-un-garamond-a-chasse-fixe-pour-le-code</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-09-garamonto-code-1-1-un-garamond-a-chasse-fixe-pour-le-code</guid>
-      <pubDate>Mon, 09 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A serif mono drawn from EB Garamond, with JetBrains Mono for symbols: Regular, Medium, Bold and italics, 150 exact-width coding ligatures, dotted zero (ss01 for a plain one), old-style figures. FontForge sources. OFL; a young project, v1.1 from Nov 3.</description>
-      <category>ofl</category>
-      <category>code</category>
-    </item>
-    <item>
-      <title>Monostain 1.0.0 — a code-drawn mono in the public domain</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-09-monostain-1-0-0-une-mono-ecrite-en-code-dans-le-domaine-public</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-09-monostain-1-0-0-une-mono-ecrite-en-code-dans-le-domaine-public</guid>
-      <pubDate>Mon, 09 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A mono inspired by JetBrains Mono, each glyph a centerline stroked by skia-pathops. Regular, Bold and italics, 383 characters (Latin Extended-A, arrows, box drawing), dotted 0 and distinct 1 l I |. Served by CDN. CC0; v1.0.0 from Nov 8.</description>
-      <category>libre</category>
-      <category>code</category>
-      <category>web</category>
     </item>
   </channel>
 </rss>
