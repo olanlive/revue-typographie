@@ -4130,5 +4130,114 @@
    "label_en": "GitHub — JourneyHua/font-manager",
    "url": "https://github.com/JourneyHua/font-manager"
   }
+ },
+ {
+  "date": "2026-12-12",
+  "name": "Source Arabic Sans 1.032 — l'arabe de la famille Source, pensé pour l'interface",
+  "name_en": "Source Arabic Sans 1.032 — the Source family's Arabic, designed for UI",
+  "summary": "Adobe publie sur GitHub l'arabe de Source Sans, dessiné par Paul D. Hunt pour les interfaces : sept graisses de ExtraLight à Black, en OTF, TTF, WOFF et WOFF2, sources UFO compilables avec l'AFDKO. Pour une UI bilingue cohérente. OFL 1.1 ; v1.032 du 9 déc.",
+  "summary_en": "Adobe puts Source Sans's Arabic companion on GitHub, drawn by Paul D. Hunt for user interfaces: seven weights from ExtraLight to Black, in OTF, TTF, WOFF and WOFF2, with UFO sources that build with the AFDKO. For consistent bilingual UI. OFL 1.1; v1.032 out Dec 9.",
+  "url": "https://github.com/adobe-fonts/source-arabic-sans",
+  "tags": [
+   "ofl",
+   "ui",
+   "fonderie"
+  ],
+  "source": {
+   "label": "GitHub — adobe-fonts/source-arabic-sans",
+   "label_en": "GitHub — adobe-fonts/source-arabic-sans",
+   "url": "https://github.com/adobe-fonts/source-arabic-sans"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "name": "Krona One Variable 1.030 — la large géométrique de Google Fonts, de 300 à 700",
+  "name_en": "Krona One Variable 1.030 — Google Fonts' wide geometric, from 300 to 700",
+  "summary": "Extension indépendante de Krona One, qui n'existait qu'en Regular : un axe wght 300–700 (Light à Bold) dans un seul TTF ou WOFF2, cinq masters UFO, build Python reproductible. Pour des titres larges avec une vraie hiérarchie de graisses. OFL 1.1 ; v1.030 du 9 déc.",
+  "summary_en": "An independent extension of Krona One, which only came in Regular: a wght 300–700 axis (Light to Bold) in a single TTF or WOFF2, five UFO masters, reproducible Python build. For wide headlines with a real weight hierarchy. OFL 1.1; v1.030 out Dec 9.",
+  "url": "https://github.com/BakalaStudio/additional-weights-for-krona-one",
+  "tags": [
+   "ofl",
+   "variable",
+   "display",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — BakalaStudio/additional-weights-for-krona-one",
+   "label_en": "GitHub — BakalaStudio/additional-weights-for-krona-one",
+   "url": "https://github.com/BakalaStudio/additional-weights-for-krona-one"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "name": "Arboryx et Arboryx Mono — une serif et sa mono pour documents et terminal",
+  "name_en": "Arboryx and Arboryx Mono — a serif and its mono for documents and terminals",
+  "summary": "Deux familles à empattements, quatre styles chacune : la proportionnelle (crénage, ligatures f, chiffres tabulaires) et la mono pour le code. Environ 1 800 caractères : latin, grec polytonique, cyrillique, maths, filets. OFL 1.1 ; en cours, défauts listés, sans release.",
+  "summary_en": "Two serif families, four styles each: the proportional one (kerning, f-ligatures, tabular figures) and the mono for code. About 1,800 characters: Latin, polytonic Greek, Cyrillic, math, box drawing. OFL 1.1; work in progress, known faults listed, no release yet.",
+  "url": "https://github.com/wmarklloyd/arboryx",
+  "tags": [
+   "ofl",
+   "code",
+   "appairage"
+  ],
+  "source": {
+   "label": "GitHub — wmarklloyd/arboryx",
+   "label_en": "GitHub — wmarklloyd/arboryx",
+   "url": "https://github.com/wmarklloyd/arboryx"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "name": "Fontsketch 0.1.0 — dessiner une lettre pour retrouver la fonte libre",
+  "name_en": "Fontsketch 0.1.0 — draw a letter to find the free font",
+  "summary": "On trace une lettre de mémoire, l'outil la reconnaît et classe 1 676 Google Fonts et 30 fontes OFL de Codeberg ; une deuxième lettre affine, filtre italique, et des équivalents libres de fontes payantes (Jost pour Futura). Tout dans le navigateur. MIT ; v0.1.0 du 10 déc.",
+  "summary_en": "Draw a letter from memory, the tool recognises it and ranks 1,676 Google Fonts and 30 OFL fonts from Codeberg; a second letter narrows it down, there is an italic filter, and free stand-ins for paid fonts (Jost for Futura). All in the browser. MIT; v0.1.0 out Dec 10.",
+  "url": "https://fontsketch.intincrab.com",
+  "tags": [
+   "outil",
+   "google-fonts",
+   "appairage"
+  ],
+  "source": {
+   "label": "GitHub — intincrab/fontsketch",
+   "label_en": "GitHub — intincrab/fontsketch",
+   "url": "https://github.com/intincrab/fontsketch"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "name": "Monofy — rendre monospace une fonte OFL, dans le navigateur",
+  "name_en": "Monofy — make an OFL font monospaced, in the browser",
+  "summary": "On dépose les statiques d'une famille OFL, on règle la largeur de cellule et les barres des lettres étroites ; l'aperçu signale les glyphes écrasés ou qui débordent, puis un zip d'OTF avec OFL.txt et FONTLOG. Rien n'est envoyé. Outil MIT ; créé le 10 déc., sans release.",
+  "summary_en": "Drop the static files of an OFL family, set the cell width and the serif bars on narrow letters; the preview flags squeezed or overflowing glyphs, then you get a zip of OTFs with OFL.txt and a FONTLOG. Nothing is uploaded. MIT tool; created Dec 10, no release yet.",
+  "url": "https://sursly.github.io/monofy/",
+  "tags": [
+   "outil",
+   "code",
+   "edition-fonte"
+  ],
+  "source": {
+   "label": "GitHub — sursly/monofy",
+   "label_en": "GitHub — sursly/monofy",
+   "url": "https://github.com/sursly/monofy"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "name": "font-shard 1.1.1 — découper les grosses fontes web en tranches unicode-range",
+  "name_en": "font-shard 1.1.1 — split large web fonts into unicode-range shards",
+  "summary": "Cœur Rust exposé à Node : un TTF, OTF ou WOFF2 devient des tranches WOFF2 et une CSS en unicode-range, le navigateur ne charge que ce que la page affiche. Pensé pour le CJK, garde les liens de mise en forme OpenType ; plugin Vite. Apache 2.0 ; v1.1.1 du 8 déc.",
+  "summary_en": "A Rust core exposed to Node: a TTF, OTF or WOFF2 becomes WOFF2 shards plus unicode-range CSS, so browsers only load what the page shows. Built for CJK, keeps OpenType shaping relationships; Vite plugin included. Apache 2.0; v1.1.1 out Dec 8.",
+  "url": "https://github.com/syhily/font-shard",
+  "tags": [
+   "outil",
+   "web",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — syhily/font-shard",
+   "label_en": "GitHub — syhily/font-shard",
+   "url": "https://github.com/syhily/font-shard"
+  }
  }
 ]

@@ -5,8 +5,69 @@
     <link>https://olanlive.github.io/revue-typographie/</link>
     <description>Veille typographique libre : polices, fonderies et outils.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Source Arabic Sans 1.032 — l'arabe de la famille Source, pensé pour l'interface</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-12-source-arabic-sans-1-032-l-arabe-de-la-famille-source-pense-pour-l-interface</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-12-source-arabic-sans-1-032-l-arabe-de-la-famille-source-pense-pour-l-interface</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Adobe publie sur GitHub l'arabe de Source Sans, dessiné par Paul D. Hunt pour les interfaces : sept graisses de ExtraLight à Black, en OTF, TTF, WOFF et WOFF2, sources UFO compilables avec l'AFDKO. Pour une UI bilingue cohérente. OFL 1.1 ; v1.032 du 9 déc.</description>
+      <category>ofl</category>
+      <category>ui</category>
+      <category>fonderie</category>
+    </item>
+    <item>
+      <title>Krona One Variable 1.030 — la large géométrique de Google Fonts, de 300 à 700</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-12-krona-one-variable-1-030-la-large-geometrique-de-google-fonts-de-300-a-700</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-12-krona-one-variable-1-030-la-large-geometrique-de-google-fonts-de-300-a-700</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension indépendante de Krona One, qui n'existait qu'en Regular : un axe wght 300–700 (Light à Bold) dans un seul TTF ou WOFF2, cinq masters UFO, build Python reproductible. Pour des titres larges avec une vraie hiérarchie de graisses. OFL 1.1 ; v1.030 du 9 déc.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>display</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Arboryx et Arboryx Mono — une serif et sa mono pour documents et terminal</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-12-arboryx-et-arboryx-mono-une-serif-et-sa-mono-pour-documents-et-terminal</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-12-arboryx-et-arboryx-mono-une-serif-et-sa-mono-pour-documents-et-terminal</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Deux familles à empattements, quatre styles chacune : la proportionnelle (crénage, ligatures f, chiffres tabulaires) et la mono pour le code. Environ 1 800 caractères : latin, grec polytonique, cyrillique, maths, filets. OFL 1.1 ; en cours, défauts listés, sans release.</description>
+      <category>ofl</category>
+      <category>code</category>
+      <category>appairage</category>
+    </item>
+    <item>
+      <title>Fontsketch 0.1.0 — dessiner une lettre pour retrouver la fonte libre</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-12-fontsketch-0-1-0-dessiner-une-lettre-pour-retrouver-la-fonte-libre</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-12-fontsketch-0-1-0-dessiner-une-lettre-pour-retrouver-la-fonte-libre</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>On trace une lettre de mémoire, l'outil la reconnaît et classe 1 676 Google Fonts et 30 fontes OFL de Codeberg ; une deuxième lettre affine, filtre italique, et des équivalents libres de fontes payantes (Jost pour Futura). Tout dans le navigateur. MIT ; v0.1.0 du 10 déc.</description>
+      <category>outil</category>
+      <category>google-fonts</category>
+      <category>appairage</category>
+    </item>
+    <item>
+      <title>Monofy — rendre monospace une fonte OFL, dans le navigateur</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-12-monofy-rendre-monospace-une-fonte-ofl-dans-le-navigateur</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-12-monofy-rendre-monospace-une-fonte-ofl-dans-le-navigateur</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>On dépose les statiques d'une famille OFL, on règle la largeur de cellule et les barres des lettres étroites ; l'aperçu signale les glyphes écrasés ou qui débordent, puis un zip d'OTF avec OFL.txt et FONTLOG. Rien n'est envoyé. Outil MIT ; créé le 10 déc., sans release.</description>
+      <category>outil</category>
+      <category>code</category>
+      <category>edition-fonte</category>
+    </item>
+    <item>
+      <title>font-shard 1.1.1 — découper les grosses fontes web en tranches unicode-range</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-12-font-shard-1-1-1-decouper-les-grosses-fontes-web-en-tranches-unicode-range</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-12-font-shard-1-1-1-decouper-les-grosses-fontes-web-en-tranches-unicode-range</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Cœur Rust exposé à Node : un TTF, OTF ou WOFF2 devient des tranches WOFF2 et une CSS en unicode-range, le navigateur ne charge que ce que la page affiche. Pensé pour le CJK, garde les liens de mise en forme OpenType ; plugin Vite. Apache 2.0 ; v1.1.1 du 8 déc.</description>
+      <category>outil</category>
+      <category>web</category>
+      <category>libre</category>
+    </item>
     <item>
       <title>Compatifont 0.3.0 — des remplaçants libres d'Arial, Calibri ou Segoe UI aux mêmes chasses</title>
       <link>https://olanlive.github.io/revue-typographie/#2026-12-10-compatifont-0-3-0-des-remplacants-libres-d-arial-calibri-ou-segoe-ui-aux-memes-chasses</link>
@@ -959,68 +1020,6 @@
       <category>display</category>
       <category>code</category>
       <category>web</category>
-    </item>
-    <item>
-      <title>Threadline 1.0.0 — des lettres brodées pour le jeu et l’UI</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-11-threadline-1-0-0-des-lettres-brodees-pour-le-jeu-et-lui</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-11-threadline-1-0-0-des-lettres-brodees-pour-le-jeu-et-lui</guid>
-      <pubDate>Wed, 11 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Famille au fil cousu en six styles (Running, Satin, Applique, Plain, Woven, Chain) : Woven pour les gros titres, Satin et Plain restent lisibles en petit. 352 caractères, Latin Core de Google Fonts, TTF et WOFF2. OFL ; v1.0.0 du 9 nov.</description>
-      <category>ofl</category>
-      <category>display</category>
-      <category>ui</category>
-    </item>
-    <item>
-      <title>OCR-Bitcoin 2.0 — l’OCR-B en chasse fixe pour les afficheurs</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-11-ocr-bitcoin-2-0-locr-b-en-chasse-fixe-pour-les-afficheurs</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-11-ocr-bitcoin-2-0-locr-b-en-chasse-fixe-pour-les-afficheurs</guid>
-      <pubDate>Wed, 11 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Mono retracée d’OCR-B pour terminaux et afficheurs : Latin-1 complet, page de code 437 entière (cadres, blocs, pictos DOS), signe ₿ et 100 icônes Bitcoin. 464 glyphes, OTF, TTF et WOFF2 avec sommes SHA-256. MIT ; v2.0 du 4 nov.</description>
-      <category>code</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>Sixrow 1.000 — un titrage en lignes de balayage</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-10-sixrow-1-000-un-titrage-en-lignes-de-balayage</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-10-sixrow-1-000-un-titrage-en-lignes-de-balayage</guid>
-      <pubDate>Tue, 10 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Capitales dessinées sur six rangées, dont l’écart est un axe variable (SCAN) : à 0 le trait est plein, ouvert il se découpe en lignes. Axes graisse, largeur et pente en escalier, plus une version Mono. Latin Core complet. OFL ; v1.000 du 6 nov.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>display</category>
-      <category>web</category>
-    </item>
-    <item>
-      <title>Matte 0.101 — une sans variable redessinée depuis Inter</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-10-matte-0-101-une-sans-variable-redessinee-depuis-inter</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-10-matte-0-101-une-sans-variable-redessinee-depuis-inter</guid>
-      <pubDate>Tue, 10 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Sans variable de 100 à 900, partie d’Inter puis redessinée : diagonales droites, f et t à sommet plat, x-height plus basse. Latin avec vietnamien, grec, cyrillique ; chiffres tabulaires, zéro barré, ss01–ss08. OFL ; jeune (0.101 du 8 nov.), formes encore mouvantes.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>ui</category>
-      <category>web</category>
-    </item>
-    <item>
-      <title>Dyekon 1.902 — une famille sans, texte et mono</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-10-dyekon-1-902-une-famille-sans-texte-et-mono</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-10-dyekon-1-902-une-famille-sans-texte-et-mono</guid>
-      <pubDate>Tue, 10 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Trois familles dessinées à la main qui vont ensemble : Dyekon (13 styles dont condensés), Dyekon Text pour la lecture et Dyekon Mono pour le code. TTF, WOFF2 et un fonts.css prêt pour le web. OFL ; v1.902 du 7 nov., fichiers compilés seulement, sans sources.</description>
-      <category>ofl</category>
-      <category>ui</category>
-      <category>code</category>
-      <category>appairage</category>
-    </item>
-    <item>
-      <title>Satare KUFIC 1.000 — le coufique carré pour l’arabe et le persan</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-10-satare-kufic-1-000-le-coufique-carre-pour-larabe-et-le-persan</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-10-satare-kufic-1-000-le-coufique-carre-pour-larabe-et-le-persan</guid>
-      <pubDate>Tue, 10 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Coufique carré sur grille de pixels : on tape du texte normal, les formes contextuelles et les liaisons se font seules. Lettres persanes, chiffres, harakat, alternates salt et ss01–ss05. Six graisses et une variable (wght). OFL ; v1.000 du 7 nov.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>display</category>
     </item>
   </channel>
 </rss>
