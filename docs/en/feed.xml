@@ -5,8 +5,70 @@
     <link>https://olanlive.github.io/revue-typographie/en/</link>
     <description>Free typography watch: typefaces, foundries and tools.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gatilab Sans 0.314 and Gatilab Serif 0.200 — a variable upright + italic pair, matched from the start</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-14-gatilab-sans-0-314-et-gatilab-serif-0-200-un-duo-variable-droit-italique-accorde-d-origine</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-14-gatilab-sans-0-314-et-gatilab-serif-0-200-un-duo-variable-droit-italique-accorde-d-origine</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>A sans (bundling Inter sources) and a serif built from Source Serif 4, variable from 300 to 900 with real italics, sharing cap height and x-height: headings and body with no tuning. ss/cv alternates, slashed zero, Vietnamese. OFL 1.1; 0.x versions, very young.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>appairage</category>
+    </item>
+    <item>
+      <title>Shake Nemo 1.003 — a Korean display sans that fills its square, from 100 to 900</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-14-shake-nemo-1-003-une-sans-de-titrage-coreenne-qui-remplit-son-carre-de-100-a-900</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-14-shake-nemo-1-003-une-sans-de-titrage-coreenne-qui-remplit-son-carre-de-100-a-900</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>NanumSquare Neo's Hangul refitted to fill the square, with DINish for Latin and figures: crisp, dense headlines. Variable 100–900 plus static TTF/OTF, WOFF2 and a type tester page. OFL 1.1; v1.003 out Dec 13, from the makers of Shake Sans.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>display</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Global Currency Sans — every Unicode 18 currency sign in one sans</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-14-global-currency-sans-tous-les-symboles-monetaires-d-unicode-18-dans-une-seule-sans</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-14-global-currency-sans-tous-les-symboles-monetaires-d-unicode-18-dans-une-seule-sans</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>A neo-grotesque that draws all 294 signs and abbreviations of ISO 4217 currencies, including the new Unicode 18 signs missing from system fonts. For prices and tables in a UI: variable 300–900, four statics, WOFF2. OFL 1.1; created Dec 10, no release yet.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>CuteNote 0.1.0 — handwriting for math formulas</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-14-cutenote-0-1-0-une-ecriture-manuscrite-pour-les-formules-mathematiques</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-14-cutenote-0-1-0-une-ecriture-manuscrite-pour-les-formules-mathematiques</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>A handwritten font with an OpenType MATH table: digits, Greek, radicals, large integrals and brackets in several sizes, as if from one pen. Regular, Bold and an SC build with Chinese; WOFF2 for MathML. For notes, slides, captions. OFL 1.1; v0.1.0 out Dec 13.</description>
+      <category>ofl</category>
+      <category>display</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>bdf2ufo 1.9.2 — turn a BDF bitmap font into UFO sources, static or variable</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-14-bdf2ufo-1-9-2-transformer-une-fonte-bitmap-bdf-en-sources-ufo-statiques-ou-variables</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-14-bdf2ufo-1-9-2-transformer-une-fonte-bitmap-bdf-en-sources-ufo-statiques-ou-variables</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>A Python tool that converts a .bdf pixel font into UFO sources, with six axes: weight, width, italic, roundness, bleed and jitter, to mimic LCD, CRT or dot-matrix. Composed accents, automatic anchors, hinting-safe components. MIT; v1.9.2 out Dec 13, actively kept.</description>
+      <category>outil</category>
+      <category>edition-fonte</category>
+      <category>variable</category>
+    </item>
+    <item>
+      <title>Fontist 3.0.54 — install open fonts by name, from the command line</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-14-fontist-3-0-54-installer-des-fontes-libres-par-leur-nom-en-ligne-de-commande</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-14-fontist-3-0-54-installer-des-fontes-libres-par-leur-nom-en-ligne-de-commande</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>A manager that finds and installs fonts on Windows, Linux and macOS from an open formula repository (private ones supported): ideal for scripting a workstation or CI. Ruby gem or standalone executable, .deb and .rpm. BSD-2; v3.0.54 out Dec 14, mature project.</description>
+      <category>outil</category>
+      <category>libre</category>
+    </item>
     <item>
       <title>Source Arabic Sans 1.032 — the Source family's Arabic, designed for UI</title>
       <link>https://olanlive.github.io/revue-typographie/en/#2026-12-12-source-arabic-sans-1-032-l-arabe-de-la-famille-source-pense-pour-l-interface</link>
@@ -959,67 +1021,6 @@
       <category>variable</category>
       <category>code</category>
       <category>ui</category>
-    </item>
-    <item>
-      <title>Saddha, Seela and Viriya 1.001 — three Sinhala faces by Pushpananda Ekanayake</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-12-saddha-seela-et-viriya-1-001-trois-cinghalaises-de-pushpananda-ekanayake</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-12-saddha-seela-et-viriya-1-001-trois-cinghalaises-de-pushpananda-ekanayake</guid>
-      <pubDate>Thu, 12 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Three Sinhala families converted to Unicode with full OpenType shaping: Saddha (text, variable 400–800), Seela (classic text) and Viriya (narrow display), with a matching Latin taken from Noto. UFO sources. OFL 1.1; v1.001 from Nov 9.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>display</category>
-    </item>
-    <item>
-      <title>tuna-fonts 0.1.0 — a font manager for Windows, no account needed</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-12-tuna-fonts-0-1-0-un-gestionnaire-de-fontes-pour-windows-sans-compte</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-12-tuna-fonts-0-1-0-un-gestionnaire-de-fontes-pour-windows-sans-compte</guid>
-      <pubDate>Thu, 12 Nov 2026 09:00:00 +0100</pubDate>
-      <description>For Windows 10 and 11: activate and deactivate without deleting, install by drag and drop with no admin rights, Google Fonts catalog, collections, compare 2 to 4 fonts, watched folders. Local, no ads. MIT, free; very young (v0.1.0, Nov 11).</description>
-      <category>outil</category>
-      <category>libre</category>
-      <category>appairage</category>
-    </item>
-    <item>
-      <title>Kernage — a full font editor in a single HTML file</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-12-kernage-un-editeur-de-fontes-complet-dans-un-seul-fichier-html</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-12-kernage-un-editeur-de-fontes-complet-dans-un-seul-fichier-html</guid>
-      <pubDate>Thu, 12 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Draw your letters, set kerning, distort them with effects, then export OTF, TTF, WOFF, variable or colour fonts. Runs offline in the browser, on desktop or phone, with no install. MIT, free; brand new (published Nov 10).</description>
-      <category>outil</category>
-      <category>edition-fonte</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>FontCraft 1.1.0 — manage, activate and identify your fonts</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-11-fontcraft-1-1-0-gerer-activer-et-identifier-ses-fontes</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-11-fontcraft-1-1-0-gerer-activer-et-identifier-ses-fontes</guid>
-      <pubDate>Wed, 11 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Font manager for Windows, macOS and Linux: library kept in your folders, on-demand activation, collections, one-click Google Fonts and Fontshare, and a local font finder that works from a picture. MIT, free; a young project (v1.1.0, Nov 10).</description>
-      <category>outil</category>
-      <category>libre</category>
-      <category>appairage</category>
-    </item>
-    <item>
-      <title>Font Viewer 0.2.1 — inspect a font inside VS Code</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-11-font-viewer-0-2-1-inspecter-une-fonte-dans-vs-code</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-11-font-viewer-0-2-1-inspecter-une-fonte-dans-vs-code</guid>
-      <pubDate>Wed, 11 Nov 2026 09:00:00 +0100</pubDate>
-      <description>VS Code extension: opens TTF, OTF, WOFF2 and TTC, with a slider per variable axis, OpenType feature toggles, a glyph grid, Unicode coverage, the license and a ready @font-face rule. Offline. MIT; viewing is free, Pro tools $19. Young (v0.2.1).</description>
-      <category>outil</category>
-      <category>variable</category>
-      <category>web</category>
-    </item>
-    <item>
-      <title>RON 1.0.0 — ruler-straight capitals in five skins</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-11-ron-1-0-0-des-capitales-au-cordeau-en-cinq-habillages</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-11-ron-1-0-0-des-capitales-au-cordeau-en-cinq-habillages</guid>
-      <pubDate>Wed, 11 Nov 2026 09:00:00 +0100</pubDate>
-      <description>All-caps grotesque drawn only at 0°, 45° and 90° from a bitmap grid: Black, fixed-width Mono, Dot, Scan (CRT lines) and Outline on one skeleton. 82 glyphs, no @ = % ? yet. OFL; v1.0.0 out Nov 10.</description>
-      <category>ofl</category>
-      <category>display</category>
-      <category>code</category>
-      <category>web</category>
     </item>
   </channel>
 </rss>

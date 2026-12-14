@@ -4239,5 +4239,115 @@
    "label_en": "GitHub — syhily/font-shard",
    "url": "https://github.com/syhily/font-shard"
   }
+ },
+ {
+  "date": "2026-12-14",
+  "name": "Gatilab Sans 0.314 et Gatilab Serif 0.200 — un duo variable droit + italique, accordé d'origine",
+  "name_en": "Gatilab Sans 0.314 and Gatilab Serif 0.200 — a variable upright + italic pair, matched from the start",
+  "summary": "Une sans (sources Inter incluses) et une serif tirée de Source Serif 4, variables de 300 à 900 avec vraies italiques, mêmes capitales et hauteur d'x : titres et texte sans réglages. Variantes ss/cv, zéro barré, vietnamien. OFL 1.1 ; versions 0.x, toutes jeunes.",
+  "summary_en": "A sans (bundling Inter sources) and a serif built from Source Serif 4, variable from 300 to 900 with real italics, sharing cap height and x-height: headings and body with no tuning. ss/cv alternates, slashed zero, Vietnamese. OFL 1.1; 0.x versions, very young.",
+  "url": "https://github.com/gatilab/gatilab-sans",
+  "tags": [
+   "ofl",
+   "variable",
+   "ui",
+   "appairage"
+  ],
+  "source": {
+   "label": "GitHub — gatilab/gatilab-sans",
+   "label_en": "GitHub — gatilab/gatilab-sans",
+   "url": "https://github.com/gatilab/gatilab-serif"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "name": "Shake Nemo 1.003 — une sans de titrage coréenne qui remplit son carré, de 100 à 900",
+  "name_en": "Shake Nemo 1.003 — a Korean display sans that fills its square, from 100 to 900",
+  "summary": "Le hangeul de NanumSquare Neo recalé pour remplir le carré, le latin et les chiffres de DINish : des titres nets et denses. Variable 100–900 plus statiques TTF/OTF, WOFF2 et page d'essai. OFL 1.1 ; v1.003 du 13 déc., même fonderie que Shake Sans.",
+  "summary_en": "NanumSquare Neo's Hangul refitted to fill the square, with DINish for Latin and figures: crisp, dense headlines. Variable 100–900 plus static TTF/OTF, WOFF2 and a type tester page. OFL 1.1; v1.003 out Dec 13, from the makers of Shake Sans.",
+  "url": "https://fonts.shake.st/nemo",
+  "tags": [
+   "ofl",
+   "variable",
+   "display",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — shake-fonts/shake-nemo",
+   "label_en": "GitHub — shake-fonts/shake-nemo",
+   "url": "https://github.com/shake-fonts/shake-nemo"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "name": "Global Currency Sans — tous les symboles monétaires d'Unicode 18 dans une seule sans",
+  "name_en": "Global Currency Sans — every Unicode 18 currency sign in one sans",
+  "summary": "Néo-grotesque qui dessine les 294 signes et abréviations des devises ISO 4217, dont les nouveaux signes Unicode 18 absents des polices système. Pour prix et tableaux d'une UI : variable 300–900, quatre statiques, WOFF2. OFL 1.1 ; créée le 10 déc., sans release.",
+  "summary_en": "A neo-grotesque that draws all 294 signs and abbreviations of ISO 4217 currencies, including the new Unicode 18 signs missing from system fonts. For prices and tables in a UI: variable 300–900, four statics, WOFF2. OFL 1.1; created Dec 10, no release yet.",
+  "url": "https://untopic.github.io/global-currency-sans/",
+  "tags": [
+   "ofl",
+   "variable",
+   "ui",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — untopic/global-currency-sans",
+   "label_en": "GitHub — untopic/global-currency-sans",
+   "url": "https://github.com/untopic/global-currency-sans"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "name": "CuteNote 0.1.0 — une écriture manuscrite pour les formules mathématiques",
+  "name_en": "CuteNote 0.1.0 — handwriting for math formulas",
+  "summary": "Fonte manuscrite avec table OpenType MATH : chiffres, grec, racines, grandes intégrales et parenthèses en plusieurs tailles, comme d'un même stylo. Regular, Bold et une version SC avec chinois ; WOFF2 pour MathML. Pour notes, slides, sous-titres. OFL 1.1 ; v0.1.0 du 13 déc.",
+  "summary_en": "A handwritten font with an OpenType MATH table: digits, Greek, radicals, large integrals and brackets in several sizes, as if from one pen. Regular, Bold and an SC build with Chinese; WOFF2 for MathML. For notes, slides, captions. OFL 1.1; v0.1.0 out Dec 13.",
+  "url": "https://github.com/EmteeWhy/CuteNote",
+  "tags": [
+   "ofl",
+   "display",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — EmteeWhy/CuteNote",
+   "label_en": "GitHub — EmteeWhy/CuteNote",
+   "url": "https://github.com/EmteeWhy/CuteNote"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "name": "bdf2ufo 1.9.2 — transformer une fonte bitmap BDF en sources UFO, statiques ou variables",
+  "name_en": "bdf2ufo 1.9.2 — turn a BDF bitmap font into UFO sources, static or variable",
+  "summary": "Outil Python qui convertit une pixel font .bdf en sources UFO, avec six axes : graisse, largeur, italique, arrondi, bavure et tremblement, pour imiter LCD, CRT ou matricielle. Accents composés, ancres auto, composants sûrs au hinting. MIT ; v1.9.2 du 13 déc., projet suivi.",
+  "summary_en": "A Python tool that converts a .bdf pixel font into UFO sources, with six axes: weight, width, italic, roundness, bleed and jitter, to mimic LCD, CRT or dot-matrix. Composed accents, automatic anchors, hinting-safe components. MIT; v1.9.2 out Dec 13, actively kept.",
+  "url": "https://github.com/Gissio/bdf2ufo",
+  "tags": [
+   "outil",
+   "edition-fonte",
+   "variable"
+  ],
+  "source": {
+   "label": "GitHub — Gissio/bdf2ufo",
+   "label_en": "GitHub — Gissio/bdf2ufo",
+   "url": "https://github.com/Gissio/bdf2ufo"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "name": "Fontist 3.0.54 — installer des fontes libres par leur nom, en ligne de commande",
+  "name_en": "Fontist 3.0.54 — install open fonts by name, from the command line",
+  "summary": "Gestionnaire qui trouve et installe des fontes sous Windows, Linux et macOS à partir d'un dépôt de formules ouvert (dépôts privés possibles) : idéal pour scripter un poste ou une CI. Gem Ruby ou exécutable autonome, .deb et .rpm. BSD-2 ; v3.0.54 du 14 déc., projet mûr.",
+  "summary_en": "A manager that finds and installs fonts on Windows, Linux and macOS from an open formula repository (private ones supported): ideal for scripting a workstation or CI. Ruby gem or standalone executable, .deb and .rpm. BSD-2; v3.0.54 out Dec 14, mature project.",
+  "url": "https://www.fontist.org",
+  "tags": [
+   "outil",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — fontist/fontist",
+   "label_en": "GitHub — fontist/fontist",
+   "url": "https://github.com/fontist/fontist"
+  }
  }
 ]
