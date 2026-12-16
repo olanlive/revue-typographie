@@ -4349,5 +4349,94 @@
    "label_en": "GitHub — fontist/fontist",
    "url": "https://github.com/fontist/fontist"
   }
+ },
+ {
+  "date": "2026-12-16",
+  "name": "Readout — une police variable qui change « 72% » en jauge, sans toucher au texte",
+  "name_en": "Readout — a variable font that turns “72%” into a gauge, without touching the text",
+  "summary": "Tapez 72% ou 3/4 : la ligature calt dessine une barre de progression, ss01 à ss03 un anneau, un camembert ou une pile, et la valeur reste du texte copiable et indexable. Lettres dérivées d'Inter, graisse 100–900, WOFF2. OFL 1.1 ; dépôt créé le 14 déc., sans release.",
+  "summary_en": "Type 72% or 3/4: the calt ligature draws a progress bar, ss01 to ss03 a ring, a pie or a battery, and the value stays copyable, searchable text. Letters derived from Inter, weight 100–900, WOFF2. OFL 1.1; repo created Dec 14, no release yet.",
+  "url": "https://tomcreighton.github.io/readout/",
+  "tags": [
+   "ofl",
+   "variable",
+   "ui",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — tomcreighton/readout",
+   "label_en": "GitHub — tomcreighton/readout",
+   "url": "https://github.com/tomcreighton/readout"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "name": "Eleko — un titrage au pinceau inspiré des signes nsibidi et du tissu adire",
+  "name_en": "Eleko — brush display type drawn from Nsibidi marks and adire cloth",
+  "summary": "Chaque lettre est un seul coup de pinceau qui enfle dans les courbes : une voix chaleureuse pour affiches, enseignes, packaging (dès 48 px). Variable 300–800, 505 glyphes, yoruba, igbo, haoussa, vietnamien. OFL 1.1 ; créée le 9 déc., sources reproductibles, sans release.",
+  "summary_en": "Every letter is a single brush stroke that swells in the curves: a warm voice for posters, signs and packaging (from 48 px up). Variable 300–800, 505 glyphs, Yoruba, Igbo, Hausa, Vietnamese. OFL 1.1; created Dec 9, reproducible sources, no release yet.",
+  "url": "https://github.com/Zfinix/eleko",
+  "tags": [
+   "ofl",
+   "variable",
+   "display"
+  ],
+  "source": {
+   "label": "GitHub — Zfinix/eleko",
+   "label_en": "GitHub — Zfinix/eleko",
+   "url": "https://github.com/Zfinix/eleko"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "name": "Baukunst Wien — les capitales d'Otto Wagner (1914), en fonte de titrage",
+  "name_en": "Baukunst Wien — Otto Wagner's 1914 capitals as a display font",
+  "summary": "Capitales de titrage redessinées d'après la couverture de Die Baukunst unserer Zeit (scan CC0 du Wien Museum) : Regular pour le titre, Light pour le nom de l'auteur. Un ton Sécession viennoise prêt à l'emploi. TTC + sources UFO ; fontes OFL 1.1, scripts MIT. Créée le 14 déc.",
+  "summary_en": "Display capitals redrawn from the cover of Die Baukunst unserer Zeit (CC0 scan from the Wien Museum): Regular follows the title, Light the author's name. A ready-made Vienna Secession tone. TTC + UFO sources; fonts OFL 1.1, scripts MIT. Created Dec 14.",
+  "url": "https://github.com/DominikScholz/baukunst-wien",
+  "tags": [
+   "ofl",
+   "display"
+  ],
+  "source": {
+   "label": "GitHub — DominikScholz/baukunst-wien",
+   "label_en": "GitHub — DominikScholz/baukunst-wien",
+   "url": "https://github.com/DominikScholz/baukunst-wien"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "name": "Typothek 0.1.0 — classer, étiqueter et activer ses fontes sous Windows",
+  "name_en": "Typothek 0.1.0 — sort, tag and activate your fonts on Windows",
+  "summary": "Gestionnaire en Rust : filtres façon Google Fonts, tags, notes, projets activables d'un clic, sans droits admin ni déplacement des fichiers, lecture des licences et CLI (scan, doublons). Pensé pour des milliers de fontes. MIT ; v0.1.0, à compiler, GPU requis.",
+  "summary_en": "A Rust font manager: Google Fonts-style filters, tags, ratings, one-click project activation, no admin rights and no files moved, license detection and a CLI (scan, duplicates). Built for thousands of fonts. MIT; v0.1.0, build from source, needs a GPU.",
+  "url": "https://github.com/cyberhirsch/Typothek",
+  "tags": [
+   "outil",
+   "libre"
+  ],
+  "source": {
+   "label": "GitHub — cyberhirsch/Typothek",
+   "label_en": "GitHub — cyberhirsch/Typothek",
+   "url": "https://github.com/cyberhirsch/Typothek"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "name": "Unforgettable Type 0.1.0 — voir une fonte de près avant de l'installer, sous Windows",
+  "name_en": "Unforgettable Type 0.1.0 — look at a font up close before installing it, on Windows",
+  "summary": "Spécimen natif pour fontes installées ou fichiers TTF/OTF/TTC en vrac : vrais styles de la famille, métadonnées (auteur, licence), règles @font-face à copier, installation par compte sans admin et réversible. Hors ligne, sans télémétrie. MIT ; v0.1.0 portable du 15 déc.",
+  "summary_en": "A native specimen for installed fonts or loose TTF/OTF/TTC files: the family's real styles, metadata (designer, license), @font-face rules to copy, per-account install with no admin, undoable. Offline, no telemetry. MIT; portable v0.1.0 out Dec 15.",
+  "url": "https://github.com/iyesska/UnforgettableType",
+  "tags": [
+   "outil",
+   "libre",
+   "web"
+  ],
+  "source": {
+   "label": "GitHub — iyesska/UnforgettableType",
+   "label_en": "GitHub — iyesska/UnforgettableType",
+   "url": "https://github.com/iyesska/UnforgettableType"
+  }
  }
 ]

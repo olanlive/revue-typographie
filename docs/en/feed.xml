@@ -5,8 +5,57 @@
     <link>https://olanlive.github.io/revue-typographie/en/</link>
     <description>Free typography watch: typefaces, foundries and tools.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Readout — a variable font that turns “72%” into a gauge, without touching the text</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-16-readout-une-police-variable-qui-change-72-en-jauge-sans-toucher-au-texte</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-16-readout-une-police-variable-qui-change-72-en-jauge-sans-toucher-au-texte</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Type 72% or 3/4: the calt ligature draws a progress bar, ss01 to ss03 a ring, a pie or a battery, and the value stays copyable, searchable text. Letters derived from Inter, weight 100–900, WOFF2. OFL 1.1; repo created Dec 14, no release yet.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Eleko — brush display type drawn from Nsibidi marks and adire cloth</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-16-eleko-un-titrage-au-pinceau-inspire-des-signes-nsibidi-et-du-tissu-adire</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-16-eleko-un-titrage-au-pinceau-inspire-des-signes-nsibidi-et-du-tissu-adire</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Every letter is a single brush stroke that swells in the curves: a warm voice for posters, signs and packaging (from 48 px up). Variable 300–800, 505 glyphs, Yoruba, Igbo, Hausa, Vietnamese. OFL 1.1; created Dec 9, reproducible sources, no release yet.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>Baukunst Wien — Otto Wagner's 1914 capitals as a display font</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-16-baukunst-wien-les-capitales-d-otto-wagner-1914-en-fonte-de-titrage</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-16-baukunst-wien-les-capitales-d-otto-wagner-1914-en-fonte-de-titrage</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Display capitals redrawn from the cover of Die Baukunst unserer Zeit (CC0 scan from the Wien Museum): Regular follows the title, Light the author's name. A ready-made Vienna Secession tone. TTC + UFO sources; fonts OFL 1.1, scripts MIT. Created Dec 14.</description>
+      <category>ofl</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>Typothek 0.1.0 — sort, tag and activate your fonts on Windows</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-16-typothek-0-1-0-classer-etiqueter-et-activer-ses-fontes-sous-windows</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-16-typothek-0-1-0-classer-etiqueter-et-activer-ses-fontes-sous-windows</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>A Rust font manager: Google Fonts-style filters, tags, ratings, one-click project activation, no admin rights and no files moved, license detection and a CLI (scan, duplicates). Built for thousands of fonts. MIT; v0.1.0, build from source, needs a GPU.</description>
+      <category>outil</category>
+      <category>libre</category>
+    </item>
+    <item>
+      <title>Unforgettable Type 0.1.0 — look at a font up close before installing it, on Windows</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-16-unforgettable-type-0-1-0-voir-une-fonte-de-pres-avant-de-l-installer-sous-windows</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-16-unforgettable-type-0-1-0-voir-une-fonte-de-pres-avant-de-l-installer-sous-windows</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>A native specimen for installed fonts or loose TTF/OTF/TTC files: the family's real styles, metadata (designer, license), @font-face rules to copy, per-account install with no admin, undoable. Offline, no telemetry. MIT; portable v0.1.0 out Dec 15.</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>web</category>
+    </item>
     <item>
       <title>Gatilab Sans 0.314 and Gatilab Serif 0.200 — a variable upright + italic pair, matched from the start</title>
       <link>https://olanlive.github.io/revue-typographie/en/#2026-12-14-gatilab-sans-0-314-et-gatilab-serif-0-200-un-duo-variable-droit-italique-accorde-d-origine</link>
@@ -967,60 +1016,6 @@
       <category>ofl</category>
       <category>ui</category>
       <category>lisibilite</category>
-    </item>
-    <item>
-      <title>Nottsu Sans JP 1.1.0 — Noto Sans JP in four colours</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-13-nottsu-sans-jp-1-1-0-noto-sans-jp-en-quatre-couleurs</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-13-nottsu-sans-jp-1-1-0-noto-sans-jp-en-quatre-couleurs</guid>
-      <pubDate>Fri, 13 Nov 2026 09:00:00 +0100</pubDate>
-      <description>COLRv1 colour font based on Noto Sans JP: each glyph is painted in four colours from its centre. Variable from 100 to 900, plus nine statics; SVG table for Safari. Latin, kana and kanji, for playful headings. OFL 1.1; v1.1.0 from Nov 12.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>display</category>
-    </item>
-    <item>
-      <title>Fontroom — try a font pairing on a real website and app</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-13-fontroom-essayer-un-duo-de-fontes-sur-un-vrai-site-et-une-appli</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-13-fontroom-essayer-un-duo-de-fontes-sur-un-vrai-site-et-une-appli</guid>
-      <pubDate>Fri, 13 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Puts a heading/body pair on a full web page and mobile app, or on your own site from its link. Hover to try, 180 curated Google Fonts or your local files, read without upload. Then gives you the setup code. MIT, free; brand new (Nov 12).</description>
-      <category>outil</category>
-      <category>appairage</category>
-      <category>web</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>Kernest 0.8.0 — a font editor for Windows, no account needed</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-13-kernest-0-8-0-un-editeur-de-fontes-pour-windows-sans-compte</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-13-kernest-0-8-0-un-editeur-de-fontes-pour-windows-sans-compte</guid>
-      <pubDate>Fri, 13 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Glyph drawing, spacing and kerning, interpolated masters, Glyphs, UFO and designspace import, TTF, OTF, WOFF2 and variable export. Offline, installs without admin rights. Apache 2.0, free; very early preview (v0.8.0, Nov 13), installer not yet signed.</description>
-      <category>outil</category>
-      <category>edition-fonte</category>
-      <category>variable</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>Geist Serif 1.003 — Geist's display serif, with a shape axis</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-12-geist-serif-1-003-le-serif-de-titrage-de-geist-a-axe-de-formes</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-12-geist-serif-1-003-le-serif-de-titrage-de-geist-a-axe-de-formes</guid>
-      <pubDate>Thu, 12 Nov 2026 09:00:00 +0100</pubDate>
-      <description>High-contrast display serif with fine saw-toothed serifs, completing Geist Sans, Mono and Pixel. A variable axis changes dots and terminals: round, square, triangle, heart. OFL 1.1, added to the Google Fonts repository; released Oct 30, v1.003 on Nov 6.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>display</category>
-      <category>appairage</category>
-    </item>
-    <item>
-      <title>CoCart Mono 1.0 beta — a mono where every figure stays aligned</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-12-cocart-mono-1-0-beta-une-mono-ou-chaque-chiffre-reste-aligne</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-12-cocart-mono-1-0-beta-une-mono-ou-chaque-chiffre-reste-aligne</guid>
-      <pubDate>Thu, 12 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Monospace in 9 weights with true italics and a variable version, all on one grid: aligned figures, distinct 0/O, 1/l/I and rn/m, box drawing and Braille for terminals, API key masking (ss02). Latin, Cyrillic, Greek, Thai… OFL 1.1; beta 1 from Nov 12.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>code</category>
-      <category>ui</category>
     </item>
   </channel>
 </rss>
