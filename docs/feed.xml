@@ -5,8 +5,72 @@
     <link>https://olanlive.github.io/revue-typographie/</link>
     <description>Veille typographique libre : polices, fonderies et outils.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ternive &amp; Ternive Mono 1.0 — grotesque variable (graisse et taille optique) avec sa mono</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-18-ternive-ternive-mono-1-0-grotesque-variable-graisse-et-taille-optique-avec-sa-mono</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-18-ternive-ternive-mono-1-0-grotesque-variable-graisse-et-taille-optique-avec-sa-mono</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Superfamille de Connor Love : Ternive (UI, texte, titrage) combine axes wght 300–900 et opsz 9–72 pt (14 statiques + 2 variables), et Ternive Mono couvre le code (300–800). TTF, WOFF2, CSS, testeur, tnum, zéro barré et sources. OFL 1.1 ; v1.0.0 du 17 déc.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>code</category>
+      <category>appairage</category>
+    </item>
+    <item>
+      <title>Lumeo Sans 1.019 — une sans d'interface avec hinting TrueType pour Windows et écrans basse densité</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-18-lumeo-sans-1-019-une-sans-d-interface-avec-hinting-truetype-pour-windows-et-ecrans-basse-densite</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-18-lumeo-sans-1-019-une-sans-d-interface-avec-hinting-truetype-pour-windows-et-ecrans-basse-densite</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Sans-serif latin et cyrillique pensée pour rester nette en petit corps sur écrans non-Retina : 9 graisses (100–900) avec italiques (18 statiques + 2 variables), chiffres tabulaires et signes maths. TTF, WOFF2, CSS et spécimen hors ligne. OFL 1.1 ; v1.019 du 17 déc.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>lisibilite</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Hibana 2026.001 — sans-serif aux proportions larges remise à neuf pour Google Fonts</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-18-hibana-2026-001-sans-serif-aux-proportions-larges-remise-a-neuf-pour-google-fonts</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-18-hibana-2026-001-sans-serif-aux-proportions-larges-remise-a-neuf-pour-google-fonts</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Première mise à jour depuis 2021 pour cette sans expressive à graisse unique Regular (400) : diacritiques réalignés, marques .case pour capitales, couverture GF-latin-core, compagnon chinois simplifié, OTF/TTF/WOFF2 et sources UFO/Glyphs. OFL 1.1 ; v2026.001 du 16 déc.</description>
+      <category>ofl</category>
+      <category>display</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Offentlig Sans 0.9.0 — un fork de Public Sans aux diacritiques européens et signes techniques étendus</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-18-offentlig-sans-0-9-0-un-fork-de-public-sans-aux-diacritiques-europeens-et-signes-techniques-etendus</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-18-offentlig-sans-0-9-0-un-fork-de-public-sans-aux-diacritiques-europeens-et-signes-techniques-etendus</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Fork de Public Sans corrigeant le å italique et élargissant la couverture : 9 graisses + variables wght, latin DIN 91379, pinyin, ẞ, flèches, exposants/indices (x⁽²⁾, H₍₂₎O), variantes ss01–02 et cv01–06. Crénage affiné en v0.9.0. OFL 1.1 ; actif au 18 déc.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>lisibilite</category>
+    </item>
+    <item>
+      <title>python-fontbro 0.37.0 — inspecter et manipuler des fontes en Python au-dessus de fontTools</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-18-python-fontbro-0-37-0-inspecter-et-manipuler-des-fontes-en-python-au-dessus-de-fonttools</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-18-python-fontbro-0-37-0-inspecter-et-manipuler-des-fontes-en-python-au-dessus-de-fonttools</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Bibliothèque Python lisible sur fontTools : glyphes, axes variables, fonctions OpenType, langues couvertes, empreinte visuelle et rendu PNG/SVG. La v0.37.0 ajoute language (BCP 47), direction (ltr/rtl/ttb), features sur get_image et get_name_records. MIT ; 18 déc.</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>edition-fonte</category>
+    </item>
+    <item>
+      <title>Cicero 0.14.0 — gestionnaire de fontes libre et natif pour macOS</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-18-cicero-0-14-0-gestionnaire-de-fontes-libre-et-natif-pour-macos</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-18-cicero-0-14-0-gestionnaire-de-fontes-libre-et-natif-pour-macos</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Gestionnaire natif (macOS 15+, Apple Silicon) : vue grille ou liste triable par fonderie, classification et couverture (Latin S–XL, Google Fonts), activation à la demande, tags et comparaison de plusieurs styles sur une même page. MIT ; v0.14.0, actif au 18 déc.</description>
+      <category>outil</category>
+      <category>libre</category>
+    </item>
     <item>
       <title>Readout — une police variable qui change « 72% » en jauge, sans toucher au texte</title>
       <link>https://olanlive.github.io/revue-typographie/#2026-12-16-readout-une-police-variable-qui-change-72-en-jauge-sans-toucher-au-texte</link>
@@ -958,64 +1022,6 @@
       <category>edition-fonte</category>
       <category>variable</category>
       <category>libre</category>
-    </item>
-    <item>
-      <title>FontGet 2.8 — installer ses fontes en ligne de commande, partout</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-18-fontget-2-8-installer-ses-fontes-en-ligne-de-commande-partout</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-18-fontget-2-8-installer-ses-fontes-en-ligne-de-commande-partout</guid>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Un seul binaire pour Windows, macOS et Linux qui cherche, installe, liste et retire des fontes depuis Google Fonts, Nerd Fonts, Fontshare, Fontsource, Font Squirrel… La 2.8 du 15 nov. installe aussi dossiers et archives locaux. MIT, gratuit ; versions suivies depuis 2025.</description>
-      <category>outil</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>Font Revival 0.5.0 — quarante titrages historiques, sources comprises</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-14-font-revival-0-5-0-quarante-titrages-historiques-sources-comprises</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-14-font-revival-0-5-0-quarante-titrages-historiques-sources-comprises</guid>
-      <pubDate>Sat, 14 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Quarante titrages du XIXe siècle (De Vinne, Bruce Fatface, ornements…) revivifiés, avec masters éditables, références historiques et épreuves PDF. Fichiers OTF, TTF, WOFF et WOFF2. MIT ou OFL 1.1, sans nom réservé, gratuit ; v0.5.0 du 8 nov. (53 familles rebuildées, 132 tests).</description>
-      <category>ofl</category>
-      <category>display</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>DenkiChip 1.100 — un pixel gras japonais qui couvre le JIS 1</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-14-denkichip-1-100-un-pixel-gras-japonais-qui-couvre-le-jis-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-14-denkichip-1-100-un-pixel-gras-japonais-qui-couvre-le-jis-1</guid>
-      <pubDate>Sat, 14 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Pixel compact à traits de 2 px, pour l’UI de jeu, les miniatures et les titres. La v1.100 ajoute les 2 965 kanji du JIS niveau 1 et l’écriture verticale. Chiffres à chasse fixe de 6 px, kana 8 px, kanji 10 px. OFL 1.1, sans nom réservé ; v1.000 en fév., v1.100 du 1er nov.</description>
-      <category>ofl</category>
-      <category>ui</category>
-    </item>
-    <item>
-      <title>Font Manager 0.9.6 — gérer ses fontes sous Linux, sans ligne de commande</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-14-font-manager-0-9-6-gerer-ses-fontes-sous-linux-sans-ligne-de-commande</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-14-font-manager-0-9-6-gerer-ses-fontes-sous-linux-sans-ligne-de-commande</guid>
-      <pubDate>Sat, 14 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Prévisualiser, activer ou installer des familles, collections, carte des caractères et catalogue Google Fonts, sur un bureau GTK. La 0.9.5 filtre le mode Parcourir et passe à Unicode 18 ; la 0.9.6 du 5 nov. corrige lenteurs et plantages. GPL-3.0, gratuit ; mature depuis 2015.</description>
-      <category>outil</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>Goeist Sans et Mono 0.0.2 — Geist aux angles arrondis</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-13-goeist-sans-et-mono-0-0-2-geist-aux-angles-arrondis</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-13-goeist-sans-et-mono-0-0-2-geist-aux-angles-arrondis</guid>
-      <pubDate>Fri, 13 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Version arrondie de Geist : mêmes proportions, espacement et fonctions OpenType, mais chaque angle et fin de trait adoucis, pour une UI plus chaleureuse. La Mono garde les ligatures de code de Geist Mono. OFL 1.1, aussi en paquet npm ; aperçu expérimental (v0.0.2 du 12 nov.).</description>
-      <category>ofl</category>
-      <category>ui</category>
-      <category>code</category>
-      <category>appairage</category>
-    </item>
-    <item>
-      <title>DINDOT 0.22.0 — un DIN arrondi pour les tableaux et la signalétique</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-13-dindot-0-22-0-un-din-arrondi-pour-les-tableaux-et-la-signaletique</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-13-dindot-0-22-0-un-din-arrondi-pour-les-tableaux-et-la-signaletique</guid>
-      <pubDate>Fri, 13 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Sans industrielle dérivée de DINish : coins arrondis, points ronds et chiffres tabulaires qui restent alignés dans les tableaux de données. Quatre graisses (400 à 700) avec italiques, en TTF et WOFF2, 949 caractères. OFL 1.1 ; v0.22.0 du 12 nov.</description>
-      <category>ofl</category>
-      <category>ui</category>
-      <category>lisibilite</category>
     </item>
   </channel>
 </rss>
