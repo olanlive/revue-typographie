@@ -4550,5 +4550,117 @@
       "label_en": "GitHub — opr-inzn/cicero",
       "url": "https://github.com/opr-inzn/cicero"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Datatype 1.3.0 — police variable OpenType qui transforme du texte en graphiques",
+    "name_en": "Datatype 1.3.0 — variable OpenType font that turns text into inline charts",
+    "summary": "Transforme du texte comme {b:30,70,50} ou {p:75} en barres, sparklines ou camemberts par ligatures OpenType, sans JavaScript ; axes wdth (50–150) et wght (100–900). La v1.3.0 (18 déc.) active les camemberts sous calt (Keynote, Google Docs). OFL 1.1 ; mûr.",
+    "summary_en": "Turns text like {b:30,70,50} or {p:75} into bar charts, sparklines or pie charts via OpenType ligatures, with no JavaScript; wdth (50–150) and wght (100–900) axes. v1.3.0 (Dec 18) enables pie charts under calt (Keynote, Google Docs). OFL 1.1; mature.",
+    "url": "https://franktisellano.github.io/datatype/",
+    "tags": [
+      "ofl",
+      "variable",
+      "ui",
+      "web"
+    ],
+    "source": {
+      "label": "GitHub — franktisellano/datatype",
+      "label_en": "GitHub — franktisellano/datatype",
+      "url": "https://github.com/franktisellano/datatype"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Banga 1.000 — sans-serif géométrique variable couvrant 893 langues",
+    "name_en": "Banga 1.000 — geometric variable sans-serif supporting 893 languages",
+    "summary": "Sans-serif géométrique à faible contraste en 6 graisses avec italiques, TTF, webfonts et version variable, inspiré de Gothic No. 10 (1893). Couvre 893 langues (Latin Plus, vietnamien, africain, aborigène) avec jeux stylistiques. OFL 1.1 ; v1.000 préversion (actif 20 déc.).",
+    "summary_en": "Low-contrast geometric sans in 6 weights with italics, TTF, webfonts and a variable font, loosely based on Gothic No. 10 (1893). Supports 893 languages (Latin Plus, Vietnamese, African, Indigenous Australian) with stylistic sets. OFL 1.1; v1.000 pre-release (active Dec 20).",
+    "url": "https://github.com/d-sargent/banga",
+    "tags": [
+      "ofl",
+      "variable",
+      "ui",
+      "display"
+    ],
+    "source": {
+      "label": "GitHub — d-sargent/banga",
+      "label_en": "GitHub — d-sargent/banga",
+      "url": "https://github.com/d-sargent/banga"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Strichpunkt Sans 1.0 — famille variable néo-grotesque en trois chasses",
+    "name_en": "Strichpunkt Sans 1.0 — neo-grotesque variable family in three widths",
+    "summary": "Famille open source de Strichpunkt Design : 18 styles sur 3 chasses (Normal, Wide, Expanded), du Regular au Black, en statique et variable. Normal vise la lecture continue, Expanded le titrage ; Latin Extended et attaches affûtées. OFL 1.1 ; v1.0 stable, maintenu au 18 déc.",
+    "summary_en": "Open-source family by Strichpunkt Design: 18 styles across 3 widths (Normal, Wide, Expanded) from Regular to Black, static and variable. Normal targets continuous reading, Expanded headlines; Latin Extended with tapered joins. OFL 1.1; v1.0 stable, maintained Dec 18.",
+    "url": "https://github.com/strichpunkt-design/Strichpunkt_Sans",
+    "tags": [
+      "ofl",
+      "variable",
+      "ui",
+      "display"
+    ],
+    "source": {
+      "label": "GitHub — strichpunkt-design/Strichpunkt_Sans",
+      "label_en": "GitHub — strichpunkt-design/Strichpunkt_Sans",
+      "url": "https://github.com/strichpunkt-design/Strichpunkt_Sans"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Calma Fonts 1.0 — trio Sans, Mono et Serif dérivé d’Ubuntu",
+    "name_en": "Calma Fonts 1.0 — Sans, Mono and Serif trio forked from Ubuntu",
+    "summary": "Dérivé d'Ubuntu Sans et Ubuntu Sans Mono pour interfaces, texte et code : Calma Sans (I barré, interlignage resserré), Calma Mono (statique et variable, χ descendant) et Calma Serif (faible contraste), flèches et soulignements ajustés. Ubuntu Font Licence 1.0 ; v1.0 (19 déc.).",
+    "summary_en": "Fork of Ubuntu Sans and Ubuntu Sans Mono for UI, prose and code: Calma Sans (barred I, tighter leading), Calma Mono (static and variable, descending χ) and Calma Serif (low contrast), with weight-matched underlines and arrows. Ubuntu Font Licence 1.0; v1.0 (Dec 19).",
+    "url": "https://github.com/n3ptune-plan3t/calma-fonts",
+    "tags": [
+      "libre",
+      "variable",
+      "ui",
+      "code"
+    ],
+    "source": {
+      "label": "GitHub — n3ptune-plan3t/calma-fonts",
+      "label_en": "GitHub — n3ptune-plan3t/calma-fonts",
+      "url": "https://github.com/n3ptune-plan3t/calma-fonts"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "unifont 1.1.0 — API unifiée et comparateur de fournisseurs de fontes",
+    "name_en": "unifont 1.1.0 — unified API and comparator for font providers",
+    "summary": "Couche agnostique qui interroge Google Fonts, Fontshare et autres CDN dans un format uniforme (graisses, subsets, @font-face), avec catalogue web et comparateur de fournisseurs. La v1.1.0 (10 déc., actif 19 déc.) ajoute le support npm d'allo-font. MIT ; mûr.",
+    "summary_en": "Framework-agnostic layer querying Google Fonts, Fontshare and other CDNs in one uniform shape (weights, subsets, @font-face), plus a web catalogue and provider comparator. v1.1.0 (Dec 10, active Dec 19) adds npm support for allo-font. MIT; mature.",
+    "url": "https://unifont.dev",
+    "tags": [
+      "outil",
+      "libre",
+      "web"
+    ],
+    "source": {
+      "label": "GitHub — made-in-common/unifont",
+      "label_en": "GitHub — made-in-common/unifont",
+      "url": "https://github.com/made-in-common/unifont"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "OwnFonts 1.0 bêta — transformer son écriture manuscrite en police libre",
+    "name_en": "OwnFonts 1.0 beta — turn your handwriting into an open-source font",
+    "summary": "Outil web auto-hébergeable et CLI Linux : imprimez un gabarit, scannez-le et exportez TTF, OTF, WOFF2 et un spécimen PDF. Gère 6 écritures (latin, grec, cyrillique, CJK), compose les accents automatiquement et inclut un éditeur de crénage. AGPL-3.0 ; v1.0 bêta (actif 19 déc.).",
+    "summary_en": "Self-hostable web app and Linux CLI: print a template, scan it and export TTF, OTF, WOFF2 plus a PDF specimen. Covers 6 scripts (Latin, Greek, Cyrillic, CJK), auto-composes accents and includes a kerning/ligature editor. AGPL-3.0; v1.0 beta (active Dec 19).",
+    "url": "https://ownfonts.org",
+    "tags": [
+      "outil",
+      "libre",
+      "edition-fonte"
+    ],
+    "source": {
+      "label": "GitHub — c4p0/OwnFonts",
+      "label_en": "GitHub — c4p0/OwnFonts",
+      "url": "https://github.com/c4p0/OwnFonts"
+    }
   }
 ]

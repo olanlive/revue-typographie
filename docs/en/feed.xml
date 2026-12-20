@@ -5,8 +5,72 @@
     <link>https://olanlive.github.io/revue-typographie/en/</link>
     <description>Free typography watch: typefaces, foundries and tools.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Datatype 1.3.0 — variable OpenType font that turns text into inline charts</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-20-datatype-1-3-0-police-variable-opentype-qui-transforme-du-texte-en-graphiques</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-20-datatype-1-3-0-police-variable-opentype-qui-transforme-du-texte-en-graphiques</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Turns text like {b:30,70,50} or {p:75} into bar charts, sparklines or pie charts via OpenType ligatures, with no JavaScript; wdth (50–150) and wght (100–900) axes. v1.3.0 (Dec 18) enables pie charts under calt (Keynote, Google Docs). OFL 1.1; mature.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Banga 1.000 — geometric variable sans-serif supporting 893 languages</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-20-banga-1-000-sans-serif-geometrique-variable-couvrant-893-langues</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-20-banga-1-000-sans-serif-geometrique-variable-couvrant-893-langues</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Low-contrast geometric sans in 6 weights with italics, TTF, webfonts and a variable font, loosely based on Gothic No. 10 (1893). Supports 893 languages (Latin Plus, Vietnamese, African, Indigenous Australian) with stylistic sets. OFL 1.1; v1.000 pre-release (active Dec 20).</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>Strichpunkt Sans 1.0 — neo-grotesque variable family in three widths</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-20-strichpunkt-sans-1-0-famille-variable-neo-grotesque-en-trois-chasses</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-20-strichpunkt-sans-1-0-famille-variable-neo-grotesque-en-trois-chasses</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open-source family by Strichpunkt Design: 18 styles across 3 widths (Normal, Wide, Expanded) from Regular to Black, static and variable. Normal targets continuous reading, Expanded headlines; Latin Extended with tapered joins. OFL 1.1; v1.0 stable, maintained Dec 18.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>Calma Fonts 1.0 — Sans, Mono and Serif trio forked from Ubuntu</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-20-calma-fonts-1-0-trio-sans-mono-et-serif-derive-dubuntu</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-20-calma-fonts-1-0-trio-sans-mono-et-serif-derive-dubuntu</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Fork of Ubuntu Sans and Ubuntu Sans Mono for UI, prose and code: Calma Sans (barred I, tighter leading), Calma Mono (static and variable, descending χ) and Calma Serif (low contrast), with weight-matched underlines and arrows. Ubuntu Font Licence 1.0; v1.0 (Dec 19).</description>
+      <category>libre</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>code</category>
+    </item>
+    <item>
+      <title>unifont 1.1.0 — unified API and comparator for font providers</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-20-unifont-1-1-0-api-unifiee-et-comparateur-de-fournisseurs-de-fontes</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-20-unifont-1-1-0-api-unifiee-et-comparateur-de-fournisseurs-de-fontes</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Framework-agnostic layer querying Google Fonts, Fontshare and other CDNs in one uniform shape (weights, subsets, @font-face), plus a web catalogue and provider comparator. v1.1.0 (Dec 10, active Dec 19) adds npm support for allo-font. MIT; mature.</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>OwnFonts 1.0 beta — turn your handwriting into an open-source font</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-20-ownfonts-1-0-beta-transformer-son-ecriture-manuscrite-en-police-libre</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-20-ownfonts-1-0-beta-transformer-son-ecriture-manuscrite-en-police-libre</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Self-hostable web app and Linux CLI: print a template, scan it and export TTF, OTF, WOFF2 plus a PDF specimen. Covers 6 scripts (Latin, Greek, Cyrillic, CJK), auto-composes accents and includes a kerning/ligature editor. AGPL-3.0; v1.0 beta (active Dec 19).</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>edition-fonte</category>
+    </item>
     <item>
       <title>Ternive &amp; Ternive Mono 1.0 — variable grotesque (weight and optical size) with its mono</title>
       <link>https://olanlive.github.io/revue-typographie/en/#2026-12-18-ternive-ternive-mono-1-0-grotesque-variable-graisse-et-taille-optique-avec-sa-mono</link>
@@ -959,69 +1023,6 @@
       <category>appairage</category>
       <category>libre</category>
       <category>web</category>
-    </item>
-    <item>
-      <title>How HarfBuzz Works — understanding the engine that shapes text</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-19-how-harfbuzz-works-comprendre-le-moteur-qui-met-en-forme-le-texte</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-19-how-harfbuzz-works-comprendre-le-moteur-qui-met-en-forme-le-texte</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Online book (and PDF) on HarfBuzz 15.1, the engine in Chrome, Firefox or LibreOffice: GSUB, GPOS, variations, color, subsetting, examples that are actually run. To learn why a font behaves as it does. Free, no license stated; AI-drafted draft, reviewed by Behdad Esfahbod.</description>
-      <category>outil</category>
-      <category>edition-fonte</category>
-      <category>variable</category>
-    </item>
-    <item>
-      <title>Inrond 1.0 — Inter with a roundness axis</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-18-inrond-1-0-inter-avec-un-axe-darrondi</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-18-inrond-1-0-inter-avec-un-axe-darrondi</guid>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Full Inter 4.1 (italic, opsz, Cyrillic, Greek) plus a ROND axis from 0 to 100 that rounds stroke ends and corners without changing a single advance width: tune a UI’s roundness with no reflow. Frozen Soft and Round builds included. OFL 1.1; v1.0 on Nov 14, refined on Nov 17.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>ui</category>
-      <category>web</category>
-    </item>
-    <item>
-      <title>Shake Sans 1.200 — a variable Korean-Latin grotesque</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-18-shake-sans-1-200-une-grotesque-variable-coreen-latin</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-18-shake-sans-1-200-une-grotesque-variable-coreen-latin</guid>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Asta Sans’s Hangul and Geist’s Latin tuned into one family: weights 100 to 900 and width 75 to 150 (Condensed, Expanded) as a variable font, plus static TTF/OTF and WOFF2. Handy for bilingual UI or titling. OFL 1.1; project started Nov 13, v1.200 on Nov 16.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>ui</category>
-      <category>web</category>
-    </item>
-    <item>
-      <title>Reem Kufi 3.0 — the Ink version goes variable</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-18-reem-kufi-3-0-la-version-ink-devient-variable</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-18-reem-kufi-3-0-la-version-ink-devient-variable</guid>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Aliftype’s display Kufic (Latin taken from Josefin Sans). Version 3.0 (Nov 5) makes Reem Kufi Ink, the color version, variable and adds gradients to Arabic digits and more letters. A good way to try color fonts in titling. OFL 1.1, on Google Fonts; mature project since 2015.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>display</category>
-      <category>google-fonts</category>
-    </item>
-    <item>
-      <title>open-metric-fonts 1.1 — free metric-compatible stand-ins for Aptos and Office fonts</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-18-open-metric-fonts-1-1-des-clones-metriques-libres-daptos-et-des-fontes-office</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-18-open-metric-fonts-1-1-des-clones-metriques-libres-daptos-et-des-fontes-office</guid>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0100</pubDate>
-      <description>392 fonts in 81 families, each built on an open font (Open Sans, Inter, Bitter…) with the widths of an Office font: Aptos, Bahnschrift, Century Gothic… A .docx or .pptx keeps its line breaks in LibreOffice or on Linux. OFL 1.1; project from Nov 13, v1.1.0 on Nov 18.</description>
-      <category>ofl</category>
-      <category>ui</category>
-    </item>
-    <item>
-      <title>fontmint 0.1 — freeze a font’s alternates and rename it</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-18-fontmint-0-1-figer-les-variantes-dune-fonte-et-la-renommer</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-18-fontmint-0-1-figer-les-variantes-dune-fonte-et-la-renommer</guid>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Makes a stylistic set the default (slashed zero, ss02…), turns ligatures off, adjusts line height and spacing, renames the family and exports variable or static fonts at any axis value (TTF, OTF, WOFF2). Command line or in-browser, all local. MIT; very new (v0.1, Nov 17).</description>
-      <category>outil</category>
-      <category>edition-fonte</category>
-      <category>variable</category>
-      <category>libre</category>
     </item>
   </channel>
 </rss>
