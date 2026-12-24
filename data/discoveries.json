@@ -4662,5 +4662,100 @@
       "label_en": "GitHub — c4p0/OwnFonts",
       "url": "https://github.com/c4p0/OwnFonts"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "name": "Reyk 1.000 — sans-serif variable en 9 graisses à grande hauteur d’x",
+    "name_en": "Reyk 1.000 — 9-weight variable sans-serif with a tall x-height",
+    "summary": "Sans-serif de Noah Burney en 9 graisses (Thin à Black), statique (OTF/TTF), variable et webfonts (WOFF/WOFF2), avec source Glyphs. Sa grande hauteur d'x la rend lisible en UI et petits corps, avec du caractère en titrage. OFL 1.1 ; v1.000 (20 déc.), préparée pour Google Fonts.",
+    "summary_en": "Noah Burney's 9-weight sans-serif (Thin to Black) in static OTF/TTF, variable and WOFF/WOFF2 webfonts, with Glyphs source. Its tall x-height keeps small UI text crisp while holding character at display sizes. OFL 1.1; v1.000 (Dec 20), prepared for Google Fonts.",
+    "url": "https://noahburney.xyz/reyk",
+    "tags": [
+      "ofl",
+      "variable",
+      "ui",
+      "display"
+    ],
+    "source": {
+      "label": "GitHub — nwah/Reyk",
+      "label_en": "GitHub — nwah/Reyk",
+      "url": "https://github.com/nwah/Reyk"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "name": "Giphurs 3.110 — néo-grotesque variable multilingue née sous FontForge",
+    "name_en": "Giphurs 3.110 — multilingual variable neo-grotesque built in FontForge",
+    "summary": "Néo-grotesque variable inspirée d'Helvetica, Arial et Inter, taillée pour les interfaces, mails et documents : plus de 2 500 glyphes, 600+ langues (latin, grec, cyrillique), italiques, petites capitales et chiffres tabulaires. OFL 1.1 ; v3.110 stable, maintenu au 23 déc.",
+    "summary_en": "Variable neo-grotesque inspired by Helvetica, Arial and Inter, built for UI, email and documents: 2,500+ glyphs, 600+ languages (Latin, Greek, Cyrillic), italics, small caps and tabular figures. OFL 1.1; v3.110 stable, actively maintained through Dec 23.",
+    "url": "https://github.com/Corne2Plum3/Giphurs",
+    "tags": [
+      "ofl",
+      "variable",
+      "ui",
+      "lisibilite"
+    ],
+    "source": {
+      "label": "GitHub — Corne2Plum3/Giphurs",
+      "label_en": "GitHub — Corne2Plum3/Giphurs",
+      "url": "https://github.com/Corne2Plum3/Giphurs"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "name": "DotMatrix 2.000 — police de code matricielle sur grille Epson FX-80",
+    "name_en": "DotMatrix 2.000 — dot-matrix coding font on an Epson FX-80 grid",
+    "summary": "Police de programmation sur grille 9 aiguilles, en Mono et Sans proportionnelle, avec ligatures, italique, cadres, Braille et Powerline (latin, grec, cyrillique, hébreu…). La v2.000 (21 déc.) ajuste les chasses (0,6 em) et l'ancrage des accents. OFL 1.1 ; mûr.",
+    "summary_en": "Programming font on a 9-pin grid in Mono and proportional Sans, with ligatures, italic, box drawing, Braille and Powerline (Latin, Greek, Cyrillic, Hebrew…). v2.000 (Dec 21) refines pitches (0.6 em) and combining mark anchors. OFL 1.1; mature.",
+    "url": "https://gissio.github.io/font_DotMatrix/",
+    "tags": [
+      "ofl",
+      "code",
+      "display",
+      "ui"
+    ],
+    "source": {
+      "label": "GitHub — Gissio/font_DotMatrix",
+      "label_en": "GitHub — Gissio/font_DotMatrix",
+      "url": "https://github.com/Gissio/font_DotMatrix"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "name": "ChromaType — coloration syntaxique compilée dans une police OpenType",
+    "name_en": "ChromaType — syntax highlighting compiled directly into an OpenType font",
+    "summary": "Compilateur TypeScript (COLR v0, CPAL v1, GSUB) qui grave la coloration de 7 langages (TS/JS, Python, HTML, CSS, SQL, JSON, Bash) dans toute mono TTF/WOFF2, sans JS à l'exécution, avec 6 palettes clair/sombre et studio web. Apache-2.0 ; jeune projet (22 déc.).",
+    "summary_en": "TypeScript OpenType compiler (COLR v0, CPAL v1, GSUB) baking 7-language syntax highlighting (TS/JS, Python, HTML, CSS, SQL, JSON, Bash) into any monospace TTF/WOFF2, with zero runtime JS, 6 dark/light palettes and a browser studio. Apache-2.0; early (Dec 22).",
+    "url": "https://paulirish.github.io/chromatype/",
+    "tags": [
+      "outil",
+      "libre",
+      "code",
+      "web"
+    ],
+    "source": {
+      "label": "GitHub — paulirish/chromatype",
+      "label_en": "GitHub — paulirish/chromatype",
+      "url": "https://github.com/paulirish/chromatype"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "name": "FontFridge — explorateur Google Fonts par fonctions OpenType et axes",
+    "name_en": "FontFridge — Google Fonts explorer filtering OpenType features and axes",
+    "summary": "Catalogue web enrichi de Google Fonts pour filtrer les familles par fonctions OpenType, axes variables, graisses, chasses, écritures et fontes couleur, avec spécimen éditable en direct et export JSON des favoris. Pratique pour choisir vite une police d'UI. MIT ; actif (23 déc.).",
+    "summary_en": "Enhanced Google Fonts browser filtering families by OpenType features, variable axes, weight/width steps, scripts and color fonts, with live editable specimens and JSON favorites export. Handy for fast UI font selection. MIT; actively maintained (Dec 23).",
+    "url": "https://font.chingru.com",
+    "tags": [
+      "outil",
+      "libre",
+      "google-fonts",
+      "variable"
+    ],
+    "source": {
+      "label": "GitHub — rutopio/font-fridge",
+      "label_en": "GitHub — rutopio/font-fridge",
+      "url": "https://github.com/rutopio/font-fridge"
+    }
   }
 ]

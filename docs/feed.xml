@@ -5,8 +5,63 @@
     <link>https://olanlive.github.io/revue-typographie/</link>
     <description>Veille typographique libre : polices, fonderies et outils.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Reyk 1.000 — sans-serif variable en 9 graisses à grande hauteur d’x</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-24-reyk-1-000-sans-serif-variable-en-9-graisses-a-grande-hauteur-dx</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-24-reyk-1-000-sans-serif-variable-en-9-graisses-a-grande-hauteur-dx</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Sans-serif de Noah Burney en 9 graisses (Thin à Black), statique (OTF/TTF), variable et webfonts (WOFF/WOFF2), avec source Glyphs. Sa grande hauteur d'x la rend lisible en UI et petits corps, avec du caractère en titrage. OFL 1.1 ; v1.000 (20 déc.), préparée pour Google Fonts.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>Giphurs 3.110 — néo-grotesque variable multilingue née sous FontForge</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-24-giphurs-3-110-neo-grotesque-variable-multilingue-nee-sous-fontforge</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-24-giphurs-3-110-neo-grotesque-variable-multilingue-nee-sous-fontforge</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Néo-grotesque variable inspirée d'Helvetica, Arial et Inter, taillée pour les interfaces, mails et documents : plus de 2 500 glyphes, 600+ langues (latin, grec, cyrillique), italiques, petites capitales et chiffres tabulaires. OFL 1.1 ; v3.110 stable, maintenu au 23 déc.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>lisibilite</category>
+    </item>
+    <item>
+      <title>DotMatrix 2.000 — police de code matricielle sur grille Epson FX-80</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-24-dotmatrix-2-000-police-de-code-matricielle-sur-grille-epson-fx-80</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-24-dotmatrix-2-000-police-de-code-matricielle-sur-grille-epson-fx-80</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Police de programmation sur grille 9 aiguilles, en Mono et Sans proportionnelle, avec ligatures, italique, cadres, Braille et Powerline (latin, grec, cyrillique, hébreu…). La v2.000 (21 déc.) ajuste les chasses (0,6 em) et l'ancrage des accents. OFL 1.1 ; mûr.</description>
+      <category>ofl</category>
+      <category>code</category>
+      <category>display</category>
+      <category>ui</category>
+    </item>
+    <item>
+      <title>ChromaType — coloration syntaxique compilée dans une police OpenType</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-24-chromatype-coloration-syntaxique-compilee-dans-une-police-opentype</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-24-chromatype-coloration-syntaxique-compilee-dans-une-police-opentype</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Compilateur TypeScript (COLR v0, CPAL v1, GSUB) qui grave la coloration de 7 langages (TS/JS, Python, HTML, CSS, SQL, JSON, Bash) dans toute mono TTF/WOFF2, sans JS à l'exécution, avec 6 palettes clair/sombre et studio web. Apache-2.0 ; jeune projet (22 déc.).</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>code</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>FontFridge — explorateur Google Fonts par fonctions OpenType et axes</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-24-fontfridge-explorateur-google-fonts-par-fonctions-opentype-et-axes</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-24-fontfridge-explorateur-google-fonts-par-fonctions-opentype-et-axes</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Catalogue web enrichi de Google Fonts pour filtrer les familles par fonctions OpenType, axes variables, graisses, chasses, écritures et fontes couleur, avec spécimen éditable en direct et export JSON des favoris. Pratique pour choisir vite une police d'UI. MIT ; actif (23 déc.).</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>google-fonts</category>
+      <category>variable</category>
+    </item>
     <item>
       <title>Datatype 1.3.0 — police variable OpenType qui transforme du texte en graphiques</title>
       <link>https://olanlive.github.io/revue-typographie/#2026-12-20-datatype-1-3-0-police-variable-opentype-qui-transforme-du-texte-en-graphiques</link>
@@ -971,58 +1026,6 @@
       <category>outil</category>
       <category>edition-fonte</category>
       <category>libre</category>
-    </item>
-    <item>
-      <title>fontoxide 0.1 — fontTools réécrit en Rust, jusque dans le navigateur</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-20-fontoxide-0-1-fonttools-reecrit-en-rust-jusque-dans-le-navigateur</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-20-fontoxide-0-1-fonttools-reecrit-en-rust-jusque-dans-le-navigateur</guid>
-      <pubDate>Fri, 20 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Portage de fontTools 4.68 : mêmes tables, sous-ensembles, instances de variables, fusion, compilation OpenType, mêmes commandes, fichiers identiques à l’octet. Sans dépendance C, compile en WebAssembly. Par l’auteur de FontFreeze. MIT ; v0.1.0 du 11 nov., API encore mouvante.</description>
-      <category>outil</category>
-      <category>edition-fonte</category>
-      <category>variable</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>Allo 1.0.3 — une sans d’interface à axe d’arrondi et taille optique</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-19-allo-1-0-3-une-sans-dinterface-a-axe-darrondi-et-taille-optique</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-19-allo-1-0-3-une-sans-dinterface-a-axe-darrondi-et-taille-optique</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Sans pour écrans et UI, partie d’Inter : trois axes (graisse 100 à 900, arrondi ROND 0 à 100, taille optique automatique), oblique dessinée, chiffres tabulaires, flèches tapées, 18 statiques et WOFF2, paquet npm. OFL 1.1, gratuit ; v1.0 du 15 nov., v1.0.3 du 18.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>ui</category>
-      <category>web</category>
-    </item>
-    <item>
-      <title>Taquoma, Springald et Smack Dab — Zorin OS remplace Tahoma, Trebuchet et Impact</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-19-taquoma-springald-et-smack-dab-zorin-os-remplace-tahoma-trebuchet-et-impact</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-19-taquoma-springald-et-smack-dab-zorin-os-remplace-tahoma-trebuchet-et-impact</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Trois libres aux chasses identiques : Taquoma (Tahoma, via Fauxdana), Springald (Trebuchet MS, via Cabin), Smack Dab (Impact, via Anton, avec cyrillique). Un document Windows garde sa mise en page sous Linux. OFL 1.1 ; publiés le 15 nov., v1.015 à 1.105, sans release.</description>
-      <category>ofl</category>
-      <category>ui</category>
-      <category>display</category>
-    </item>
-    <item>
-      <title>FontNest 0.2 — retrouver une fonte de sa bibliothèque à partir d’une capture</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-19-fontnest-0-2-retrouver-une-fonte-de-sa-bibliotheque-a-partir-dune-capture</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-19-fontnest-0-2-retrouver-une-fonte-de-sa-bibliotheque-a-partir-dune-capture</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Gestionnaire local : on colle une capture, on tape le texte, il cherche les fontes proches parmi celles de ta machine, même non installées. Compare 2 à 6 familles, classe sans déplacer. Pour Windows (Linux non testé). MIT ou Apache 2.0 ; préversion, v0.2.0 du 18 nov.</description>
-      <category>outil</category>
-      <category>libre</category>
-      <category>appairage</category>
-    </item>
-    <item>
-      <title>FaceTypes — 522 fontes libres triées, avec un identificateur dans le navigateur</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-19-facetypes-522-fontes-libres-triees-avec-un-identificateur-dans-le-navigateur</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-19-facetypes-522-fontes-libres-triees-avec-un-identificateur-dans-le-navigateur</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Catalogue de fontes toutes vérifiées pour l’usage commercial (OFL surtout), classées par vraie classification et liées à la source officielle. Son identificateur compare une image à 1 700 familles sans l’envoyer. Gratuit, sans pub ni compte ; site tout neuf (nov. 2026).</description>
-      <category>appairage</category>
-      <category>libre</category>
-      <category>web</category>
     </item>
   </channel>
 </rss>
