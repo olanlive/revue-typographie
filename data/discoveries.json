@@ -4757,5 +4757,114 @@
       "label_en": "GitHub — rutopio/font-fridge",
       "url": "https://github.com/rutopio/font-fridge"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "name": "Najma 212 1.1 — display variable géométrique latin, arabe et tifinagh",
+    "name_en": "Najma 212 1.1 — geometric variable display for Latin, Arabic and Tifinagh",
+    "summary": "Police de titrage variable (300–700) aux angles vifs, taillée pour affiches, logos et titres 3D en latin, arabe vocalisé et tifinagh. La v1.1 (23 déc.) évite les collisions entre lignes empilées (variantes longues en ss02). Gratuite usage commercial (Free Use 1.0) ; actif.",
+    "summary_en": "Variable display typeface (300–700) with sharp angles for posters, logos and 3D titles in Latin, vocalized Arabic and Tifinagh. v1.1 (Dec 23) prevents stacked-line collisions (tall alternates in ss02). Free for commercial use (Free Use 1.0); active.",
+    "url": "https://najma.lachkar.me/",
+    "tags": [
+      "variable",
+      "display"
+    ],
+    "source": {
+      "label": "GitHub — artpumpkin/najma-212",
+      "label_en": "GitHub — artpumpkin/najma-212",
+      "url": "https://github.com/artpumpkin/najma-212"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "name": "Samaano 3.000 — monospace variable 3 axes née sous Fontra et FontForge",
+    "name_en": "Samaano 3.000 — 3-axis variable monospace built with Fontra and FontForge",
+    "summary": "Monospace variable à trois axes (graisse, chasse, inclinaison) dessinée avec des outils 100 % libres à partir de formes quadrilatères, couvrant plus de 900 langues (latin, cyrillique, devanagari, grec…). Utile en UI technique et code. OFL 1.1 ; v3.000 stable.",
+    "summary_en": "Three-axis variable monospace (weight, width, slant) built entirely with libre tools from quadrilateral components, supporting 900+ languages (Latin, Cyrillic, Devanagari, Greek…). Handy for technical UI and code. OFL 1.1; v3.000 stable.",
+    "url": "https://mitradranirban.github.io/samaano-fonts/",
+    "tags": [
+      "ofl",
+      "variable",
+      "code",
+      "ui"
+    ],
+    "source": {
+      "label": "GitHub — mitradranirban/samaano-fonts",
+      "label_en": "GitHub — mitradranirban/samaano-fonts",
+      "url": "https://github.com/mitradranirban/samaano-fonts"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "name": "MoSans 1.000 — sans-serif moderne en 5 graisses pour latin, CJK, cyrillique et grec",
+    "name_en": "MoSans 1.000 — 5-weight modern sans-serif for Latin, CJK, Cyrillic and Greek",
+    "summary": "Famille sans-serif statique en 5 graisses (avec coupe alternative QAlt pour chacune) couvrant 29 636 points de code Unicode (30 463 glyphes) en latin, chinois, cyrillique et grec. Pratique pour unifier une interface ou un document multilingue. OFL 1.1 ; v1.000 (24 déc.).",
+    "summary_en": "Static sans-serif family in 5 weights (each with a QAlt alternate cut) covering 29,636 Unicode codepoints (30,463 glyphs) across Latin, Chinese, Cyrillic and Greek. Handy for unifying multilingual interfaces or docs. OFL 1.1; v1.000 (Dec 24).",
+    "url": "https://github.com/Euphrosina/MoSans",
+    "tags": [
+      "ofl",
+      "ui",
+      "lisibilite"
+    ],
+    "source": {
+      "label": "GitHub — Euphrosina/MoSans",
+      "label_en": "GitHub — Euphrosina/MoSans",
+      "url": "https://github.com/Euphrosina/MoSans"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "name": "Smart Fonts 2.0 — huit déclinaisons réactives de Geist sans JavaScript",
+    "name_en": "Smart Fonts 2.0 — eight reactive Geist variants with zero JavaScript",
+    "summary": "Huit variantes OpenType de Geist qui réagissent à la frappe — #FF4F00 affiche une pastille colorée, [2,4,3,6,8,9] devient un mini-histogramme — tout en gardant un texte brut copiable, avec mixeur web Pyodide pour combiner les effets. OFL 1.1 ; v2.0.0 (24 déc.).",
+    "summary_en": "Eight OpenType Geist variants reacting as you type — #FF4F00 renders a color dot, [2,4,3,6,8,9] becomes an inline bar chart — while keeping plain copyable text, plus a Pyodide web mixer to combine effects. OFL 1.1; v2.0.0 (Dec 24).",
+    "url": "https://github.com/blakecyze/smart-fonts",
+    "tags": [
+      "ofl",
+      "code",
+      "ui",
+      "outil"
+    ],
+    "source": {
+      "label": "GitHub — blakecyze/smart-fonts",
+      "label_en": "GitHub — blakecyze/smart-fonts",
+      "url": "https://github.com/blakecyze/smart-fonts"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "name": "OpenType Feature Freezer 1.32.5 — figer des options OpenType dans une police",
+    "name_en": "OpenType Feature Freezer 1.32.5 — permanently bake OpenType features into fonts",
+    "summary": "Application graphique et CLI Python (pyftfeatfreeze) pour appliquer définitivement petites capitales, chiffres tabulaires, zéro barré ou jeux stylistiques dans un fichier TTF/OTF : précieux pour Blender, Office ou terminaux sans réglages OpenType. Apache-2.0 ; v1.32.5 mûr.",
+    "summary_en": "Desktop GUI and Python CLI (pyftfeatfreeze) to permanently bake small caps, tabular figures, slashed zero or stylistic sets into a TTF/OTF file: ideal for Blender, Office or terminals lacking OpenType controls. Apache-2.0; v1.32.5 mature.",
+    "url": "https://code.twardoch.com/fonttools-opentype-feature-freezer/",
+    "tags": [
+      "outil",
+      "libre",
+      "edition-fonte"
+    ],
+    "source": {
+      "label": "GitHub — twardoch/fonttools-opentype-feature-freezer",
+      "label_en": "GitHub — twardoch/fonttools-opentype-feature-freezer",
+      "url": "https://github.com/twardoch/fonttools-opentype-feature-freezer"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "name": "fnt 1.9.2 — gestionnaire de polices en ligne de commande pour Linux et macOS",
+    "name_en": "fnt 1.9.2 — apt-style command-line font manager for Linux and macOS",
+    "summary": "Gestionnaire de polices en terminal façon apt qui installe, met à jour et prévisualise plus de 2 500 polices libres issues de Google Fonts (~2 000) et Debian sid (~500) pour un usage local ou auto-hébergé sans CDN. MIT ; v1.9.2 mûr et entretenu (19 déc.).",
+    "summary_en": "Apt-style terminal font manager to install, update and preview 2,500+ free fonts from Google Fonts (~2,000) and Debian sid (~500) for local use or self-hosting without a CDN. MIT; v1.9.2 mature and maintained (Dec 19).",
+    "url": "https://github.com/alexmyczko/fnt",
+    "tags": [
+      "outil",
+      "libre",
+      "google-fonts"
+    ],
+    "source": {
+      "label": "GitHub — alexmyczko/fnt",
+      "label_en": "GitHub — alexmyczko/fnt",
+      "url": "https://github.com/alexmyczko/fnt"
+    }
   }
 ]

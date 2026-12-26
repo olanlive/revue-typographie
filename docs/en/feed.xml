@@ -5,8 +5,69 @@
     <link>https://olanlive.github.io/revue-typographie/en/</link>
     <description>Free typography watch: typefaces, foundries and tools.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Najma 212 1.1 — geometric variable display for Latin, Arabic and Tifinagh</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-26-najma-212-1-1-display-variable-geometrique-latin-arabe-et-tifinagh</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-26-najma-212-1-1-display-variable-geometrique-latin-arabe-et-tifinagh</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Variable display typeface (300–700) with sharp angles for posters, logos and 3D titles in Latin, vocalized Arabic and Tifinagh. v1.1 (Dec 23) prevents stacked-line collisions (tall alternates in ss02). Free for commercial use (Free Use 1.0); active.</description>
+      <category>variable</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>Samaano 3.000 — 3-axis variable monospace built with Fontra and FontForge</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-26-samaano-3-000-monospace-variable-3-axes-nee-sous-fontra-et-fontforge</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-26-samaano-3-000-monospace-variable-3-axes-nee-sous-fontra-et-fontforge</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Three-axis variable monospace (weight, width, slant) built entirely with libre tools from quadrilateral components, supporting 900+ languages (Latin, Cyrillic, Devanagari, Greek…). Handy for technical UI and code. OFL 1.1; v3.000 stable.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>code</category>
+      <category>ui</category>
+    </item>
+    <item>
+      <title>MoSans 1.000 — 5-weight modern sans-serif for Latin, CJK, Cyrillic and Greek</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-26-mosans-1-000-sans-serif-moderne-en-5-graisses-pour-latin-cjk-cyrillique-et-grec</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-26-mosans-1-000-sans-serif-moderne-en-5-graisses-pour-latin-cjk-cyrillique-et-grec</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Static sans-serif family in 5 weights (each with a QAlt alternate cut) covering 29,636 Unicode codepoints (30,463 glyphs) across Latin, Chinese, Cyrillic and Greek. Handy for unifying multilingual interfaces or docs. OFL 1.1; v1.000 (Dec 24).</description>
+      <category>ofl</category>
+      <category>ui</category>
+      <category>lisibilite</category>
+    </item>
+    <item>
+      <title>Smart Fonts 2.0 — eight reactive Geist variants with zero JavaScript</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-26-smart-fonts-2-0-huit-declinaisons-reactives-de-geist-sans-javascript</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-26-smart-fonts-2-0-huit-declinaisons-reactives-de-geist-sans-javascript</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Eight OpenType Geist variants reacting as you type — #FF4F00 renders a color dot, [2,4,3,6,8,9] becomes an inline bar chart — while keeping plain copyable text, plus a Pyodide web mixer to combine effects. OFL 1.1; v2.0.0 (Dec 24).</description>
+      <category>ofl</category>
+      <category>code</category>
+      <category>ui</category>
+      <category>outil</category>
+    </item>
+    <item>
+      <title>OpenType Feature Freezer 1.32.5 — permanently bake OpenType features into fonts</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-26-opentype-feature-freezer-1-32-5-figer-des-options-opentype-dans-une-police</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-26-opentype-feature-freezer-1-32-5-figer-des-options-opentype-dans-une-police</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Desktop GUI and Python CLI (pyftfeatfreeze) to permanently bake small caps, tabular figures, slashed zero or stylistic sets into a TTF/OTF file: ideal for Blender, Office or terminals lacking OpenType controls. Apache-2.0; v1.32.5 mature.</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>edition-fonte</category>
+    </item>
+    <item>
+      <title>fnt 1.9.2 — apt-style command-line font manager for Linux and macOS</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-26-fnt-1-9-2-gestionnaire-de-polices-en-ligne-de-commande-pour-linux-et-macos</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-26-fnt-1-9-2-gestionnaire-de-polices-en-ligne-de-commande-pour-linux-et-macos</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Apt-style terminal font manager to install, update and preview 2,500+ free fonts from Google Fonts (~2,000) and Debian sid (~500) for local use or self-hosting without a CDN. MIT; v1.9.2 mature and maintained (Dec 19).</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>google-fonts</category>
+    </item>
     <item>
       <title>Reyk 1.000 — 9-weight variable sans-serif with a tall x-height</title>
       <link>https://olanlive.github.io/revue-typographie/en/#2026-12-24-reyk-1-000-sans-serif-variable-en-9-graisses-a-grande-hauteur-dx</link>
@@ -965,67 +1026,6 @@
       <description>Simon de Colines’s roman (1531) and italic (1532), averaged from thousands of real impressions, plus an “Impression” version with ink spread. Nothing invented: J, U, W are missing. 1.1 adds figures and Z. For period display work. OFL; v1.1 on Nov 20.</description>
       <category>ofl</category>
       <category>display</category>
-    </item>
-    <item>
-      <title>Loci 1.000 — carved capitals, all chamfers</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-21-loci-1-000-des-capitales-gravees-tout-en-chanfreins</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-21-loci-1-000-des-capitales-gravees-tout-en-chanfreins</guid>
-      <pubDate>Sat, 21 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Capitals, figures and punctuation drawn as fixed-width polylines with 45° chamfers and no curves: a technical display face for wordmarks, headings and interface or HUD counters. Derived from Tektur, one weight, no accents. OFL, free; v1.000 on Nov 17.</description>
-      <category>ofl</category>
-      <category>display</category>
-      <category>ui</category>
-    </item>
-    <item>
-      <title>Sunday Serif 0.4 — a text serif with variable print effects</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-20-sunday-serif-0-4-un-serif-de-texte-aux-effets-dimpression-variables</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-20-sunday-serif-0-4-un-serif-de-texte-aux-effets-dimpression-variables</guid>
-      <pubDate>Fri, 20 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Soft serif in roman and italic, weight 400 to 700, plus three print-shop axes: overexposure, ink bleed and press wear, set in CSS without changing spacing. Separate Grain cut. Latin Extended-A, npm package. OFL 1.1; young project, v0.4.0 on Nov 16.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>display</category>
-      <category>web</category>
-    </item>
-    <item>
-      <title>Inter Mono 1.611 — Inter in fixed width, for code and captions</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-20-inter-mono-1-611-inter-en-chasse-fixe-pour-le-code-et-les-sous-titres</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-20-inter-mono-1-611-inter-en-chasse-fixe-pour-le-code-et-les-sous-titres</guid>
-      <pubDate>Fri, 20 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Unofficial monospaced adaptation of Inter: about 3,000 characters (Latin, Greek, Cyrillic, box drawing), clearly distinct 1 l I | and 0 O, no ligatures. Bonus: a colour version on a black bar, like TV closed captions. Roman and italic, WOFF2. OFL 1.1; v1.611 on Nov 17.</description>
-      <category>ofl</category>
-      <category>code</category>
-      <category>ui</category>
-    </item>
-    <item>
-      <title>Letterwell 1.000 — a variable serif modelled on children’s handwriting</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-20-letterwell-1-000-un-serif-variable-calque-sur-lecriture-des-petits</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-20-letterwell-1-000-un-serif-variable-calque-sur-lecriture-des-petits</guid>
-      <pubDate>Fri, 20 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Serif for reading material from pre-K to grade 2: single-story a and g as children write them, often-confused letters (b d p q, I l 1) drawn apart. Six families, including spaced and fixed-width ones, weight 400 to 700, GF Latin Core. OFL 1.1; v1.000, no tagged release.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>lisibilite</category>
-    </item>
-    <item>
-      <title>astro-glyphcut 0.2 — keep only the glyphs an Astro site actually uses</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-20-astro-glyphcut-0-2-ne-garder-que-les-glyphes-reellement-utilises-par-un-site-astro</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-20-astro-glyphcut-0-2-ne-garder-que-les-glyphes-reellement-utilises-par-un-site-astro</guid>
-      <pubDate>Fri, 20 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Astro font provider that subsets Fontsource or local fonts at build time: you choose the characters, the OpenType features and the weight range, output is WOFF2. A check flags every page character missing from the set. MIT, free; v0.2.0 on Nov 19.</description>
-      <category>outil</category>
-      <category>web</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>FINT 0.9.3 — add Ukrainian letters to a font, in the browser</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-20-fint-0-9-3-ajouter-les-lettres-ukrainiennes-a-une-fonte-dans-le-navigateur</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-20-fint-0-9-3-ajouter-les-lettres-ukrainiennes-a-une-fonte-dans-le-navigateur</guid>
-      <pubDate>Fri, 20 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Open a TTF or OTF that stops at Russian Cyrillic: FINT builds Ґ, Є, І, Ї from the font’s own shapes and inserts them without breaking kerning or OpenType features. Everything stays local. Check the font’s license first. MIT, free; v0.9.3.</description>
-      <category>outil</category>
-      <category>edition-fonte</category>
-      <category>libre</category>
     </item>
   </channel>
 </rss>
