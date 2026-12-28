@@ -4866,5 +4866,96 @@
       "label_en": "GitHub — alexmyczko/fnt",
       "url": "https://github.com/alexmyczko/fnt"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "name": "Shao Mono 1.1.2 — une police de code bâtie sur les règles de la calligraphie chinoise",
+    "name_en": "Shao Mono 1.1.2 — a coding font built on the structural rules of Chinese calligraphy",
+    "summary": "Monospace originale en Regular et Bold : 95 caractères ASCII + 16 symboles (flèches, ≤, ≠…), 21 ligatures qui gardent le nombre de cellules et des chasses calées au pixel entier de 10 à 24 px dans VS Code. OFL 1.1 ; jeune projet (13 déc.), v1.1.2 du 25 déc.",
+    "summary_en": "Original monospace in Regular and Bold: 95 ASCII characters + 16 symbols (arrows, ≤, ≠…), 21 ligatures that keep their cell count, and widths snapped to whole pixels from 10 to 24 px in VS Code. OFL 1.1; young project (Dec 13), v1.1.2 out Dec 25.",
+    "url": "https://github.com/yzc8225958/shao-mono",
+    "tags": [
+      "ofl",
+      "code"
+    ],
+    "source": {
+      "label": "GitHub — yzc8225958/shao-mono",
+      "label_en": "GitHub — yzc8225958/shao-mono",
+      "url": "https://github.com/yzc8225958/shao-mono"
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "name": "Waka Sans 1.0.6 — DM Sans resserrée, variable en graisse, taille optique et grade",
+    "name_en": "Waka Sans 1.0.6 — a tightened DM Sans, variable in weight, optical size and grade",
+    "summary": "Géométrique compacte dérivée de DM Sans, avec vraies italiques, graisse 100–1000, taille optique 9–40 et grade ±100. Chiffres tabulaires, zéro barré, fractions, exposants : solide pour tableaux de bord et UI. OFL 1.1 ; kits TTF, OTF, variable et WOFF2, v1.0.6 du 28 déc.",
+    "summary_en": "Compact geometric sans derived from DM Sans, with true italics, weight 100–1000, optical size 9–40 and grade ±100. Tabular figures, slashed zero, fractions, superiors: solid for dashboards and UI. OFL 1.1; TTF, OTF, variable and WOFF2 kits, v1.0.6 out Dec 28.",
+    "url": "https://xcrap.github.io/waka-sans/",
+    "tags": [
+      "ofl",
+      "variable",
+      "ui",
+      "web"
+    ],
+    "source": {
+      "label": "GitHub — xcrap/waka-sans",
+      "label_en": "GitHub — xcrap/waka-sans",
+      "url": "https://github.com/xcrap/waka-sans"
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "name": "Arad 2.5.2 — sans-serif variable latin et arabe-persan, avec version pour terminal",
+    "name_en": "Arad 2.5.2 — variable Latin and Arabic-Persian sans, with a terminal build",
+    "summary": "Famille variable qui accorde latin et arabe/persan, déclinée en chiffres persans et en version non latine, plus une archive dédiée au terminal ; TTF et WOFF2, paquet AUR. Utile pour une UI bilingue cohérente. OFL 1.1 ; projet suivi, v2.5.2 du 26 déc. (correctif des statiques).",
+    "summary_en": "Variable family pairing Latin and Arabic/Persian, also built with Persian digits and as a non-Latin cut, plus a terminal-specific archive; TTF and WOFF2, AUR package. Handy for a consistent bilingual UI. OFL 1.1; maintained, v2.5.2 out Dec 26 (static-font fix).",
+    "url": "https://github.com/MohamadDarvishi/Arad",
+    "tags": [
+      "ofl",
+      "variable",
+      "ui"
+    ],
+    "source": {
+      "label": "GitHub — MohamadDarvishi/Arad",
+      "label_en": "GitHub — MohamadDarvishi/Arad",
+      "url": "https://github.com/MohamadDarvishi/Arad"
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "name": "Ductus 0.2.0 — dessiner une police directement dans Adobe Illustrator",
+    "name_en": "Ductus 0.2.0 — drawing a typeface right inside Adobe Illustrator",
+    "summary": "Extension Illustrator 2021–2027 : un plan de travail par glyphe, masters et axes, fonctions OpenType, ligatures, aperçu en direct avec crénage, compilateur maison vers TTF, OTF, WOFF2 et variable ; serveur MCP local. Apache-2.0 ; très jeune (20 déc.), installeurs non signés.",
+    "summary_en": "Extension for Illustrator 2021 to 2027: one artboard per glyph, masters and axes, OpenType features, ligatures, live preview with kerning, and its own compiler to TTF, OTF, WOFF2 and variable fonts; local MCP server. Apache-2.0; very young (Dec 20), unsigned installers.",
+    "url": "https://github.com/artofufuk/ductus",
+    "tags": [
+      "outil",
+      "libre",
+      "edition-fonte",
+      "variable"
+    ],
+    "source": {
+      "label": "GitHub — artofufuk/ductus",
+      "label_en": "GitHub — artofufuk/ductus",
+      "url": "https://github.com/artofufuk/ductus"
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "name": "Kinetik Fonts 1.1.0 — gestionnaire de polices libre pour Windows 10 et 11",
+    "name_en": "Kinetik Fonts 1.1.0 — free font manager for Windows 10 and 11",
+    "summary": "Active et désactive à la volée les polices installées ou rangées dans des dossiers, affiche chaque nom dans sa police, compare côte à côte, classe par catégorie et installe depuis Google Fonts, Fontshare et Font Squirrel. GPL-3.0 ; v1.1.0 (26 nov.), .NET 10.",
+    "summary_en": "Turns installed or folder-stored fonts on and off on the fly, shows each name in its own typeface, compares side by side, tags by category and installs from Google Fonts, Fontshare and Font Squirrel. GPL-3.0; v1.1.0 (Nov 26), .NET 10.",
+    "url": "https://github.com/WastedDesigner/KinetikFonts",
+    "tags": [
+      "outil",
+      "libre",
+      "google-fonts"
+    ],
+    "source": {
+      "label": "GitHub — WastedDesigner/KinetikFonts",
+      "label_en": "GitHub — WastedDesigner/KinetikFonts",
+      "url": "https://github.com/WastedDesigner/KinetikFonts"
+    }
   }
 ]

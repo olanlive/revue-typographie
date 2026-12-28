@@ -5,8 +5,59 @@
     <link>https://olanlive.github.io/revue-typographie/en/</link>
     <description>Free typography watch: typefaces, foundries and tools.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Shao Mono 1.1.2 — a coding font built on the structural rules of Chinese calligraphy</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-28-shao-mono-1-1-2-une-police-de-code-batie-sur-les-regles-de-la-calligraphie-chinoise</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-28-shao-mono-1-1-2-une-police-de-code-batie-sur-les-regles-de-la-calligraphie-chinoise</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Original monospace in Regular and Bold: 95 ASCII characters + 16 symbols (arrows, ≤, ≠…), 21 ligatures that keep their cell count, and widths snapped to whole pixels from 10 to 24 px in VS Code. OFL 1.1; young project (Dec 13), v1.1.2 out Dec 25.</description>
+      <category>ofl</category>
+      <category>code</category>
+    </item>
+    <item>
+      <title>Waka Sans 1.0.6 — a tightened DM Sans, variable in weight, optical size and grade</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-28-waka-sans-1-0-6-dm-sans-resserree-variable-en-graisse-taille-optique-et-grade</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-28-waka-sans-1-0-6-dm-sans-resserree-variable-en-graisse-taille-optique-et-grade</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Compact geometric sans derived from DM Sans, with true italics, weight 100–1000, optical size 9–40 and grade ±100. Tabular figures, slashed zero, fractions, superiors: solid for dashboards and UI. OFL 1.1; TTF, OTF, variable and WOFF2 kits, v1.0.6 out Dec 28.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Arad 2.5.2 — variable Latin and Arabic-Persian sans, with a terminal build</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-28-arad-2-5-2-sans-serif-variable-latin-et-arabe-persan-avec-version-pour-terminal</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-28-arad-2-5-2-sans-serif-variable-latin-et-arabe-persan-avec-version-pour-terminal</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Variable family pairing Latin and Arabic/Persian, also built with Persian digits and as a non-Latin cut, plus a terminal-specific archive; TTF and WOFF2, AUR package. Handy for a consistent bilingual UI. OFL 1.1; maintained, v2.5.2 out Dec 26 (static-font fix).</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>ui</category>
+    </item>
+    <item>
+      <title>Ductus 0.2.0 — drawing a typeface right inside Adobe Illustrator</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-28-ductus-0-2-0-dessiner-une-police-directement-dans-adobe-illustrator</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-28-ductus-0-2-0-dessiner-une-police-directement-dans-adobe-illustrator</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension for Illustrator 2021 to 2027: one artboard per glyph, masters and axes, OpenType features, ligatures, live preview with kerning, and its own compiler to TTF, OTF, WOFF2 and variable fonts; local MCP server. Apache-2.0; very young (Dec 20), unsigned installers.</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>edition-fonte</category>
+      <category>variable</category>
+    </item>
+    <item>
+      <title>Kinetik Fonts 1.1.0 — free font manager for Windows 10 and 11</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2026-12-28-kinetik-fonts-1-1-0-gestionnaire-de-polices-libre-pour-windows-10-et-11</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-12-28-kinetik-fonts-1-1-0-gestionnaire-de-polices-libre-pour-windows-10-et-11</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Turns installed or folder-stored fonts on and off on the fly, shows each name in its own typeface, compares side by side, tags by category and installs from Google Fonts, Fontshare and Font Squirrel. GPL-3.0; v1.1.0 (Nov 26), .NET 10.</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>google-fonts</category>
+    </item>
     <item>
       <title>Najma 212 1.1 — geometric variable display for Latin, Arabic and Tifinagh</title>
       <link>https://olanlive.github.io/revue-typographie/en/#2026-12-26-najma-212-1-1-display-variable-geometrique-latin-arabe-et-tifinagh</link>
@@ -977,55 +1028,6 @@
       <category>ofl</category>
       <category>variable</category>
       <category>lisibilite</category>
-    </item>
-    <item>
-      <title>Christoffel 1768 1.0 — Van Dijck’s founts, taken from the Enschedé specimen</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-22-christoffel-1768-1-0-les-fontes-de-van-dijck-relevees-dans-le-specimen-enschede</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-22-christoffel-1768-1-0-les-fontes-de-van-dijck-relevees-dans-le-specimen-enschede</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Nine founts by Christoffel van Dijck (romans, italics, blackletter) averaged from impressions in the 1768 specimen, plus an “Impression” version. Partial by design: incomplete alphabets, no figures. For period display work. OFL; v1.0 on Nov 20.</description>
-      <category>ofl</category>
-      <category>display</category>
-    </item>
-    <item>
-      <title>Noto Serif Mono 2.502 — a monospaced serif for code and terminals</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-21-noto-serif-mono-2-502-un-serif-a-chasse-fixe-pour-le-code-et-le-terminal</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-21-noto-serif-mono-2-502-un-serif-a-chasse-fixe-pour-le-code-et-le-terminal</guid>
-      <pubDate>Sat, 21 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Noto Serif fitted to a fixed cell: Latin, Greek, Cyrillic, 2,800+ characters, distinct 0O and 1lI|, slashed zero, small caps, screen hinting where Bold and Regular line up pixel for pixel. Four styles. OFL, free; v2.502 on Nov 16, submitted to the Noto project.</description>
-      <category>ofl</category>
-      <category>code</category>
-      <category>lisibilite</category>
-    </item>
-    <item>
-      <title>Vazirmatn Soft 1.0 — Persian Vazirmatn, rounded and variable</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-21-vazirmatn-soft-1-0-la-vazirmatn-persane-arrondie-et-variable</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-21-vazirmatn-soft-1-0-la-vazirmatn-persane-arrondie-et-variable</guid>
-      <pubDate>Sat, 21 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Round dots, rounded stroke ends and softened corners, with widths and spacing unchanged: it swaps in for Vazirmatn without reflowing text. Nine weights plus a 100–900 variable, UI and Arabic-only editions. For Arabic/Persian/Latin interfaces. OFL; v1.0.0 on Nov 20.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>ui</category>
-    </item>
-    <item>
-      <title>Mixweight V4 — mix weights letter by letter, as live text</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-21-mixweight-v4-melanger-les-graisses-lettre-par-lettre-en-texte-vivant</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-21-mixweight-v4-melanger-les-graisses-lettre-par-lettre-en-texte-vivant</guid>
-      <pubDate>Sat, 21 Nov 2026 09:00:00 +0100</pubDate>
-      <description>In the browser (Chrome, Edge), mix your variable fonts’ instances letter by letter, with matched x-heights and adjusted spacing, then export a script that rebuilds the text as live type in Illustrator, InDesign or Photoshop, or a PNG. MIT, free; V4.</description>
-      <category>outil</category>
-      <category>variable</category>
-      <category>appairage</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>Colines Gros-romain 1.1 — the 1531 Paris roman, rebuilt from print</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-21-colines-gros-romain-1-1-le-romain-parisien-de-1531-reconstruit-depuis-limprime</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-21-colines-gros-romain-1-1-le-romain-parisien-de-1531-reconstruit-depuis-limprime</guid>
-      <pubDate>Sat, 21 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Simon de Colines’s roman (1531) and italic (1532), averaged from thousands of real impressions, plus an “Impression” version with ink spread. Nothing invented: J, U, W are missing. 1.1 adds figures and Z. For period display work. OFL; v1.1 on Nov 20.</description>
-      <category>ofl</category>
-      <category>display</category>
     </item>
   </channel>
 </rss>
