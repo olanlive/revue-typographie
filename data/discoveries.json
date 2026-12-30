@@ -4957,5 +4957,94 @@
       "label_en": "GitHub — WastedDesigner/KinetikFonts",
       "url": "https://github.com/WastedDesigner/KinetikFonts"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "name": "NianMono 1.000 — chasse fixe pour le code, avec le chinois calé sur deux cellules",
+    "name_en": "NianMono 1.000 — a monospace for code, with Chinese locked to two cells",
+    "summary": "Six styles (400, 500, 700 et leurs italiques) sur une grille stricte 600/1200 : un idéogramme vaut deux caractères latins, les colonnes ne dérivent pas. Latin, grec, cyrillique, kana, CJK de base complet, 21 ligatures de code désactivables. OFL 1.1 ; v1.000 (25 déc.).",
+    "summary_en": "Six styles (400, 500, 700 and their italics) on a strict 600/1200 grid: one ideograph equals two Latin cells, so columns never drift. Latin, Greek, Cyrillic, kana, full basic CJK, 21 code ligatures you can turn off. OFL 1.1; v1.000 (Dec 25).",
+    "url": "https://github.com/Euphrosina/NianMono",
+    "tags": [
+      "ofl",
+      "code",
+      "libre"
+    ],
+    "source": {
+      "label": "GitHub — Euphrosina/NianMono",
+      "label_en": "GitHub — Euphrosina/NianMono",
+      "url": "https://github.com/Euphrosina/NianMono"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "name": "Fluvent 1.108 — superfamille Serif, Sans et Mono, en variable",
+    "name_en": "Fluvent 1.108 — a Serif, Sans and Mono superfamily, variable too",
+    "summary": "Trois branches assorties (Serif, Sans Serif, Mono) en 400, 500, 700 et en variable wght 400–700, avec le même jeu de caractères : accents européens, symboles mathématiques, chiffres tabulaires. La Mono ajoute filets et blocs du terminal. OFL 1.1 ; v1.108 (28 déc.).",
+    "summary_en": "Three matching branches (Serif, Sans Serif, Mono) in 400, 500, 700 and as a wght 400–700 variable font, sharing one character set: European accents, math symbols, tabular figures. The Mono adds terminal box-drawing and blocks. OFL 1.1; v1.108 (Dec 28).",
+    "url": "https://github.com/LubrieDev/Fluvent",
+    "tags": [
+      "ofl",
+      "variable",
+      "appairage",
+      "code"
+    ],
+    "source": {
+      "label": "GitHub — LubrieDev/Fluvent",
+      "label_en": "GitHub — LubrieDev/Fluvent",
+      "url": "https://github.com/LubrieDev/Fluvent"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "name": "Hanse Modern 1.203 — la Computer Modern retravaillée, texte et maths, en OpenType",
+    "name_en": "Hanse Modern 1.203 — Computer Modern reworked for text and math, in OpenType",
+    "summary": "88 fontes issues de MLModern : espacement et crénage revus, Sans et Mono allégées, vrai ẞ, petites capitales, chiffres elzéviriens et tabulaires, tailles optiques de 5 à 17 pt, Math complète avec gras. Dossiers LaTeX et Typst fournis. LPPL 1.3c ; v1.203 (28 déc.).",
+    "summary_en": "88 fonts based on MLModern: reworked spacing and kerning, lighter Sans and Mono, a real capital ẞ, small caps, old-style and tabular figures, optical sizes from 5 to 17 pt, a full Math with bold. LaTeX and Typst folders included. LPPL 1.3c; v1.203 (Dec 28).",
+    "url": "https://github.com/martin-ribot/hanse-modern",
+    "tags": [
+      "libre",
+      "appairage"
+    ],
+    "source": {
+      "label": "GitHub — martin-ribot/hanse-modern",
+      "label_en": "GitHub — martin-ribot/hanse-modern",
+      "url": "https://github.com/martin-ribot/hanse-modern"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "name": "Fontastic 0.3.1 — gestionnaire de fontes libre façon FontBase, Windows, macOS et Linux",
+    "name_en": "Fontastic 0.3.1 — a free FontBase-style font manager for Windows, macOS and Linux",
+    "summary": "Indexe des dossiers sans toucher aux fichiers, active une fonte pour la session sans droits admin (rétablie au redémarrage sous Windows), parcourt Google Fonts, filtre par axes variables et écriture, repère les doublons, compare. MIT ; v0.3.1 (21 déc.), Electron, projet jeune.",
+    "summary_en": "Indexes folders without touching the files, activates a font for the session with no admin rights (restored at reboot on Windows), browses Google Fonts, filters by variable axes and script, finds duplicates, compares. MIT; v0.3.1 (Dec 21), Electron, young project.",
+    "url": "https://github.com/TheGandabherunda/Fontastic",
+    "tags": [
+      "outil",
+      "libre",
+      "google-fonts"
+    ],
+    "source": {
+      "label": "GitHub — TheGandabherunda/Fontastic",
+      "label_en": "GitHub — TheGandabherunda/Fontastic",
+      "url": "https://github.com/TheGandabherunda/Fontastic"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "name": "Glyfontix 0.8.0 — gestionnaire de fontes natif et gratuit pour macOS",
+    "name_en": "Glyfontix 0.8.0 — a native, free font manager for macOS",
+    "summary": "Chaque famille en spécimen vivant, dans une langue qu’elle couvre vraiment ; un glyphe manquant s’affiche barré, sans fonte de secours. Activation par style, temporaire ou permanente, auto-activation quand InDesign réclame une fonte. SwiftUI. GPL-3.0 ; v0.8.0 (24 déc.).",
+    "summary_en": "Every family is a live specimen in a language it truly covers; a missing glyph shows as a crossed box, never a fallback font. Per-style activation, temporary or permanent, auto-activation when InDesign asks for a font. SwiftUI, no account. GPL-3.0; v0.8.0 (Dec 24).",
+    "url": "https://github.com/yaneczech/Glyfontix",
+    "tags": [
+      "outil",
+      "libre"
+    ],
+    "source": {
+      "label": "GitHub — yaneczech/Glyfontix",
+      "label_en": "GitHub — yaneczech/Glyfontix",
+      "url": "https://github.com/yaneczech/Glyfontix"
+    }
   }
 ]

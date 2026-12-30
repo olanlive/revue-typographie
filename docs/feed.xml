@@ -5,8 +5,57 @@
     <link>https://olanlive.github.io/revue-typographie/</link>
     <description>Veille typographique libre : polices, fonderies et outils.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NianMono 1.000 — chasse fixe pour le code, avec le chinois calé sur deux cellules</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-30-nianmono-1-000-chasse-fixe-pour-le-code-avec-le-chinois-cale-sur-deux-cellules</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-30-nianmono-1-000-chasse-fixe-pour-le-code-avec-le-chinois-cale-sur-deux-cellules</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Six styles (400, 500, 700 et leurs italiques) sur une grille stricte 600/1200 : un idéogramme vaut deux caractères latins, les colonnes ne dérivent pas. Latin, grec, cyrillique, kana, CJK de base complet, 21 ligatures de code désactivables. OFL 1.1 ; v1.000 (25 déc.).</description>
+      <category>ofl</category>
+      <category>code</category>
+      <category>libre</category>
+    </item>
+    <item>
+      <title>Fluvent 1.108 — superfamille Serif, Sans et Mono, en variable</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-30-fluvent-1-108-superfamille-serif-sans-et-mono-en-variable</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-30-fluvent-1-108-superfamille-serif-sans-et-mono-en-variable</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Trois branches assorties (Serif, Sans Serif, Mono) en 400, 500, 700 et en variable wght 400–700, avec le même jeu de caractères : accents européens, symboles mathématiques, chiffres tabulaires. La Mono ajoute filets et blocs du terminal. OFL 1.1 ; v1.108 (28 déc.).</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>appairage</category>
+      <category>code</category>
+    </item>
+    <item>
+      <title>Hanse Modern 1.203 — la Computer Modern retravaillée, texte et maths, en OpenType</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-30-hanse-modern-1-203-la-computer-modern-retravaillee-texte-et-maths-en-opentype</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-30-hanse-modern-1-203-la-computer-modern-retravaillee-texte-et-maths-en-opentype</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>88 fontes issues de MLModern : espacement et crénage revus, Sans et Mono allégées, vrai ẞ, petites capitales, chiffres elzéviriens et tabulaires, tailles optiques de 5 à 17 pt, Math complète avec gras. Dossiers LaTeX et Typst fournis. LPPL 1.3c ; v1.203 (28 déc.).</description>
+      <category>libre</category>
+      <category>appairage</category>
+    </item>
+    <item>
+      <title>Fontastic 0.3.1 — gestionnaire de fontes libre façon FontBase, Windows, macOS et Linux</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-30-fontastic-0-3-1-gestionnaire-de-fontes-libre-facon-fontbase-windows-macos-et-linux</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-30-fontastic-0-3-1-gestionnaire-de-fontes-libre-facon-fontbase-windows-macos-et-linux</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Indexe des dossiers sans toucher aux fichiers, active une fonte pour la session sans droits admin (rétablie au redémarrage sous Windows), parcourt Google Fonts, filtre par axes variables et écriture, repère les doublons, compare. MIT ; v0.3.1 (21 déc.), Electron, projet jeune.</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>google-fonts</category>
+    </item>
+    <item>
+      <title>Glyfontix 0.8.0 — gestionnaire de fontes natif et gratuit pour macOS</title>
+      <link>https://olanlive.github.io/revue-typographie/#2026-12-30-glyfontix-0-8-0-gestionnaire-de-fontes-natif-et-gratuit-pour-macos</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-12-30-glyfontix-0-8-0-gestionnaire-de-fontes-natif-et-gratuit-pour-macos</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Chaque famille en spécimen vivant, dans une langue qu’elle couvre vraiment ; un glyphe manquant s’affiche barré, sans fonte de secours. Activation par style, temporaire ou permanente, auto-activation quand InDesign réclame une fonte. SwiftUI. GPL-3.0 ; v0.8.0 (24 déc.).</description>
+      <category>outil</category>
+      <category>libre</category>
+    </item>
     <item>
       <title>Shao Mono 1.1.2 — une police de code bâtie sur les règles de la calligraphie chinoise</title>
       <link>https://olanlive.github.io/revue-typographie/#2026-12-28-shao-mono-1-1-2-une-police-de-code-batie-sur-les-regles-de-la-calligraphie-chinoise</link>
@@ -974,60 +1023,6 @@
       <category>outil</category>
       <category>libre</category>
       <category>google-fonts</category>
-    </item>
-    <item>
-      <title>Xmind 1.001 — une sans variable d’interface, arrivée sur Google Fonts</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-22-xmind-1-001-une-sans-variable-dinterface-arrivee-sur-google-fonts</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-22-xmind-1-001-une-sans-variable-dinterface-arrivee-sur-google-fonts</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>La fonte maison de Xmind, entre géométrique et humaniste : axe de graisse 100–900, romain et italique, latin, grec et cyrillique (109 langues), exposants, fractions, formes de capitales. Pour interfaces, sites et présentations. OFL, gratuit ; v1.001.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>ui</category>
-      <category>google-fonts</category>
-    </item>
-    <item>
-      <title>Daikonic Transit — une famille Johnston pour le texte, l’interface et le code</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-22-daikonic-transit-une-famille-johnston-pour-le-texte-linterface-et-le-code</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-22-daikonic-transit-une-famille-johnston-pour-le-texte-linterface-et-le-code</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Trois familles variables tirées de Metropolitan Line : Sans pour le titrage, System avec axe de taille optique et chiffres tabulaires pour les tableaux de bord, Code en chasse fixe avec ligatures et axe de largeur. Italiques partout. OFL ; Sans 0.111, Code 1.042.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>ui</category>
-      <category>code</category>
-    </item>
-    <item>
-      <title>Typestash 0.3.0 — sa bibliothèque de fontes sur son serveur, consultable partout</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-22-typestash-0-3-0-sa-bibliotheque-de-fontes-sur-son-serveur-consultable-partout</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-22-typestash-0-3-0-sa-bibliotheque-de-fontes-sur-son-serveur-consultable-partout</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Une commande Docker sur un NAS ou un serveur, et toutes ses fontes se parcourent depuis n’importe quel navigateur : testeur avec axes variables et fonctions OpenType, carte des glyphes, comparaison, collections, doublons. Fichiers laissés en place. MIT ; v0.3.0.</description>
-      <category>outil</category>
-      <category>libre</category>
-      <category>variable</category>
-      <category>appairage</category>
-    </item>
-    <item>
-      <title>Fontzie 1.0 — essayer des fontes sur n’importe quel site, puis exporter le CSS</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-22-fontzie-1-0-essayer-des-fontes-sur-nimporte-quel-site-puis-exporter-le-css</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-22-fontzie-1-0-essayer-des-fontes-sur-nimporte-quel-site-puis-exporter-le-css</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Extension Chrome : on pointe un élément ou un sélecteur, on applique une Google Font, une Fontshare libre, une fonte installée ou ses propres fichiers, on règle graisse, axes et interlignage, puis on exporte en CSS, Tailwind v4 ou consigne. Sans compte. MIT ; v1.0.1.</description>
-      <category>outil</category>
-      <category>web</category>
-      <category>appairage</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>Garamontio 1.333 — un Garamond variable, maths comprises</title>
-      <link>https://olanlive.github.io/revue-typographie/#2026-11-22-garamontio-1-333-un-garamond-variable-maths-comprises</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/#2026-11-22-garamontio-1-333-un-garamond-variable-maths-comprises</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Dérivé d’EB Garamond avec un italique retravaillé et des opérateurs mathématiques : romain et italique variables, petites capitales, s long, chiffres romains, ornements, une trentaine de variantes OpenType. La 1.333 ajoute des formes finales. OFL ; v1.333 du 21 nov.</description>
-      <category>ofl</category>
-      <category>variable</category>
-      <category>lisibilite</category>
     </item>
   </channel>
 </rss>
