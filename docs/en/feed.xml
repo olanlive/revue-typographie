@@ -5,8 +5,72 @@
     <link>https://olanlive.github.io/revue-typographie/en/</link>
     <description>Free typography watch: typefaces, foundries and tools.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-typographie/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Community Sans 1.0 — the sans-serif drawn by 50,985 people</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2027-01-02-community-sans-1-0-la-sans-serif-dessinee-par-50-985-personnes</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2027-01-02-community-sans-1-0-la-sans-serif-dessinee-par-50-985-personnes</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Each letter is the average of drawings made with a finger on a phone, then voted on. 4 weights with italics, a variable file, WOFF2 and "npx community-sans". 156 characters for 39 languages: best for headlines. OFL 1.1; v1.0 released on January 1, 2027.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>display</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Ancolia Mono 1.0.0 — a four-axis variable coding font, drawn by code</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2027-01-02-ancolia-mono-1-0-0-police-de-code-variable-a-quatre-axes-tracee-par-programme</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2027-01-02-ancolia-mono-1-0-0-police-de-code-variable-a-quatre-axes-tracee-par-programme</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Every glyph is a function, hence four continuous axes: weight 200–800, slant, roundness (ROND) and squareness (SQAR). 167 ligatures, 24 alternates, gapless terminal box-drawing, a Nerd Font build. MIT license; v1.0.0 out Dec 26, a very new project.</description>
+      <category>code</category>
+      <category>variable</category>
+      <category>libre</category>
+    </item>
+    <item>
+      <title>Quarela 2.0.0 — an editorial serif in Display and Text cuts, with framed initials</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2027-01-02-quarela-2-0-0-serif-editoriale-en-coupes-display-et-text-avec-lettrines-encadrees</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2027-01-02-quarela-2-0-0-serif-editoriale-en-coupes-display-et-text-avec-lettrines-encadrees</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Display (300–400, fine hairlines) for headlines, Text (400–700, taller x-height) for 11 pt: a ready-made pair. Italics throughout, variable files, long-tailed Q (ss01), framed initials (ss03), an npm package. OFL 1.1; v2.0.0 out Dec 28, a brand-new repository.</description>
+      <category>ofl</category>
+      <category>variable</category>
+      <category>appairage</category>
+      <category>display</category>
+    </item>
+    <item>
+      <title>Orlo 1.400 — matching Sans and Mono for interfaces, dashboards and code</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2027-01-02-orlo-1-400-sans-et-mono-assorties-pour-interfaces-tableaux-de-bord-et-code</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2027-01-02-orlo-1-400-sans-et-mono-assorties-pour-interfaces-tableaux-de-bord-et-code</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Derived from Geist, Inter and Vazirmatn: 9 weights with italics, tabular figures, clearly distinct 0/O and l/I, optional ligatures in the Mono, variable and WOFF2 files. 1.400 adds a CSS kit and a preview Orlo Arabic. OFL 1.1; young project (Dec 17).</description>
+      <category>ofl</category>
+      <category>ui</category>
+      <category>code</category>
+      <category>variable</category>
+      <category>lisibilite</category>
+    </item>
+    <item>
+      <title>TexFont 2.2.0 — a font that typesets LaTeX as you type</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2027-01-02-texfont-2-2-0-une-police-qui-compose-le-latex-pendant-la-frappe</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2027-01-02-texfont-2-2-0-une-police-qui-compose-le-latex-pendant-la-frappe</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Type $\frac{a}{b}$: at the closing $ the fraction appears, yet the text stays copyable LaTeX source. Tested in Chromium, Firefox, Safari and GTK; formulas can’t wrap, and the OTF weighs 7.4 MB. MIT; v2.2.0 out Dec 31, adding TexFont Sans.</description>
+      <category>outil</category>
+      <category>libre</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Say Sans — the color font that shows how English is pronounced</title>
+      <link>https://olanlive.github.io/revue-typographie/en/#2027-01-02-say-sans-la-police-couleur-qui-indique-la-prononciation-de-langlais</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2027-01-02-say-sans-la-police-couleur-qui-indique-la-prononciation-de-langlais</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Hints appear above the letters: the sound in red, silent letters in gray, the stressed part in bold, through ~83,000 OpenType rules, offline. An IPA variant is in beta. Font OFL 1.1, code Apache-2.0; early version (Dec 25), tested on macOS, Chrome and Safari.</description>
+      <category>outil</category>
+      <category>ofl</category>
+      <category>lisibilite</category>
+    </item>
     <item>
       <title>NianMono 1.000 — a monospace for code, with Chinese locked to two cells</title>
       <link>https://olanlive.github.io/revue-typographie/en/#2026-12-30-nianmono-1-000-chasse-fixe-pour-le-code-avec-le-chinois-cale-sur-deux-cellules</link>
@@ -964,65 +1028,6 @@
       <category>edition-fonte</category>
       <category>variable</category>
       <category>libre</category>
-    </item>
-    <item>
-      <title>cjk-font-trim 0.1 — light Chinese, Japanese and Korean web fonts for static sites</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-26-cjk-font-trim-0-1-des-fontes-chinoises-japonaises-coreennes-legeres-pour-un-site-statique</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-26-cjk-font-trim-0-1-des-fontes-chinoises-japonaises-coreennes-legeres-pour-un-site-statique</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A Python + Playwright script: it opens every page of the built site at desktop and phone width, records characters per family and weight, and writes trimmed WOFF2s plus a small first-screen file, with fonts.css. 82 MB down to 818 KB in the example. MIT; v0.1.0.</description>
-      <category>outil</category>
-      <category>web</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>Plemio 0.1.1 — an IBM Plex monospace where CJK takes exactly two columns</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-25-plemio-0-1-1-une-chasse-fixe-ibm-plex-ou-le-cjk-fait-pile-deux-colonnes</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-25-plemio-0-1-1-une-chasse-fixe-ibm-plex-ou-le-cjk-fait-pile-deux-colonnes</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Plex Mono merged with Plex Sans SC/TC/JP/KR: ideographs exactly twice as wide as Latin, so code, comments and tables in Japanese stay aligned. Eight weights with italics, a Nerd variant for terminals. Fonts OFL; v0.1.1, very young.</description>
-      <category>ofl</category>
-      <category>code</category>
-    </item>
-    <item>
-      <title>Micfong Sans Math 0.10 — Plex-styled equations in Typst and LaTeX</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-25-micfong-sans-math-0-10-des-formules-en-plex-dans-typst-et-latex</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-25-micfong-sans-math-0-10-des-formules-en-plex-dans-typst-et-latex</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0100</pubDate>
-      <description>An OpenType math font: Lete Sans Math with its letters and figures swapped for IBM Plex Sans and Mono, accents and kerning recalculated. Equations that match body text set in Plex, regular and bold, with a package on CTAN. Fonts OFL, scripts MIT; v0.10.</description>
-      <category>ofl</category>
-      <category>lisibilite</category>
-      <category>appairage</category>
-    </item>
-    <item>
-      <title>Bitroot 0.3 — a 5×13 pixel monospace that stays sharp at small sizes</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-25-bitroot-0-3-une-pixel-mono-de-513-qui-reste-nette-en-petit</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-25-bitroot-0-3-une-pixel-mono-de-513-qui-reste-nette-en-petit</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A monospaced pixel font drawn in Aseprite: 5×13 px cell, 6 px advance, crisp at 10, 20 or 30 px. Full ASCII and Latin-1 accents, so French works (no Œ or Æ yet). TTF and WOFF2 for HUDs, overlays and retro sites. OFL; v0.3, glyphs may still change.</description>
-      <category>ofl</category>
-      <category>display</category>
-      <category>code</category>
-    </item>
-    <item>
-      <title>hinting-diff 0.2 — compare the hinting of two versions of a font, from Klim</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-25-hinting-diff-0-2-comparer-le-hinting-de-deux-versions-dune-fonte-par-klim</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-25-hinting-diff-0-2-comparer-le-hinting-de-deux-versions-dune-fonte-par-klim</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A Python tool from Klim Type Foundry: it writes an HTML page showing every glyph rendered with its TrueType hinting at a chosen pixel size, with an old/new toggle. Works on a whole family. Open it on Windows. Apache 2.0, pip install; v0.2.0.</description>
-      <category>outil</category>
-      <category>edition-fonte</category>
-      <category>libre</category>
-    </item>
-    <item>
-      <title>font — install and cleanly remove fonts from the command line</title>
-      <link>https://olanlive.github.io/revue-typographie/en/#2026-11-25-font-installer-et-desinstaller-proprement-ses-fontes-en-ligne-de-commande</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-typographie/en/#2026-11-25-font-installer-et-desinstaller-proprement-ses-fontes-en-ligne-de-commande</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0100</pubDate>
-      <description>A Bash script for macOS and Linux: font install google "Open Sans", Fontshare, Homebrew casks or a URL; it tracks the files it puts in place to list, check or cleanly uninstall, and searches Google Fonts and Fontshare. AGPL 3.0; young, no release.</description>
-      <category>outil</category>
-      <category>libre</category>
-      <category>google-fonts</category>
     </item>
   </channel>
 </rss>

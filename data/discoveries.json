@@ -5046,5 +5046,117 @@
       "label_en": "GitHub — yaneczech/Glyfontix",
       "url": "https://github.com/yaneczech/Glyfontix"
     }
+  },
+  {
+    "date": "2027-01-02",
+    "name": "Community Sans 1.0 — la sans-serif dessinée par 50 985 personnes",
+    "name_en": "Community Sans 1.0 — the sans-serif drawn by 50,985 people",
+    "summary": "Chaque lettre est la moyenne de tracés faits au doigt sur téléphone, puis votée. 4 graisses et leurs italiques, un fichier variable, WOFF2 et « npx community-sans ». 156 caractères pour 39 langues : plutôt pour le titrage. OFL 1.1 ; v1.0 sortie le 1er janvier 2027.",
+    "summary_en": "Each letter is the average of drawings made with a finger on a phone, then voted on. 4 weights with italics, a variable file, WOFF2 and \"npx community-sans\". 156 characters for 39 languages: best for headlines. OFL 1.1; v1.0 released on January 1, 2027.",
+    "url": "https://communitysans.com",
+    "tags": [
+      "ofl",
+      "variable",
+      "display",
+      "web"
+    ],
+    "source": {
+      "label": "GitHub — clementrog/community-sans",
+      "label_en": "GitHub — clementrog/community-sans",
+      "url": "https://github.com/clementrog/community-sans"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "name": "Ancolia Mono 1.0.0 — police de code variable à quatre axes, tracée par programme",
+    "name_en": "Ancolia Mono 1.0.0 — a four-axis variable coding font, drawn by code",
+    "summary": "Chaque glyphe est une fonction, d’où quatre axes continus : graisse 200–800, inclinaison, arrondi (ROND) et carré (SQAR). 167 ligatures, 24 variantes, filets de terminal sans jointure, version Nerd Font. Licence MIT ; v1.0.0 du 26 déc., projet très récent.",
+    "summary_en": "Every glyph is a function, hence four continuous axes: weight 200–800, slant, roundness (ROND) and squareness (SQAR). 167 ligatures, 24 alternates, gapless terminal box-drawing, a Nerd Font build. MIT license; v1.0.0 out Dec 26, a very new project.",
+    "url": "https://ancolia.afran.io",
+    "tags": [
+      "code",
+      "variable",
+      "libre"
+    ],
+    "source": {
+      "label": "GitHub — AfranioCaires/ancolia",
+      "label_en": "GitHub — AfranioCaires/ancolia",
+      "url": "https://github.com/AfranioCaires/ancolia"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "name": "Quarela 2.0.0 — serif éditoriale en coupes Display et Text, avec lettrines encadrées",
+    "name_en": "Quarela 2.0.0 — an editorial serif in Display and Text cuts, with framed initials",
+    "summary": "Display (300–400, filets fins) pour les titres, Text (400–700, hauteur d’x plus grande) pour le 11 pt : un duo prêt à l’emploi. Italiques partout, fichiers variables, Q à longue queue (ss01), lettrines encadrées (ss03), paquet npm. OFL 1.1 ; v2.0.0 du 28 déc., dépôt tout neuf.",
+    "summary_en": "Display (300–400, fine hairlines) for headlines, Text (400–700, taller x-height) for 11 pt: a ready-made pair. Italics throughout, variable files, long-tailed Q (ss01), framed initials (ss03), an npm package. OFL 1.1; v2.0.0 out Dec 28, a brand-new repository.",
+    "url": "https://joaeinsson.github.io/quarela-font/",
+    "tags": [
+      "ofl",
+      "variable",
+      "appairage",
+      "display"
+    ],
+    "source": {
+      "label": "GitHub — JoaEinsson/quarela-font",
+      "label_en": "GitHub — JoaEinsson/quarela-font",
+      "url": "https://github.com/JoaEinsson/quarela-font"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "name": "Orlo 1.400 — Sans et Mono assorties pour interfaces, tableaux de bord et code",
+    "name_en": "Orlo 1.400 — matching Sans and Mono for interfaces, dashboards and code",
+    "summary": "Dérivées de Geist, Inter et Vazirmatn : 9 graisses et italiques, chiffres tabulaires, 0/O et l/I bien distincts, ligatures optionnelles dans la Mono, variables et WOFF2. La 1.400 ajoute un kit CSS et une Orlo Arabic en aperçu. OFL 1.1 ; projet jeune (17 déc.).",
+    "summary_en": "Derived from Geist, Inter and Vazirmatn: 9 weights with italics, tabular figures, clearly distinct 0/O and l/I, optional ligatures in the Mono, variable and WOFF2 files. 1.400 adds a CSS kit and a preview Orlo Arabic. OFL 1.1; young project (Dec 17).",
+    "url": "https://github.com/farhan-syah/orlo-fonts",
+    "tags": [
+      "ofl",
+      "ui",
+      "code",
+      "variable",
+      "lisibilite"
+    ],
+    "source": {
+      "label": "GitHub — farhan-syah/orlo-fonts",
+      "label_en": "GitHub — farhan-syah/orlo-fonts",
+      "url": "https://github.com/farhan-syah/orlo-fonts"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "name": "TexFont 2.2.0 — une police qui compose le LaTeX pendant la frappe",
+    "name_en": "TexFont 2.2.0 — a font that typesets LaTeX as you type",
+    "summary": "Tapez $\\frac{a}{b}$ : au $ final, la fraction s’affiche, mais le texte reste du source LaTeX copiable. Testée dans Chromium, Firefox, Safari et GTK ; pas de retour à la ligne dans une formule, OTF de 7,4 Mo. MIT ; v2.2.0 du 31 déc., qui ajoute TexFont Sans.",
+    "summary_en": "Type $\\frac{a}{b}$: at the closing $ the fraction appears, yet the text stays copyable LaTeX source. Tested in Chromium, Firefox, Safari and GTK; formulas can’t wrap, and the OTF weighs 7.4 MB. MIT; v2.2.0 out Dec 31, adding TexFont Sans.",
+    "url": "https://theblazehen.github.io/texfont/",
+    "tags": [
+      "outil",
+      "libre",
+      "web"
+    ],
+    "source": {
+      "label": "GitHub — theblazehen/texfont",
+      "label_en": "GitHub — theblazehen/texfont",
+      "url": "https://github.com/theblazehen/texfont"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "name": "Say Sans — la police couleur qui indique la prononciation de l’anglais",
+    "name_en": "Say Sans — the color font that shows how English is pronounced",
+    "summary": "Des indices s’affichent au-dessus des lettres : son en rouge, lettres muettes en gris, syllabe accentuée en gras, grâce à ~83 000 règles OpenType, hors ligne. Variante IPA en bêta. Fonte OFL 1.1, code Apache-2.0 ; version précoce (25 déc.), testée sur macOS, Chrome et Safari.",
+    "summary_en": "Hints appear above the letters: the sound in red, silent letters in gray, the stressed part in bold, through ~83,000 OpenType rules, offline. An IPA variant is in beta. Font OFL 1.1, code Apache-2.0; early version (Dec 25), tested on macOS, Chrome and Safari.",
+    "url": "https://adam.am/saysans/",
+    "tags": [
+      "outil",
+      "ofl",
+      "lisibilite"
+    ],
+    "source": {
+      "label": "GitHub — adammiribyan/saysans",
+      "label_en": "GitHub — adammiribyan/saysans",
+      "url": "https://github.com/adammiribyan/saysans"
+    }
   }
 ]
